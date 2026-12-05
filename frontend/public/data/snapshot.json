@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-12-04T21:56:49+00:00",
+  "generated_at": "2026-12-05T00:40:16+00:00",
   "fx": {
-    "nzd_per_usd": 1.842697,
-    "as_of": "Thu, 03 Dec 2026 00:02:31 +0000"
+    "nzd_per_usd": 1.858641,
+    "as_of": "Sat, 05 Dec 2026 00:02:31 +0000"
   },
   "crude": {
     "brent": {
-      "latest": 90.29,
-      "latest_date": "2026-12-03",
-      "delta_1d_pct": -5.29,
-      "delta_30d_pct": -17.03,
+      "latest": 91.44,
+      "latest_date": "2026-12-04",
+      "delta_1d_pct": -1.61,
+      "delta_30d_pct": -19.2,
       "series": [
-        {
-          "date": "2025-12-03",
-          "usd": 62.67
-        },
         {
           "date": "2025-12-04",
           "usd": 63.26
@@ -1017,20 +1013,20 @@
         },
         {
           "date": "2026-12-03",
-          "usd": 90.29
+          "usd": 92.94
+        },
+        {
+          "date": "2026-12-04",
+          "usd": 91.44
         }
       ]
     },
     "wti": {
-      "latest": 84.26,
-      "latest_date": "2026-12-03",
-      "delta_1d_pct": -3.14,
-      "delta_30d_pct": -13.27,
+      "latest": 83.07,
+      "latest_date": "2026-12-04",
+      "delta_1d_pct": -1.53,
+      "delta_30d_pct": -16.49,
       "series": [
-        {
-          "date": "2025-12-03",
-          "usd": 58.95
-        },
         {
           "date": "2025-12-04",
           "usd": 59.67
@@ -2033,7 +2029,11 @@
         },
         {
           "date": "2026-12-03",
-          "usd": 84.26
+          "usd": 84.36
+        },
+        {
+          "date": "2026-12-04",
+          "usd": 83.07
         }
       ]
     }
@@ -8547,6 +8547,12 @@
   "news": {
     "nz": [
       {
+        "title": "Air NZ to hike fares and target $600m earnings boost, while half-year fuel bill surges over $1b - The Post NZ",
+        "source": "The Post NZ",
+        "published": "Tue, 01 Dec 2026 04:47:49 GMT",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNd1dGY0k0YmZYRlBVS3BpeWJoSXpFdndaWFNILV9Va3lVMlBNMGlCRFRRVThtLWtMVHJWaTdhLWt3bERXaXNueHJSSUxFVkp3dFhzLUFPc1ZLd1k5aTNEc3phWHR3VUVuNnRpMXpfUmRFWnoxVmZOWFNEeUI2SWdzX1JsTUlid2tBZ3NoTWJGY2duNmxCamNXNVpIUTNhcGVpMDZZeThTV1NDTjZSNDF5R2FTUDFIT0djRU8wQnVPSmtwc25jSDlHa0dwY1NaaW8?oc=5"
+      },
+      {
         "title": "Air NZ hopes to improve earnings amid continued high fuel costs - FlightGlobal",
         "source": "FlightGlobal",
         "published": "Tue, 01 Dec 2026 04:25:53 GMT",
@@ -8587,62 +8593,56 @@
         "source": "RNZ",
         "published": "Fri, 30 Oct 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZzZlbjIyd29LQlRTX2tCdUYzUzJvWHA2U2NUX0xxelFZODA1ZW5FM0dqam9iUE0xeW1EUUp6WGJSc3BKLXFzZnFBRTZVMGVSbjZ0amJFSDNVaVVTRVFxbU1nUExaNFFGbS1aTFJGS2RLdW1XUmZCM0R5OWo0cngzLXZmUFNobEY2eFVURWRPTF94ZGx2SHc?oc=5"
-      },
-      {
-        "title": "Petrol and diesel prices set to rise as import costs climb - AutoTalk",
-        "source": "AutoTalk",
-        "published": "Fri, 30 Oct 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSmxoOXJHVkVSdWdoTTJ6NVpBOWo3cXNHYlE0bDItWFk2OFdFemMxaDRIYUtzdG1VX3VBNmFmSGNZLVp4VWR6Tk5saFMxTUVYd0stUWN2cUFrUnEwUFIyaTROUnBxUjVSckRCUEE3SDF1Q25jWFk0V0IzZG83OUpSX2Z0c1ltSkEwM3c?oc=5"
       }
     ],
     "global": [
       {
+        "title": "Brent dips 1.4% on Dec 4 as US jobs fall and oil stocks rise - Nation Thailand",
+        "source": "Nation Thailand",
+        "published": "Sat, 05 Dec 2026 00:03:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2M0pVaDRsUzM2eVhYd0hQN01vYU8xN1lXTHA5NzBKUEs0YThiTWNpNkpKT3NhN3BhS21IeEpzMHBHNFBjYy00cUFVczVvOGNkWHNyRWRFSFVfSHNFa3Jr?oc=5"
+      },
+      {
+        "title": "Weekly Oil Forecast: Brent Nears $90 as WTI Slides Toward $80 - FXEmpire",
+        "source": "FXEmpire",
+        "published": "Fri, 04 Dec 2026 23:59:28 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS21LN3l5c0p3R1IxazhyR21iUEpHbm8yQUNKUC1fM3V3YnJUYjR6SGxWc2o3d2JwOWR5SDRIU1ExS21yc0N0ZVRiWXFXZ0hrUEV3VWEzOGNydm9WTXJORmt0ZjNlX2lsRE11N2VmR1k5MVlpWGZmTG9Kc1FmdjVCWl9rb05Cbkd2dksybkpfaDRtb1RQYXc4ZmJrV1BYV1NDQUk5ZXBMZ05zSG1LdlE?oc=5"
+      },
+      {
+        "title": "Crude markets ignore attacks, focus on surplus - Oil & Gas Journal",
+        "source": "Oil & Gas Journal",
+        "published": "Fri, 04 Dec 2026 23:14:59 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUXRKYzlSLU5FaXp3cG5NWEtNLUZaUjhuTUo4U3ZQR0ZtbmF5WWxMYWtwVlZvMlZ0MThiREdXNGJXQm0xSHo2Qks4M3VXdnRTT1VRLVJEN3VHdnpSUndQNFU2ZGFTRlZZN01mNkpvVDlYMFFNcmlBZzFNcFJzelhEalhneEdyd3NSUFFUSmN0eWNqVlR1VGF1cFZMNG5qQ3B0a2xlM3RRWk16VF9iZVJBdUhWR0NHU3lE?oc=5"
+      },
+      {
         "title": "Oil Prices Fall Friday as U.S. Job Losses and Rising Inventories Fuel Oversupply Concerns — WTI Closes at $83.15, Brent at $91.63 - EnergyNow.com",
         "source": "EnergyNow.com",
-        "published": "Fri, 04 Dec 2026 21:52:09 GMT",
+        "published": "Fri, 04 Dec 2026 22:32:39 GMT",
         "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZ01BWE9VNTZ6c2tMdmpiX0hKWlpEcHlTZldMQ2tFRHdzTmQtOW1lRHc5Mk9CZkNfUlpqOHVjSXdzUjFYdE4wbnlCR3JkbExzakJ6TVExUEV5UTZpb1JheWJfNVhyOV9OOUFTTmVwc0N0QS0tTmZ6a0RVdGtQT1hyT0U5NVBPVVFjYmswUFZXZ1Nfck1zWVB6MnlOUVpYbXRyTnN1X0NoWmdVanh1bF81Zy1aWEhEcmQtOUZxdmI5VlloUzlUOWZsS3RfT1pwTFplaUExUGtBa010VGo3UG1kRmQ4RTEzUndMTXc?oc=5"
+      },
+      {
+        "title": "Risk-Off Sentiment and Global Glut Fears Pressure Crude Oil Prices - Nasdaq",
+        "source": "Nasdaq",
+        "published": "Fri, 04 Dec 2026 22:04:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS2JkVFhKN2RRUlAzWHVpNks4ZWw4UVg1anpEOUhUMjFNTFpmQ0dSWUFrLWdwY3pHRzJJeUtmM3dqOUtqU1Noa1VmOUl1OUVnN05KZzZtcEhjUkN0ZXNncU1JRzZwSWRGMmR1dzRmSTBFczVlcXk2VmxTSnhJUk0yRFBxVjBNQ3JrdVU4eGNvd29MNHlKMU5HZ3Nn?oc=5"
+      },
+      {
+        "title": "CME : WTI Crude Oil futures drop 3% to $83 on 4th week of inventory builds. - www.marketscreener.com",
+        "source": "www.marketscreener.com",
+        "published": "Fri, 04 Dec 2026 21:58:08 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcUxleE1wazg3VHU2T09WMjZUXzU2enJFeExUWFl2MGdleTRjeEdvVUZRNjlBRjFneDRKaUJ5c3BEUy1qNFdNeUx0a0w3V0xubmNFNU9fSkFldGZRUUk2LTlEQUpDTTVXZ0pFeVk4OHQwTVhVM09BS3AzbW9yVUJXQVJVWXpVWWNKWDh3N2hEa20tUWVIdURmZE5yRGdiVXZNV1hST0g2NmdYRDJmajU3QUdaN2NWQ3ZVOGtESjNBYWE?oc=5"
+      },
+      {
+        "title": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow - Bloomberg.com",
+        "source": "Bloomberg.com",
+        "published": "Fri, 04 Dec 2026 21:42:09 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdF9PMDdmYjFWS0g3aWROXzFCemRSS1hQSnIyM1gzY0d5SE0zdWRUc2ktMXJKYTUxQmtxMzBpR1R0ekpJN3UtOVBxd01GejVZM0RrUzg4TGNHcVpmRWEteVRvLWQ3a0VBZ2o4R1hwV19iaU1mVWJ0aFJIMFlzSFNuTEx4OWt2RkJOUE0wTThUc2sySG5aeW9FRnhGYmpQNTNHZnlWeWN1aUpwUXNORFZB?oc=5"
       },
       {
         "title": "Oil Posts Back-to-Back Losses on Abundant Supply Outlook - WSJ",
         "source": "WSJ",
         "published": "Fri, 04 Dec 2026 20:35:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZFpPNFdZSDRHR1pZb0M2cFZmNTVmZXVQUnlobXZxUWV1Z2tvSFZHOTVzVHNmXzdvRGExanpMOEtTTFYtZDJOR0dkSkVDQXVoOE5GZE9QdzNLSGdUeXRkeHNJUGkzSzBTdEF5WGtENWRZZlFBemVuZ19sTVBhdldWbTZwSHRCdnoxSUp0dTFjcHUxamxWczFvUzZFZEliTlJJcjl3Q1Qyaw?oc=5"
-      },
-      {
-        "title": "Oil falls after US employment declines, crude inventories build - Reuters",
-        "source": "Reuters",
-        "published": "Fri, 04 Dec 2026 20:16:22 GMT",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5"
-      },
-      {
-        "title": "Risk-Off Sentiment and Global Glut Fears Pressure Crude Oil Prices - Barchart.com",
-        "source": "Barchart.com",
-        "published": "Fri, 04 Dec 2026 20:15:36 GMT",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOHJsSy1rbFBEWkdSVmtMT0FRUjRXVUoyZ041NGNzN1dmeklCOXNydE1HQXJkT2Fid0RjSnJDN3VabG4zeFhrVHBaelVnd29SWDVlLUY0TUlYT1lXc2NhU0prb1BpT0tlbEpQVTJyeVVBYm9BWC1aenNfN0dVQnc2Tzc4WUJFMmlFdF95dkpKUEU4ckFMM1NfTGlMNDFfUVBXRDNFYmJEckNjeFp3ZU5R?oc=5"
-      },
-      {
-        "title": "WTI Oil sinks as inventory build drowns out Strait of Hormuz risks - FXStreet",
-        "source": "FXStreet",
-        "published": "Fri, 04 Dec 2026 19:08:19 GMT",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU1RyU21KdG10LWxJUHJ6eDIyZjAtSEZZZzY3d1dIai1sUk9UbmhSa0VjNER5ajJ5Xzd1LTFZcTdlTXNISDFQSUxORGs1UXlMd09wNDRTLWhDVHJPU21CWEs3a2JocS15MXRjUnVmS1JRWU9meDgxc0l0UEFnQnpuY2R1aExWVFBHNVZra0ZvMUxwcVhGQjBPZmNtTFROZ3dERzhUXzVDbm1IU3pUYXc?oc=5"
-      },
-      {
-        "title": "West of Suez: Brent near $90/b, LSGO cracks at fresh 5-mth low - Quantum Commodity Intelligence",
-        "source": "Quantum Commodity Intelligence",
-        "published": "Fri, 04 Dec 2026 18:19:02 GMT",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOG15VC1uN0hJYUc5ZDg3VDBRQXhBcmltNGZ2VmpiTlZPZDlLV25fOEtEOEtQQjNMODUwcUZGTHl3ckdiTDdNbzNYN1NCQnpMRVJldUZHWnd3Qzd1ODRqcDRIV05hVFJJR2pDMnFyN09XSnlFalVoeWtpRmx1YlVwNXN4WnF6SkczT0hFZWRzNjVNcW01UkRLMmVnZktrVmJDV1JzTQ?oc=5"
-      },
-      {
-        "title": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’ - Al Jazeera",
-        "source": "Al Jazeera",
-        "published": "Fri, 04 Dec 2026 18:05:13 GMT",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObGx0cmh2MUlUVFlWdDE0OU91Z004MUtJUnUwYVo3TE84SktRNjVDZlJKWm1oRE5UVG40eFJud2pBVFlLb3NHRDViTDgwcHBzcWZEYm9ZNDJEczJ5OTR4SDRtVjdKeXFvb0NvbElaWUt5N3cyMGpWeWZYc2l3OHJURjJiSUJSek9zOUlZZi0xTmp3a0JDN0NmSGYxeW56VVQtOXp3U2kwVkNNR2IzRk5J0gG0AUFVX3lxTE9lSTdQZU1HZGhQSjRjLS0xYVNSOVd4Z01UTGpiWElYc1FjMjE0bmdDeU8yQm54eHJJbmtwUjFGYVBSYWF4RjBQV25iNzJLRXNWZ2NCTmxuWFV3YjBENE1JQ2NlTVladGVrajV5TEtrbFZqeUtjR09WRE8tNXg5ckJ3MmJDRWlxNXZYYmpFZHU2d1lHUS00R3hORUhIYTVOT0MtQVJjek9TRWIzXzhBNVFlSE5wUA?oc=5"
-      },
-      {
-        "title": "Weekly Oil Forecast: Brent Nears $90 as WTI Slides Toward $80 - FXEmpire",
-        "source": "FXEmpire",
-        "published": "Fri, 04 Dec 2026 18:00:39 GMT",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS21LN3l5c0p3R1IxazhyR21iUEpHbm8yQUNKUC1fM3V3YnJUYjR6SGxWc2o3d2JwOWR5SDRIU1ExS21yc0N0ZVRiWXFXZ0hrUEV3VWEzOGNydm9WTXJORmt0ZjNlX2lsRE11N2VmR1k5MVlpWGZmTG9Kc1FmdjVCWl9rb05Cbkd2dksybkpfaDRtb1RQYXc4ZmJrV1BYV1NDQUk5ZXBMZ05zSG1LdlE?oc=5"
       }
     ]
   }
