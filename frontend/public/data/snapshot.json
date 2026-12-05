@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-12-05T20:56:10+00:00",
+  "generated_at": "2026-12-05T23:51:55+00:00",
   "fx": {
     "nzd_per_usd": 1.858641,
     "as_of": "Sat, 05 Dec 2026 00:02:31 +0000"
   },
   "crude": {
     "brent": {
-      "latest": 91.44,
+      "latest": 91.63,
       "latest_date": "2026-12-04",
-      "delta_1d_pct": -1.61,
-      "delta_30d_pct": -19.2,
+      "delta_1d_pct": -1.41,
+      "delta_30d_pct": -19.03,
       "series": [
-        {
-          "date": "2025-12-04",
-          "usd": 63.26
-        },
         {
           "date": "2025-12-05",
           "usd": 63.75
@@ -1017,20 +1013,16 @@
         },
         {
           "date": "2026-12-04",
-          "usd": 91.44
+          "usd": 91.63
         }
       ]
     },
     "wti": {
-      "latest": 83.07,
+      "latest": 83.15,
       "latest_date": "2026-12-04",
-      "delta_1d_pct": -1.53,
-      "delta_30d_pct": -16.49,
+      "delta_1d_pct": -1.43,
+      "delta_30d_pct": -16.41,
       "series": [
-        {
-          "date": "2025-12-04",
-          "usd": 59.67
-        },
         {
           "date": "2025-12-05",
           "usd": 60.08
@@ -2033,7 +2025,7 @@
         },
         {
           "date": "2026-12-04",
-          "usd": 83.07
+          "usd": 83.15
         }
       ]
     }
@@ -8547,6 +8539,12 @@
   "news": {
     "nz": [
       {
+        "title": "It's time for an energy action plan - RNZ",
+        "source": "RNZ",
+        "published": "Tue, 01 Dec 2026 15:47:11 GMT",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTDJiQXpZMUk5Yy04dDd3YUFLUEJlYVUxblI1ZkVpcWhPdVFuMzNiU0FhN3lCbTUzSmdCOGRWN3NhR0pfblNwNUtERExOOG1YWENKazZqckM0S1J2TnN3Z1hvNUJQNk1DZlA1NlB3QV8zTS1FSDJuaG9wcE9RTG5tMEFNVG5Jdw?oc=5"
+      },
+      {
         "title": "Air NZ to hike fares and target $600m earnings boost, while half-year fuel bill surges over $1b - The Post NZ",
         "source": "The Post NZ",
         "published": "Tue, 01 Dec 2026 04:47:49 GMT",
@@ -8577,36 +8575,36 @@
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZjNzX0s3WklxUUZ6bGZpTExzejdhdnNzWW5HZk9PU3I0aElZaUhjMzNkLVlJOS1JNTFUV2lPdWhVX1RaX0Zsa1JFZ25xZ3FTUkE1b3J0WU5meHhhOWo4aWRFRnV3NnZVUzBHZHdoay1FOTJPRWREVGI5dk9zLWRpRHRjaHctUG9kaFhoYWgwQ2FtejlGU3lYOEwxYnJaM09MMUE?oc=5"
       },
       {
-        "title": "NZ facing fourth-largest increase in fuel costs - RNZ",
-        "source": "RNZ",
-        "published": "Fri, 30 Oct 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZzZlbjIyd29LQlRTX2tCdUYzUzJvWHA2U2NUX0xxelFZODA1ZW5FM0dqam9iUE0xeW1EUUp6WGJSc3BKLXFzZnFBRTZVMGVSbjZ0amJFSDNVaVVTRVFxbU1nUExaNFFGbS1aTFJGS2RLdW1XUmZCM0R5OWo0cngzLXZmUFNobEY2eFVURWRPTF94ZGx2SHc?oc=5"
-      },
-      {
-        "title": "Air New Zealand's '$6.8m-a-day' problem - NZ Herald",
-        "source": "NZ Herald",
-        "published": "Mon, 26 Oct 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRk12NDBBZ0cxRXRGQ191dHBFcGNMd2JzVWY5VktUc19Ka21JcDlubFZUNXczRHlqbFZaTmFqQU1sQXZZNWdPT0x5azJwLWpzUnJHbVNIRXkxWElaY216MDViMFZ1NDIwV2Y3Q1VaOHFsa0xoTTNWVFk5TF9jOVl4V3VPUTZfbGJnT1dUclZPbDhPTHNvTmtzeTVPYjVrZFVZenlCRzYydU02d2h2Z1ZzT3RZckFTVXM0X3BMUF9nT0VPNmNuak5ZVVE4cjNMYTFQcEF3NlVuNERFWHpkSjVlZk4tQ0VQMTgyRF9OR3NB?oc=5"
-      },
-      {
-        "title": "Fuel, electricity & gas prices jump in September year, but not as much as onion prices - Interest.co.nz",
+        "title": "Onion prices more than double in October year as petrol prices continue rising and domestic airfares lift-off - Interest.co.nz",
         "source": "Interest.co.nz",
-        "published": "Fri, 16 Oct 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeVR4OGpNR1AzU1dsQ3NsbXd1ejI2Y2JtaWZaeXRMUXRxbXVld3V5clJtalFQMkxTeTNFcmRjQllCaW9XNjJPcUptRTRGREpMVmpBTVFaZ01EX0YzQXNqWTFzdUc2OHFuMV9oS1g2VlMxVmtScXRzbHItc0hWU0VNZFFEWVlmZTVfbzJuc2NSRXppN0t4blBOeTNpaTZocVFiMi1ZTlJ0V0NHVHlJZ1l2THYwSk5Xck44Y0FvWA?oc=5"
+        "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMG11dm1HWTY2WHN3T3NTM0w5VUIwX0tkN1JaNDhsN3IxZGhJZHVzM0NTVUFqUW4yZmllRlV1dE9TVDJyanZkYk1qdC1BMXJBQjhIUkdZTUxDTkJqSS02dDNLUExWODhfZGxIeldyTWJiV1plNGxlaHR6UDJ2UHFaZ1AwaXVCZ2YxMGNpTjhIVTMxUjY5WldYdXlscUJPOVlfTEt1bllXNGxyWU9JUEFfSHFMV3pVLVBw?oc=5"
+      },
+      {
+        "title": "US strike near Hormuz puts NZ fuel and fertiliser at risk - B2B News",
+        "source": "B2B News",
+        "published": "Sun, 08 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON1RiU3dlUk44dWFLbFNfNDFwcnpYNVNSaTdhSVdpT0ZnblBPeGFFXzJGWUk4NVpuQVQ1eGVzVEdhbGNYV0Fnd0xOeEJRZUxGMkhlWl9QUHoxenV4aFpGX3AyTGpZbXZuOGp4RHZiRkFqZ3c0Mkd6MVFmQXNoMnRxakE0UTlxemtXLUotQ2x3?oc=5"
       }
     ],
     "global": [
+      {
+        "title": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal - Crude Oil Prices Today | OilPrice.com",
+        "source": "Crude Oil Prices Today | OilPrice.com",
+        "published": "Sat, 05 Dec 2026 22:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWUlvT2RnR00tSi1JazBIUDlvQUhlbnJvcGtYcnE5Q0NRdnRTVE5hUEQwUjdzcUxVV1dVUW1HNk82LWViVmgxWXE1ZVVpZkRsWUdWRlRiMmJybl9XRnRDeVpTWFFYYV9rQk0yQUNtdkVtR3o4VjFJLU1uaXN6Z0VNaEtGTEhJM0xTYUItc1RyOXV5T3lxNXRlRWZaanJhR2RCWUVKWjJaNXZkbDJuenhYUNIBtgFBVV95cUxNdUtOQmZhMXpxNzlHUlI5Y3c0Um1NcU05bno1bFZxbzNNM2N3WjU0UmZjOVhtRVlzbWpWSkE3My1vQUZFZDlDcGpvYnJCVHFRNDFfVG1kUWJObmxnN3MzZHlnZ0FRM0RZSmxIYVdzbDhrTUVlVXlqT19GSVRUd2VFS2N5Y0VjZkRubDRQQlNuZDJzRi1xUUVsdnZLaS16Vi01ZEZkWXdlY3hiVWlOQ2FEV2ticmd5QQ?oc=5"
+      },
+      {
+        "title": "The Cracks In OPEC And The Risks For U.S. Oil Producers - Howl.Link",
+        "source": "Howl.Link",
+        "published": "Sat, 05 Dec 2026 18:58:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE56WEEwbnNHR1IwUnhBZnpOUmFaYWJmaGJ6NkVXcEl5SFFrd3NaYkVnOEx1NGZVVnRjdmM4?oc=5"
+      },
       {
         "title": "Oil Prices Dip On Excess Supply Outlook, Brent Posts 5% Weekly Loss - MarketForces Africa",
         "source": "MarketForces Africa",
         "published": "Sat, 05 Dec 2026 17:59:40 GMT",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX1BlOHVMR2RvWVg0YmV3MUxvQ3p0cEE5ZnlVa2tGdXQycXF0NFBqTTAwaFc2WU5yQ05SdTFnV2Jpa05hWHRWWlpxNW5RQU5kOWVnUUZrejZEV21ibVdUVV9xSFo2LUYxLVgyeG1BTWU5cnl6cXBFaWVSSi1mVEx4aThxTGkwMGIzRVpqWUxKVTdHbmE2T2Uw?oc=5"
-      },
-      {
-        "title": "Why Western sanctions are struggling to curb Russia’s war economy - The New Voice of Ukraine",
-        "source": "The New Voice of Ukraine",
-        "published": "Sat, 05 Dec 2026 16:17:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbEpqTFFjSUNoMnNOU2pnWHhnblpBM3dzbVM2eHU5Z25pMDZab091OFVFdHE4c1BLOW14eDR0b2lXZVlxdmVWcXZrT1hMU01RQTg2MTg1VGxVcFROVE5kRTVzRzBUR0JpVnNQOFV4RzhFbjBtaWV5TGpVRUhkWGJ3TjZ4bWdNVm1tVGd6NjBhNDZEN2FIZ0FjVWFJMmptRHdJSGd4SlNienowaEY3ZHJoN3B5VVlYNTRxcGRuUl95TU9Od9IBuwFBVV95cUxOUlZ2YzMxTHlITzdUZFJxQVA3TE9lWUVQTS1KVW5qTzlPeFEzX2JVRnYzM3J3aHVrTWg0RG5hNWZnMkpoMWRlZXF4RE1vR1NFV1AwTFJBWHg5TU83MVpWM0FEbzk2czJaSHlrelZvM2o1NVhpN3V4bi1sX1duTWxNV0xzNTliX3JDM1dFdFJzNWFNUzhsdTd5Zkt0MXl2OEhkVW9FSXBLMDJMTXdraEVZLUJwZWU1OS1Oa1Iw?oc=5"
       },
       {
         "title": "EU and UK double down their efforts to curb Russia's 'shadow fleet', used to dodge oil sanctions - France 24",
@@ -8637,12 +8635,6 @@
         "source": "HDFC Sky",
         "published": "Sat, 05 Dec 2026 04:20:03 GMT",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONEhtaXlNSjZtOEd6QkwtZWZKNFNfVUVWUFJjREdKQ3lzX1dKX0pESlJua2EyX1J5UTEwWFFJTWFiZUc2WVNXdUFUSFlMaUJqaHVKVVZ0U3plU29NSmlZcy1tcjJMZTU2T0RtMWh6d2s0VVFmSHRtR2VDUFpRT2FZUGx6RXp6Vkg5dzV2MkpFNk1ITHpLSFhVY1AwTFd3UjlCcFhqZFRoRzBFSVo1cmx4QUtFU01oMkNNS0txaUduVm1PTDA?oc=5"
-      },
-      {
-        "title": "WTI Crude Oil futures drop 3% to $83 on 4th week of inventory builds. - CME Group",
-        "source": "CME Group",
-        "published": "Sat, 05 Dec 2026 03:47:58 GMT",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcUg3VXE3OU40Y3M4TG42NGx3ZFZvMXFyaUpCQndLV202Sko4Y2gtM0ZjZ0JkdFllZTFwNElFZ0puMm81YXE0WllSZElLLTBVMmZka1g4QkxFSzNYOWNnS3BtSU9nMEY5ME9kcjBzbncyVnlWOVFYRk5FT2tEVVIzbmJXNF90VzNQNEIxLXJmSVBHeUpQUXNZcGVPMlNQMzNqb0tKN1VpSWhuSFNXdThB?oc=5"
       }
     ]
   }
