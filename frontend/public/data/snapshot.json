@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-12-06T18:53:11+00:00",
+  "generated_at": "2026-12-06T23:57:54+00:00",
   "fx": {
-    "nzd_per_usd": 1.858641,
-    "as_of": "Sat, 05 Dec 2026 00:02:31 +0000"
+    "nzd_per_usd": 1.858721,
+    "as_of": "Sun, 06 Dec 2026 00:02:31 +0000"
   },
   "crude": {
     "brent": {
-      "latest": 91.63,
-      "latest_date": "2026-12-04",
-      "delta_1d_pct": -1.41,
-      "delta_30d_pct": -19.03,
+      "latest": 91.59,
+      "latest_date": "2026-12-06",
+      "delta_1d_pct": -0.04,
+      "delta_30d_pct": -21.53,
       "series": [
-        {
-          "date": "2025-12-05",
-          "usd": 63.75
-        },
         {
           "date": "2025-12-08",
           "usd": 62.49
@@ -1014,19 +1010,19 @@
         {
           "date": "2026-12-04",
           "usd": 91.63
+        },
+        {
+          "date": "2026-12-06",
+          "usd": 91.59
         }
       ]
     },
     "wti": {
-      "latest": 83.15,
-      "latest_date": "2026-12-04",
-      "delta_1d_pct": -1.43,
-      "delta_30d_pct": -16.41,
+      "latest": 83.13,
+      "latest_date": "2026-12-06",
+      "delta_1d_pct": -0.02,
+      "delta_30d_pct": -19.5,
       "series": [
-        {
-          "date": "2025-12-05",
-          "usd": 60.08
-        },
         {
           "date": "2025-12-08",
           "usd": 58.88
@@ -2026,6 +2022,10 @@
         {
           "date": "2026-12-04",
           "usd": 83.15
+        },
+        {
+          "date": "2026-12-06",
+          "usd": 83.13
         }
       ]
     }
@@ -8575,24 +8575,36 @@
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZjNzX0s3WklxUUZ6bGZpTExzejdhdnNzWW5HZk9PU3I0aElZaUhjMzNkLVlJOS1JNTFUV2lPdWhVX1RaX0Zsa1JFZ25xZ3FTUkE1b3J0WU5meHhhOWo4aWRFRnV3NnZVUzBHZHdoay1FOTJPRWREVGI5dk9zLWRpRHRjaHctUG9kaFhoYWgwQ2FtejlGU3lYOEwxYnJaM09MMUE?oc=5"
       },
       {
-        "title": "Onion prices more than double in October year as petrol prices continue rising and domestic airfares lift-off - Interest.co.nz",
-        "source": "Interest.co.nz",
-        "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMG11dm1HWTY2WHN3T3NTM0w5VUIwX0tkN1JaNDhsN3IxZGhJZHVzM0NTVUFqUW4yZmllRlV1dE9TVDJyanZkYk1qdC1BMXJBQjhIUkdZTUxDTkJqSS02dDNLUExWODhfZGxIeldyTWJiV1plNGxlaHR6UDJ2UHFaZ1AwaXVCZ2YxMGNpTjhIVTMxUjY5WldYdXlscUJPOVlfTEt1bllXNGxyWU9JUEFfSHFMV3pVLVBw?oc=5"
+        "title": "NZ facing fourth-largest increase in fuel costs - RNZ",
+        "source": "RNZ",
+        "published": "Fri, 30 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZzZlbjIyd29LQlRTX2tCdUYzUzJvWHA2U2NUX0xxelFZODA1ZW5FM0dqam9iUE0xeW1EUUp6WGJSc3BKLXFzZnFBRTZVMGVSbjZ0amJFSDNVaVVTRVFxbU1nUExaNFFGbS1aTFJGS2RLdW1XUmZCM0R5OWo0cngzLXZmUFNobEY2eFVURWRPTF94ZGx2SHc?oc=5"
       },
       {
-        "title": "We imported less fuel and still paid more. It’s a business risk we need to tackle - The Post NZ",
-        "source": "The Post NZ",
-        "published": "Thu, 12 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTk1jWVdlS1RfMlMwaXEtNXpabWg3a01yMUI1ZEpyM3l3WHRDNGJVaExNVDQ1MGMzNTJjYXFwZ3NyVkt1U3JBeDlwSDk0WXV2RS1ycXZEckNxb3Z2SkJ1X3NlTDRjOEdHLTJaNW5udTloaTZKRFRuWWtUZk1EZU1TVjZJaXdhbXk5VWQ3M3VmNFd5UkpDVi1Mb2Y4WUw4Uno1Yk83NWhTUnhWek80Z2IzbnZHOU5keDN1eXNN?oc=5"
+        "title": "Air New Zealand's '$6.8m-a-day' problem - NZ Herald",
+        "source": "NZ Herald",
+        "published": "Mon, 26 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRk12NDBBZ0cxRXRGQ191dHBFcGNMd2JzVWY5VktUc19Ka21JcDlubFZUNXczRHlqbFZaTmFqQU1sQXZZNWdPT0x5azJwLWpzUnJHbVNIRXkxWElaY216MDViMFZ1NDIwV2Y3Q1VaOHFsa0xoTTNWVFk5TF9jOVl4V3VPUTZfbGJnT1dUclZPbDhPTHNvTmtzeTVPYjVrZFVZenlCRzYydU02d2h2Z1ZzT3RZckFTVXM0X3BMUF9nT0VPNmNuak5ZVVE4cjNMYTFQcEF3NlVuNERFWHpkSjVlZk4tQ0VQMTgyRF9OR3NB?oc=5"
       }
     ],
     "global": [
       {
-        "title": "Oil Posts Back-to-Back Losses on Abundant Supply Outlook - WSJ",
-        "source": "WSJ",
-        "published": "Sun, 06 Dec 2026 18:43:38 GMT",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZFpPNFdZSDRHR1pZb0M2cFZmNTVmZXVQUnlobXZxUWV1Z2tvSFZHOTVzVHNmXzdvRGExanpMOEtTTFYtZDJOR0dkSkVDQXVoOE5GZE9QdzNLSGdUeXRkeHNJUGkzSzBTdEF5WGtENWRZZlFBemVuZ19sTVBhdldWbTZwSHRCdnoxSUp0dTFjcHUxamxWczFvUzZFZEliTlJJcjl3Q1Qyaw?oc=5"
+        "title": "Oil holds steady as Middle East attacks offset supply glut concerns - Seeking Alpha",
+        "source": "Seeking Alpha",
+        "published": "Sun, 06 Dec 2026 23:36:06 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUkVSb1o1NjhxTDZyN1R4MWpFRlQ4LUhYTkFEVm9FTGxCZ3RLRjRxbEhTYjJwM0xvZFpQNDRqR0FQMFJDRlYxQUczTEVOVS1UVVI5N0VqaXEtMGZZSms0WGl1ZGpvUnFWM0FwdC02d0ozbXgyRUZaZ1FoTmVHT1dabTV2YS1tQ05uTnVMaVdPNVhhMkQ3YmlKMzhLQVV3dEVHd2phS3NldkM?oc=5"
+      },
+      {
+        "title": "Shadow fleet crackdown turns to Russian oil imports - Splash247",
+        "source": "Splash247",
+        "published": "Sun, 06 Dec 2026 21:04:46 GMT",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aZDJVZmtwUGZtdS0wUzM1SEVvdFN6eUUzTkY0UVFXSmFWVEZMOE56SGNtQ2h6SkpQM3lmUHlVam5td2xEOTNVTjQ1MXV3Mm4waUpnUUl3ZXNWakh6b2VNUjBVdU1UUjFwdll6dFpkT2ZDWUdCMXNtUTdPZWFkeTQ?oc=5"
+      },
+      {
+        "title": "Europe Faces Its Toughest Winter Energy Test Since 2022 - Crude Oil Prices Today | OilPrice.com",
+        "source": "Crude Oil Prices Today | OilPrice.com",
+        "published": "Sun, 06 Dec 2026 20:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVW5lZS14T0tVNjRFZXI5cTlUb24xcTFWbGh0MHFwVzhRTGpxdnNOTU1JM096a2diNG9XWVRoSjB3WHlMTWl4Y3pQaXR4WTZtUlVwcVF5Rm1RMWxTakZlNnV6ZlQyY3JleHhwSzd6Sk9iLUhJeERDbDlWVW5UTXFGekh6SFhLOGJ6N05menFPRHdaREc5MWdZNXRtNldFRlRnbkN3ZDJB0gGrAUFVX3lxTE9KTzBRWVV5b0tod19GMUJkZ1dsc0FTaGg0LWZnWWhxbE5tSEZ4NTJEcEFuUWdvbTQxX3lMcnBMRG5pQ19RMWo0Zjl6QUZ5cjNaUjVMN0FLYi1CdkJFdEhNN3pEelpTTUVENmlSREIxTkJLakFrQ0M1a04zR253QUlWV0g0a0IyMkdRVl81TGh4cy02ZE1Fc2ZhRnNiYVVuVjAtY0VmY1BiUW1pZw?oc=5"
       },
       {
         "title": "S&P 500 energy index reaches record high as Brent crude surpasses $117 per barrel amid US-Iran supply fears - Energies Media",
@@ -8619,22 +8631,10 @@
         "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNcHFLaFhRb29xYm1kbnd1SW95b1ptSXJnRFVLOHllbDVBTUlUZUlPVTdPQUpGd3ktSm1VdmZnR09uaVAyc1g4LVpBRjZNNG5XYUlxUThHVUhxd1NqNzNMMUFiMmpCYUtVVUNiV294SzRYbS1FX3pmenVIczFQb0JzV2N2bEd5VHdxYmYtSVp5MUpVOGZ4OTR1X2dJQm9oS0xhSlpSVWtTQW40WGlnQ1lJZHdaenoyU2hleGIxaHVDcTVfTWt0MXFGODdVRlBSUHpoN2hfLV82VkFzc2xTUGhGNmlGckNRRmZxS3dVTjczYUhkT3pqTDMxTXUwakwzNUo1?oc=5"
       },
       {
-        "title": "WTI crude oil prices finely balanced - FOREX.com",
-        "source": "FOREX.com",
-        "published": "Sat, 05 Dec 2026 10:59:21 GMT",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObFRnLWpmdzhsSUxucE50MzgxX2tFemhYV1lxYW9iRlRGZDNIRkExckdudHdka3VSTkIwOHNqajE4UHA4RGdEa05kd3Z5a3F5a3c2Q3lwVExUcGlVUUNURWREOVhHWWJsdE94RUo0YnB4QXB6QnhWOW1nLXVfc0ZsNHdVMnBkeDQ?oc=5"
-      },
-      {
-        "title": "EU and UK double down their efforts to curb Russia's 'shadow fleet', used to dodge oil sanctions - France 24",
-        "source": "France 24",
-        "published": "Sat, 05 Dec 2026 09:33:56 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLVNtWEtYY0NMd1VwRXNxbUpBWmNnOVg4OGRQYlBkMm1wNF9GeFhJWlVUYWdJUmE4RHp3QnBLSXVJajJHY1Bsd3JqNnd5RWFfSV9kdUUyODVad2RoN1VOc3RmdU9lMUJReWtOTmhQY0d6ZkNSUFB3S21OQjBGdEhjdkZ0bWo5UVBYMzdPWVlnbGNXaFVMNnNVVkhkQURienZsR2pzZFc4Sm1LbzE3Mk1KMHNGMGJiTmk0Qlp6R3R3?oc=5"
-      },
-      {
-        "title": "Brent Crude Oil Price Today: $92.12 (4 Dec 2026) | GOS - globaloilshock.com",
-        "source": "globaloilshock.com",
-        "published": "Sat, 05 Dec 2026 05:40:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tNXBMTlAyY01OeTJ2X0JBb091eWZyclc3dVdSYTFtWUtTc2g3SERfMlZTMS1Wbk4yakFNeHdUc3dxQVBkVi00a3NlVmFWRG45eUVrT1BCcFQ?oc=5"
+        "title": "US sanctions more entities, individuals over Iran oil sales - Luxembourg Times",
+        "source": "Luxembourg Times",
+        "published": "Sun, 06 Dec 2026 09:24:25 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN25qdHlYb1lsdWNJVWtlSFE1WGlrbnlrQkMweDY1QllhT25MRzZodURuaWN3bWd2WmhjcmZHNmY0NW04Vk9RZ2UzYWF5ekYyMzJLcWJIR2U3V3JWSkNYeTZkZUtmcFgzYmFiVjcwZkQxNVhpOUdlN3NmOW5QaTF3QXc4cWJlR2x2eUlZLXNxTTBiY0JTazI5WUY0aHZ6a0lVU21kY0dR?oc=5"
       }
     ]
   }
