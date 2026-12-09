@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-08T22:18:35+00:00",
+  "generated_at": "2026-12-09T03:17:52+00:00",
   "fx": {
-    "nzd_per_usd": 1.852351,
-    "as_of": "Tue, 08 Dec 2026 00:02:31 +0000"
+    "nzd_per_usd": 1.848806,
+    "as_of": "Wed, 09 Dec 2026 00:02:32 +0000"
   },
   "crude": {
     "brent": {
-      "latest": 89.75,
-      "latest_date": "2026-12-08",
-      "delta_1d_pct": -0.16,
-      "delta_30d_pct": -22.5,
+      "latest": 88.07,
+      "latest_date": "2026-12-09",
+      "delta_1d_pct": -2.95,
+      "delta_30d_pct": -22.66,
       "series": [
         {
           "date": "2025-12-08",
@@ -1017,15 +1017,19 @@
         },
         {
           "date": "2026-12-08",
-          "usd": 89.75
+          "usd": 90.75
+        },
+        {
+          "date": "2026-12-09",
+          "usd": 88.07
         }
       ]
     },
     "wti": {
-      "latest": 81.43,
-      "latest_date": "2026-12-08",
-      "delta_1d_pct": -0.2,
-      "delta_30d_pct": -19.98,
+      "latest": 81.94,
+      "latest_date": "2026-12-09",
+      "delta_1d_pct": -0.43,
+      "delta_30d_pct": -17.98,
       "series": [
         {
           "date": "2025-12-08",
@@ -2033,46 +2037,50 @@
         },
         {
           "date": "2026-12-08",
-          "usd": 81.43
+          "usd": 82.29
+        },
+        {
+          "date": "2026-12-09",
+          "usd": 81.94
         }
       ]
     }
   },
   "nz_retail": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "regular_91": {
-      "avg": 2.985,
-      "min": 2.69,
-      "max": 3.47,
-      "count": 95
+      "avg": 2.964,
+      "min": 2.676,
+      "max": 3.199,
+      "count": 91
     },
     "premium_95": {
-      "avg": 3.126,
-      "min": 1.806,
-      "max": 3.379,
-      "count": 65
+      "avg": 3.164,
+      "min": 2.851,
+      "max": 3.489,
+      "count": 55
     },
     "premium_98": {
-      "avg": 3.275,
-      "min": 3.119,
-      "max": 3.569,
+      "avg": 3.263,
+      "min": 3.089,
+      "max": 3.579,
       "count": 13
     },
     "diesel": {
-      "avg": 2.739,
+      "avg": 2.736,
       "min": 2.476,
       "max": 3.279,
-      "count": 91
+      "count": 93
     },
     "lpg": {
-      "avg": 2.379,
-      "min": 1.779,
-      "max": 3.249,
-      "count": 3
+      "avg": 1.999,
+      "min": 1.999,
+      "max": 1.999,
+      "count": 1
     },
-    "observations_today": 232,
-    "observations_yesterday": 28,
-    "observations_older": 7
+    "observations_today": 220,
+    "observations_yesterday": 25,
+    "observations_older": 8
   },
   "mbie_waterfall": {
     "week_ending": "2026-05-01",
@@ -8582,6 +8590,12 @@
   "news": {
     "nz": [
       {
+        "title": "Channel Infrastructure Announces FY26 Results Release Date - The Globe and Mail",
+        "source": "The Globe and Mail",
+        "published": "Tue, 08 Dec 2026 22:36:05 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSGZ6MG9RWW80eVhweHFZRWgxZWxOVVctcTRFT3NJTVFxaUZmbUstSnRkWVNPUGtxX1ZSSm1yTUIxazJKTlp3cVdqRkt1MFdoMm9wTzJ4T2tCSjRUdnhTczZKbTZwcVVRQ3h3RGFjQzBvRUNnd0paNlZlTkloV1VueHUzMERHY1lpbHUtTnhJOHA3UFJyWjdhbWs4R0ZyNGh0YXMtekJVLXdCeTNjWS1PWkxvc05TZXprT0ZFX2pEcGR3Z0EzTXhqX1BxcVR6VVJTTVZXTDVR?oc=5"
+      },
+      {
         "title": "High-powered backing for tradable petrol quotas at the pump - Newsroom",
         "source": "Newsroom",
         "published": "Wed, 02 Dec 2026 21:00:00 GMT",
@@ -8622,62 +8636,56 @@
         "source": "RNZ",
         "published": "Fri, 30 Oct 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZzZlbjIyd29LQlRTX2tCdUYzUzJvWHA2U2NUX0xxelFZODA1ZW5FM0dqam9iUE0xeW1EUUp6WGJSc3BKLXFzZnFBRTZVMGVSbjZ0amJFSDNVaVVTRVFxbU1nUExaNFFGbS1aTFJGS2RLdW1XUmZCM0R5OWo0cngzLXZmUFNobEY2eFVURWRPTF94ZGx2SHc?oc=5"
-      },
-      {
-        "title": "Air New Zealand's '$6.8m-a-day' problem - NZ Herald",
-        "source": "NZ Herald",
-        "published": "Mon, 26 Oct 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRk12NDBBZ0cxRXRGQ191dHBFcGNMd2JzVWY5VktUc19Ka21JcDlubFZUNXczRHlqbFZaTmFqQU1sQXZZNWdPT0x5azJwLWpzUnJHbVNIRXkxWElaY216MDViMFZ1NDIwV2Y3Q1VaOHFsa0xoTTNWVFk5TF9jOVl4V3VPUTZfbGJnT1dUclZPbDhPTHNvTmtzeTVPYjVrZFVZenlCRzYydU02d2h2Z1ZzT3RZckFTVXM0X3BMUF9nT0VPNmNuak5ZVVE4cjNMYTFQcEF3NlVuNERFWHpkSjVlZk4tQ0VQMTgyRF9OR3NB?oc=5"
       }
     ],
     "global": [
       {
+        "title": "Morgan Stanley cuts Brent crude forecast citing 2027 surplus - Crypto Briefing",
+        "source": "Crypto Briefing",
+        "published": "Wed, 09 Dec 2026 03:03:13 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVNkaWZ5Q0Z1MDNtRG54a0xkMGtKWHpreWFmOE9lUW9pcGJ3MVlIcnJMYUpId2RZbUtCZ1lvT1N6ZFAzM081aUJRZ2JGbzUtVDhxTkJDdlpnRVBkVm1ScTFKY0RDSEs3dTV0NkJtTzJaX2RHLXpSQVVvNGVPdWdXVVBabEx2SWI1a21rS2I1TTZZUQ?oc=5"
+      },
+      {
         "title": "WTI Price Forecast: Crude Oil Tests Critical Trend Support - FXEmpire",
         "source": "FXEmpire",
-        "published": "Tue, 08 Dec 2026 22:16:33 GMT",
+        "published": "Wed, 09 Dec 2026 02:17:45 GMT",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQWZ0N2hsWm5veXQwWDlmSF8zWkNaeUNXMEdUcXVvRUQ1WnIwNzNuNFpacnBIcFJDaXNBczFlSVQxUjRMWDRMck1wS0tobjNaZTJyNjdUSHRLdUpjMFRHWlBQcEd1RVJ6aUx0N21UeEwtQTNHSFJnVm56S3gyOVUzcENpbGZvMEV6bVhaYnI4SmpHZE5vMlRxR1d0cUVVaGRGcFdvWFpFZ0dpWmJo?oc=5"
       },
       {
-        "title": "Concerns Over Middle East Supply Disruptions Lift Crude Oil Prices - Nasdaq",
-        "source": "Nasdaq",
-        "published": "Tue, 08 Dec 2026 21:58:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOell2NkxmUjVwVVRnTXlEaVNpNGZXLXkyRGJ3QVhnMTNtWm5JV3dDMHpJWjgxLVhLalFBaWxIakR0NzBJVWwxZWIxOEhwWXFEYkpnU2Mtc0gtZ0J3ZlZSNDM1b20tVzR4TEFLaFVnQ2U4cHBvNzlsaUxUUlJtenRHZVpiSzFDd0R0Z0FPR0d4OTMxRGwtZXdhWmU1QXVaS0U?oc=5"
+        "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions - Al Jazeera",
+        "source": "Al Jazeera",
+        "published": "Wed, 09 Dec 2026 02:10:11 GMT",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ2Rjel9kT25JUVRpQkwtWDFoYlgxQnNzZk94eU43dk95dFRsbjhLRGlod2NodWxONGpPY1Aza2xpSDc2UUJJTFN5QkRYZEJ1R0tZVDI1Mkg2YWpCLVk2V1IxcGhndml3RzZLVzJfQlJZWXl5RXVWdUFCenBUWFdVbzFIZ3daNFRxSTg1QkxqQm5XR2VwTkNxQXhpRjNRRk9TLVV0NUc5ZWdDOFlDYlg1eUh30gG3AUFVX3lxTE5YWl9YQWo1b3hXUUphTW1oZWNDeXhfT3AyaDliWmcxM0FZUGpzZ0tKSEtxOWwtdWtNWnl1NTVHbTBITU1YNFBGRl92LUlPa1FvUDhPVW9xSVZnT0RhZlNoUFlOVTNVbnpjYkdlbVJoeWRXMHlhR0lHc2twczkyQnQ2M3BQRW1qdjdFcEUwVXpMcTl4dnRCTjB2ZklieFNiUXJYbkhuXzVPRF9TS0R5TjFDQy0xRGtvTQ?oc=5"
       },
       {
-        "title": "Washington Turns the Screws On Iran. Is Moscow Helping Tehran Hold Out? - Radio Free Europe/Radio Liberty",
-        "source": "Radio Free Europe/Radio Liberty",
-        "published": "Tue, 08 Dec 2026 21:29:34 GMT",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaDA1V01rMzNDYU9idlFYUU9UenFnakZkSFY2N2pFUC02RmgwVDN0dVJjTFp2bVNBTWhsa053VUJ1bnh5al81ekdRaHhhSm1Vc2ZuUU83LTJEZ3VTRDN1aXJaQjJhcEFTZ3B1dkQxX0tScFRaZmFDSnlOS2hScmlNcHVSTXdBQlgyb0tIOW1Hb1VRYVJsYUHSAZgBQVVfeXFMUGhGeTRpOW9faEhxSGlHeldJXzQ4a1FCWTRYUWplMElDSmI5VFdLbzRZaGU3cGtZNGFXOGptOFd2eGhvZEhxUlhTdUp2X2Fsa1hZYVFKTTY4ek1XZUZDMkVoS2F4TjlkQ2Rhb0taMEpLR1ZjY2FhVzUyUVZWNUJETmRsWUVrRUlibEJtcEJxSlNvZ2Q3eWZxWVo?oc=5"
+        "title": "Oil edges lower as US crude and fuel inventories rise - The Mighty 790 KFGO",
+        "source": "The Mighty 790 KFGO",
+        "published": "Wed, 09 Dec 2026 01:54:50 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQejdMVEh1UXFqRWNjSk13dGdQSUx2ZzNVT09heUc3a25FMndxUGk4Rm9xdHlsNkRXRXdzdUUtdUc0UTlMMDYtSUdYb3h2SWRjSkEtNXR0eW1wUlI4bExsaVhmQmpYeEtqY2hhLWQwcS05aGkyZl9WdjN2ZW5BQlR2dGJNVHZZYzVBZlE?oc=5"
       },
       {
-        "title": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters",
-        "source": "Reuters",
-        "published": "Tue, 08 Dec 2026 20:54:29 GMT",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5"
+        "title": "Oil Rebounds as Middle East Tanker Attacks Spread; US Signals Tougher Iran Sanctions - bloomingbit",
+        "source": "bloomingbit",
+        "published": "Wed, 09 Dec 2026 00:51:45 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85elo1VkVmSWt2MU5qSFhLNmRQbXA4Y0tXaFNOTXFNN1d3MWphcHlweE1NeEgwWUlQNGxyLXpPcFlnZmxFN2V3UFZkNDM4UnRzaHhwMw?oc=5"
       },
       {
-        "title": "US sanctions four Greek brokers ‘linked to Iranian oil network’ - TradeWinds News",
-        "source": "TradeWinds News",
-        "published": "Tue, 08 Dec 2026 20:48:45 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ2ktYU1ENlgyMGNRek8tcHlfdUU2VmFlYll2bFpGVDluanBwc0JRRjVBeS02cERxTE5zTlF5VHpxb1BSTzJzYXlORGw2RnFEOWlHYTI1NTNLT3hybTRyWXM2VWZlb3lvaWtveWhrU1lFREpSTXZJMlpVZWVxWm9rR0hsVU5DMHhIellkZmhxdHhqaTN0bTFNbmtNb1dCRnVBVFkzeGZWbEZXYnlHUDVDOXJsOA?oc=5"
+        "title": "US targets Iranian oil network tied to Zelenskyy foe who accused Kyiv of serving 'Uncle Sam' - Fox News",
+        "source": "Fox News",
+        "published": "Tue, 08 Dec 2026 23:38:07 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeUQ4LVZGMmRkeGZzbUw4RWx1YUlRWTRobnBLU21uamU1dVVYYTN6X3lYdHRzN0gwandiU25MVEY3bkF1NmtCOVF3cnpaTmVIWTZRSHVkbHhXQlhOZHF6VXhjMHNYcGxLcTlKZlc5TFFwVkpEUVRBVXUxYklOQzFybFhQM1BMOFQ0bDh3clltY0tjNlhJdmRyNUNXckxZZmwxMUt4cFdtRmtMeGvSAbABQVVfeXFMTkZOZ3N5NkJuT0p3OU5uTnF0WVJ0QmRHaXUxTGVFdV9oZUY4RE1oeTFfODZ0T3JSQjdWMEVSQ0F0TVJ6UXZ1WG9sdTdRbXdzblQyUE1ETklDdldpdVRQZUY5Zy0yamFOaDBjaTRlX1NjaXQyTXVZc0V5dmFFU2JRN3p4eXFOSVg3cVc1TXhRLTFCWXFyYWFrOXRWY3FHbWw5aHliSnp6dDg0RFBnU21mLXY?oc=5"
       },
       {
-        "title": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic - Sentinel Colorado",
-        "source": "Sentinel Colorado",
-        "published": "Tue, 08 Dec 2026 20:46:50 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMjhCR2l3ZE9jUzRrdURsV2ZzTGFNWGtxZVVReEJmMTcxcmh5NWpMdGFTeWxiOWVYNENaZTgtWjBrUmVuUW1lOWZTSkhBWDU1dFJKMlRJVGdhYXZFMGRtdkNPYnk1dWR5MXJrSTNKeGJpV2hfZlp6TnUxVFQwUGw2YXVISG1HeEJzZWEzZVVxV3hrQjUzSFNHWTZ4cmozUlBzam9aczdsMi1BVVRhalVXRWFuanlpN0NmR3ZfU0RwNXBCemZNTmpyWnJfZlFXNmJLZVZmaGlpNmV1WGc?oc=5"
+        "title": "Oil prices stabilize despite Middle East tanker attacks - Crypto Briefing",
+        "source": "Crypto Briefing",
+        "published": "Tue, 08 Dec 2026 23:16:21 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYjAyRXR6QUhWRmxfQThkb1Z1S2otS0lpX1RiQjJKUTcyTm9SY21sa3U0dnRVSkNuOWZoMzV0ZjZBSHBFWXg2cU5rbFJhcWtlU19yREJPVzRQeW1jejQ0cDVVZlNOQllNdmhYZmxidnFvQXFlbzhzQ1ZRWGVQQ25QR3I2YXYtemtRZFlF?oc=5"
       },
       {
-        "title": "EIA expects global crude oil to drop to average $85 - Oklahoma Energy Today",
-        "source": "Oklahoma Energy Today",
-        "published": "Tue, 08 Dec 2026 20:36:03 GMT",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XSThGRElNdWJBeF92M1dVdTF1V2VsOFNQOEx2RS14R05WOGljUkdyYmZwZ1hVbVlhQ1B0RTVxa3Q3M0NkQTRJOUxNUllIZUp0elVxMjh5NWV3d1Y2MVh6NFBRLUUzM3dGdWpjOXl0eTc?oc=5"
-      },
-      {
-        "title": "U.S. sanctions shipping network over Iranian oil, Treasury says - WAFF",
-        "source": "WAFF",
-        "published": "Tue, 08 Dec 2026 20:19:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMlJtMlJjcHQ1TnFCa1MtMkota3FIeHhuU1FRVW16aktKLWtTVjBuSzFUQ0J4a0c0X1dMUWxnQ1FIZVZVLXZDNXRCbVg0bnNZTVl5RWhaRkUwQ2tBNTg5ZERlcV9RUURVX1o2dEdRdVZBekx4RlBKRDI3dkw1X2o1Wk9FU0lYTVNkS3RETVotdnozR0EwTnZsT9IBrAFBVV95cUxNN21sUHdxcTNiNXcyUTlSOVYwWEZ0RVlZckljbkZmQWEyX0FjcWptd2JLUlpZVkMwR2dJZU0tVEpaRHA4TlNNRkJvLXFXSmMtR0FyRjNhZ29WWlhuclBVN3dySWp4RW1Pc2dPendLV3d1cF91dzV2eWVSUjlkamVxaVZESlN5N2xhaHpZTEZOTG9OOTlvandpM19JdjZXV3c0d2VmY0ZaZVN2M3dL?oc=5"
+        "title": "US Intelligence Chief Says \"World Does Not Need Iranian Oil\" Amid Fresh Sanctions - NDTV",
+        "source": "NDTV",
+        "published": "Tue, 08 Dec 2026 23:15:51 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd2doekE1MkdWRXU0UVl2aTluVWZPd21yclBDX2dVY0VEaE5QUVA0VTNrUFdhNWpyZjlMdk5WR0F2SlNsM1ZvMXBUY2JINXA2Yms5WXlYcVlSRGx4Z2JBd2htempqWDRTNWtxVEF1NDJfQWUyR2w1dWFvUTBVRWM3UzZXZjY2MHQ2WW1UdUYxNmJMbGlGXzVBUFBkLUVSQnVBUU1jZTFBbl84UnFFTWVtbFJwSHJVZWdQbDRmTG9SYjEtY1HSAcsBQVVfeXFMUEwwcFZTaG50OURqa3djN3pwbG9NODlVY0FTeFg3Z196QUtwX3dXVU56UlVTMkp5MUtrbDVCQ1daSk1mSE9XVEhiWksydVFjY2V4b0dERmVlSjFqTDMyTVRIU0Z4ZGhnelhhUFdma0h2R0FqRGhlN1U1VXFEVXQ4MkZHWHgycFlmWUEySGR4Mk9Lc2V2NW8tT1VIRkgzaWdVclVfVGQxTnBhcEpPRkJsTFlqQUNyb1RvcVdXM2hPWWdHUHZFaTFQZTNWQlk?oc=5"
       }
     ]
   }
