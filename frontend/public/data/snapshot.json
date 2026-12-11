@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-12-11T03:53:35+00:00",
+  "generated_at": "2026-12-11T08:56:04+00:00",
   "fx": {
-    "nzd_per_usd": 1.840223,
-    "as_of": "Thu, 10 Dec 2026 00:02:32 +0000"
+    "nzd_per_usd": 1.861572,
+    "as_of": "Fri, 11 Dec 2026 00:02:31 +0000"
   },
   "crude": {
     "brent": {
-      "latest": 88.09,
-      "latest_date": "2026-12-10",
-      "delta_1d_pct": -1.79,
-      "delta_30d_pct": -23.61,
+      "latest": 84.09,
+      "latest_date": "2026-12-11",
+      "delta_1d_pct": -6.75,
+      "delta_30d_pct": -26.8,
       "series": [
-        {
-          "date": "2025-12-10",
-          "usd": 62.21
-        },
         {
           "date": "2025-12-11",
           "usd": 61.28
@@ -1017,20 +1013,20 @@
         },
         {
           "date": "2026-12-10",
-          "usd": 88.09
+          "usd": 90.18
+        },
+        {
+          "date": "2026-12-11",
+          "usd": 84.09
         }
       ]
     },
     "wti": {
-      "latest": 82.0,
-      "latest_date": "2026-12-10",
-      "delta_1d_pct": -0.01,
-      "delta_30d_pct": -20.22,
+      "latest": 77.88,
+      "latest_date": "2026-12-11",
+      "delta_1d_pct": -4.92,
+      "delta_30d_pct": -23.65,
       "series": [
-        {
-          "date": "2025-12-10",
-          "usd": 58.46
-        },
         {
           "date": "2025-12-11",
           "usd": 57.6
@@ -2033,36 +2029,40 @@
         },
         {
           "date": "2026-12-10",
-          "usd": 82.0
+          "usd": 81.91
+        },
+        {
+          "date": "2026-12-11",
+          "usd": 77.88
         }
       ]
     }
   },
   "nz_retail": {
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-11",
     "regular_91": {
-      "avg": 2.916,
-      "min": 2.466,
-      "max": 3.469,
-      "count": 93
+      "avg": 2.948,
+      "min": 2.676,
+      "max": 3.159,
+      "count": 91
     },
     "premium_95": {
-      "avg": 3.096,
-      "min": 2.626,
-      "max": 3.489,
-      "count": 72
+      "avg": 3.133,
+      "min": 2.686,
+      "max": 3.459,
+      "count": 64
     },
     "premium_98": {
-      "avg": 3.168,
+      "avg": 3.201,
       "min": 2.976,
       "max": 3.379,
-      "count": 10
+      "count": 13
     },
     "diesel": {
-      "avg": 2.7,
-      "min": 2.266,
+      "avg": 2.715,
+      "min": 2.406,
       "max": 3.999,
-      "count": 96
+      "count": 101
     },
     "lpg": {
       "avg": 0.0,
@@ -2070,9 +2070,9 @@
       "max": 0.0,
       "count": 0
     },
-    "observations_today": 261,
-    "observations_yesterday": 0,
-    "observations_older": 10
+    "observations_today": 255,
+    "observations_yesterday": 14,
+    "observations_older": 0
   },
   "mbie_waterfall": {
     "week_ending": "2026-05-01",
@@ -8588,10 +8588,10 @@
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNemdTVy1KRHVUTTJRSEJ2TExMNFlCeDRsNURySlJVTUZ3dTZ6Mm5ibWlEZ0w3MUs3Y3ZXRFRPVE1xVFlTcE1iRUNhZDhZckZQbHJlc2ZUeklRYmhUWDM4UEFzYUl2UHRhT0d2dW1Tc29LMDRYX1BGYjJueHhOak91R19Zd05aT1lGd3AzTk9VcVZJNU5rem9QNU13?oc=5"
       },
       {
-        "title": "Consumer confidence climbs back above 100 as fuel prices ease - RNZ",
+        "title": "Air New Zealand still in the red despite stronger bookings - RNZ",
         "source": "RNZ",
-        "published": "Fri, 27 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSnBoRk5xSlRJR3ZhVXJqQWhqNjJLUVJOeloxNUU0bkl4bmtLZEs2akdEb1k5UGQxbVN0dGJyTmZGZU1VblI1djRXbHRYSWl3Skw4bFlvVGU2ZFhzNzkwQTA4ZzZfb1pvTXRVSFdlZnpBdGVSWXRpNF92UzAtOUxUYWMtVHJ3UnpPVFZ6QTdRU0kwcENfeEZyRVc1MEhBUHRNQzhyZ1Y0WnI?oc=5"
+        "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUVRyYW56T2duN2N6NmhSQzc3d210VVVSNERJVzZLekptOWdyLTVwUXlhRFluc1pfVS1LNW9ReE93UVhiX0VzTUNPWFAxd0NCX2Znd2hCdnc5ZVpKLW1BMVNiYVg5Z2pqZjRYMzBHcWRrRklxaHNZWklVNER4ZjMzWGtfNU52bk9scUZJYXJhdU5fV2x3TjAxc1N6SDQxWmNBV0VfWQ?oc=5"
       },
       {
         "title": "Pair turn fuel price frustration into AI-built carpooling app - The Press",
@@ -8632,52 +8632,52 @@
     ],
     "global": [
       {
-        "title": "Oil heads for weekly loss as supply outlook outweighs Middle East risks - Investing.com",
+        "title": "Oil Prices Fall 3% After Supply Concerns Ease - Forbes Middle East",
+        "source": "Forbes Middle East",
+        "published": "Fri, 11 Dec 2026 08:05:31 GMT",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMzdZc3R0NVFnc21PQlB0c25VYXo3YXVhMmFCQWt6NG1tQUhERF9zbmkwM1FpUUg4TFRxZEtXN29EcmRiTFhVWUJkNTJZTGgyd1hrOGhLbzRjald4b1J3dWFSMkNWNnZsamhITkVYcm4xMHE2OEg1VVRTN2tnLWZQekNPU3k1YzBnRkxmSVVBdldjWGNhWmt3NE9YeEFsQ3RDOV9XeG0zY0c4YTV3MzBRRk9n?oc=5"
+      },
+      {
+        "title": "Oil slides more than 3% as Netanyahu exit, supply outlook weigh - Investing.com",
         "source": "Investing.com",
-        "published": "Fri, 11 Dec 2026 01:21:57 GMT",
+        "published": "Fri, 11 Dec 2026 07:09:24 GMT",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSF9Ha2lnRmV1NGs1WmU4c0xEUzdJUVVPVWlKai1td296SDNWQmJ6eFlWcmRwc3pqdms0dmhqZVRQQ0RkVlhuZ0xNN1dyVWc0Wi1PMVRESE5KU0Mza0ZRUU8zcTJ5bmtfbGxIUnVqZ0Y3YV9VUG5mUkxGQ1MxM3ZreWZDWS1wY24yNjY3bGM1bHJiMnhWeWFsZDRFcFFCYlVaNkgyYjBVMWIxZTVqYnZEcmV4SWN0UFRkcFhsc0hGWWt4MklJVEE?oc=5"
+      },
+      {
+        "title": "November 2026 — Monthly analysis of Russian fossil fuel exports and sanctions - Centre for Research on Energy and Clean Air",
+        "source": "Centre for Research on Energy and Clean Air",
+        "published": "Fri, 11 Dec 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNblpaVDBYOTE5dnp2ZWZNeVVxR05iUlBnWm1zaXlYMGt4NjItTEhrcklpM0ZfY1RPVU5uNlNfSXgtbk4zS1cxZzJhNUgweEtqMmp0SzhTVjdlZ1dzQ053Q2pPWF95dEFHaW5vT2lVYnN5VmFSbTBDX3RBSXkteWd3bjdwOW01RTNfc3Z2WkotQ2pnUGI3bjRndUJVcXVobnkwNEFmSVNhdjNCQQ?oc=5"
+      },
+      {
+        "title": "Oil Prices Slide as Markets Bet on a Middle East Supply Recovery - Crude Oil Prices Today | OilPrice.com",
+        "source": "Crude Oil Prices Today | OilPrice.com",
+        "published": "Fri, 11 Dec 2026 06:15:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMktrQ3lFMUJqczF6MVdBNmNvOG42WnFWR2NfV1RCWWdYRzlWSjN6dXVQaHR4QzdBTFotaEZaNzh4ZDlHWlgwdGVfVjNqeFp4YXZMemI4MGNrRnJPMkEwR01BZ2dPZmozLTBJY3hqVjQ4b09XMlhBYjZJTXh1eVNqZlRvaUVxaUYyNjFVY1dMckRUOWlWVHYzdXlIakk3c0Q3WUloYVh5QWxWbWx4R3Q0ajB5Q1d0OHpjZmdMbNIBwgFBVV95cUxOTlJ0TS1nWXZHOUJndFpMdk5UeURtRnN4eFRjZElwVEhzZENLbVBaWWVzdW04THpZTHFxVjltbFY0VzM1Vl82dzF3UVZIZFdpZS1KNUd2QVBiQ1FTN0NuMW05blpLSkQtdGhINmVlTUxXcExtUXBnMzZXQzRYSmY3Y21jMnFEX2ZwQzU5UktfcGRJajZxOWd0UllDX3hMbHp5M3lsSVY5dGVydmpsc2ZNOGhNUHBLcmQyNkV1ZkE3d1p4UQ?oc=5"
       },
       {
         "title": "Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks - Bloomberg.com",
         "source": "Bloomberg.com",
-        "published": "Fri, 11 Dec 2026 01:15:00 GMT",
+        "published": "Fri, 11 Dec 2026 05:03:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVUdOWGN5UFlyUjJSSVlUQnpRcGlrN05ERzZwRUUzQmxSd1k2YTNvem83alFSdTM5dlpJUDEtWGdvcGU4S2tRVm56Um5uOHpfRlc1TWZ6aThvVkdfXzBoNjZCZ3M4enJMdXU0Tjk2WmdiRnk2dWZGNENNazNYREpvMHBFSGwxa2YtcUtodHRNaldPWDh4SVdnbS1saXFiUQ?oc=5"
       },
       {
-        "title": "Brent crude rises 0.5% on December 10 after tanker attacks - Nation Thailand",
-        "source": "Nation Thailand",
-        "published": "Thu, 10 Dec 2026 23:52:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wMmtDTlZvQ1N4Q2Q3WHJnR19VQmNlei1lOTVjdkxwRm1Qc2FrdDhGN01RSUlmY3RPMWRZZFVuZHdmNlpHSWdRS0FNalQ5TUo4S2doQUVWY1BEZmtDcWo4?oc=5"
+        "title": "Who is Mehdi Shams, the death-row oil trader back in business in UK? - Iran International",
+        "source": "Iran International",
+        "published": "Fri, 11 Dec 2026 04:35:54 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWYW5sZzZxSVNZNHg4OEtDMnhlSVZnME82YV9XV3ZxZHU3SFlBTlFDYkxYb00zcWNrZHdWY3RnZ3VaQTlJRUdVOVlTTFVtT3QyTEE?oc=5"
       },
       {
-        "title": "WTI Price Forecast: Key Pivot Zone Tests Bullish Potential - FXEmpire",
-        "source": "FXEmpire",
-        "published": "Thu, 10 Dec 2026 23:48:52 GMT",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV1E3Nm4tLThfSW1HYW1Va3RKd3VXQ2RvT1dpajRQaFN2VGZkbzJLOGZtX2NIX3VnSklzb3ZQVFFZaE1iU3FDRHNXNXFrUnRTT0NmcVZleW5qRHBhQUNhY3hndVk5QUE4ODR5Q1M0VHNuT2stbEtnWU43a2ZvU1pUV1ZTUk52QzVVRTIwVmxGV1Y0T2ZyeGlGUlpYbGpvOFRjVzZNSE94SXRyd25K?oc=5"
+        "title": "US sanctions Greek shipping firm and global network over Iranian oil trade - safety4sea",
+        "source": "safety4sea",
+        "published": "Thu, 10 Dec 2026 11:02:46 GMT",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcnhQUjk0VjlVdV9Tc29OcndWallac3pvMWVadG9WcU9GLUtGUFprZGctM2dCcTdudUp3OWlJMVdiaW1qSFVUZGxzd2JRSmFMckZpMUk1TWVrS2RfUFNnWktMNEVTTDdiYk1QUUVBMDlVWXd5QXd4OTQ5SWVVZGVvbzk1VzVRc25rZHZIRUw1aGxqQjJadTc3azFoNVF2UFU?oc=5"
       },
       {
-        "title": "WCS crude discount widens to $22.70 below WTI - Investing.com",
-        "source": "Investing.com",
-        "published": "Thu, 10 Dec 2026 22:18:49 GMT",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWlDUWZwcGcyalRVbEZjd3lLYmFydXhoSGJqOVhVelNjVl9hWGxaUjJRci1QaWhLS3JmTVowZEIzR0s3TjRxQ3ZsR2NlYW5laEpFZm5GMjRmZ05fczk0LTlkYWpfVThvdVl4Qmt1XzJ1MGtrN3UydHlDN3JGQVVCblFkdXVDVjV4NzJhaDZkZmpGS05SYm9FR0xFU0dVU1pUcHdGanJuUQ?oc=5"
-      },
-      {
-        "title": "Russian Oil Exports To Türkiye Fall By 51% - Marine News Magazine",
-        "source": "Marine News Magazine",
-        "published": "Thu, 10 Dec 2026 19:34:44 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zVlpzN1BUQWdWc0pkY1gybWVHeGU5T0pxX3VHRzBZaFdnSnlLWlRleEpEbmpWeUtCOEY5TUk3dEFOUndXdG90MmdqaFpCQU00MlV4WFhUNXVWTngyZnZZMGpsSlJmek5ubllsakRYbTNEUzVDZ0pQM3BB?oc=5"
-      },
-      {
-        "title": "Oil and Gas Reaps $1 Trillion Windfall as Gulf Disruption Forces Supply Route Rethink - gCaptain",
-        "source": "gCaptain",
-        "published": "Thu, 10 Dec 2026 19:29:04 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT1FyWkhDSlBXN3lEYkp1SUFFMVE4aDdoaE1xUXdIenRiQ0NVQWplSUd1ZVVoUGJ5YnBUbG9lWVFTYThTUmVCVml3RGlreDZ4dXpnaFdvZERoYjgzUVRHbWRpbmlkYW1nTXFUZWo3eVRsQU93Rk5Wc0g5Y1BZd3NUYUwydVRXM01WOU5fWk1uNE5GdGhqcUdRbTZSOGU3dUZ5WXY1alVvdThzZw?oc=5"
-      },
-      {
-        "title": "WTI crude oil fails to hold above the 100-hour MA, tests trendline support at $81.37 - investingLive",
-        "source": "investingLive",
-        "published": "Thu, 10 Dec 2026 16:36:27 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSGwwVG5jUlhsNXY5WVk4ZllkNTM3d1VxV0k0Z1F0Sy1EcV9OZHRzeWQ1REp6U3hoUlNBZFhDY1ZJX2lCTUpWVW9zZUpad0FaeHJ5bV9mMUE2NGRVYzJsLW94RlVoajdoLVhMeWwwd0lVZWZvdHFhaXh3THlTM3dSRlJvVWdRXzQ3SlA5bVNJcXY2ZTk3eUxyeVo2bUpGUkhINktfVjRMMVlPVGFRQlMybGZRbEkzODV2RkVSSG1B?oc=5"
+        "title": "Europe Tonight: EU unveils China trade shield as Russian oil sneaks past sanctions - Euronews.com",
+        "source": "Euronews.com",
+        "published": "Wed, 09 Dec 2026 17:02:44 GMT",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52M05JZ1VUeUJoLVpYajB4SzV1Y3daVldTazMxSG03eGowemhCZTkya1puR0F1bFdqczJaSTdXMy1xc2VrcU1wRWFHSHVENDgwVXBSa0Fnb0NMT1ZIVkF3QUVGbG05V3luZWVyekxMaW55SkxCX1VqNGFzSQ?oc=5"
       }
     ]
   }
