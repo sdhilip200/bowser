@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:11:43+00:00",
+  "generated_at": "2026-12-12T10:45:58+00:00",
   "fx": {
     "nzd_per_usd": 1.857164,
     "as_of": "Sat, 12 Dec 2026 00:02:32 +0000"
@@ -8624,16 +8624,40 @@
     ],
     "global": [
       {
+        "title": "US extends sanctions waiver for Russian-owned Serbian oil firm - Macau Business",
+        "source": "Macau Business",
+        "published": "Sat, 12 Dec 2026 10:33:24 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc1FBVHQ2X1ZmUzhrWHJpQU1qNHdJTzVEb1VsMHQxQi1lbDFaSFdEWTFfR1YwVFhTVUZIQU5FOWNsOTFScUFwellBb3lpREFvbXFBVjhDRlpIdldaOVJrTDFaVkFSVmd5b2pXREV0al96YkMzdWttdWJVcDVoQUpqMDY0UXA3Nm9sM1o5dUNnOElJZGs?oc=5"
+      },
+      {
+        "title": "EU Agrees on 22nd Sanctions Package Targeting Russia - اسلام تايمز",
+        "source": "اسلام تايمز",
+        "published": "Sat, 12 Dec 2026 09:34:26 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZDdjNTFkQ1BwY3pqOU1nNG5ZYlpuRGVidEdfX1dvZllMUzRibFZYUWw1d0ptd2lKYi1tRHpYQ1JkTUNpWWJxci0zQmNjS2IxanJwNkZDejJIR29QNTgwN1Q5eG9YV2FUT3dnTFdKS3VQUkNkYW1ubEpsZi1qb3BVa3BSY0dHNjQ3bk5CaDBTUzhsbUgtRkpPS0J3RQ?oc=5"
+      },
+      {
         "title": "WTI Crude Oil futures fall to $77 as global supply stabilizes. - CME Group",
         "source": "CME Group",
         "published": "Sat, 12 Dec 2026 08:31:30 GMT",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbTIzazE4VmFlQkxZZ0pRdms5UjJHaVA0VVBlSWYyUktEU1psaHo3OW9TNnljeUlSZGU1Z1dkTklOUTFQWHRibjA5blBLYmRYdm1YM1ZhQW9RN3RYZzl0ZFNNbWw3UUJJZmZrLWNuUkNlN190T1l1Wkl1eElVcUFVNzVxT3JDNVl2aVh1OFoyNG1sbGVqR2RNZFhnZmljalN3dEd3M3BsdGQwV05LVldB?oc=5"
       },
       {
+        "title": "Oil Prices Fall as New Israeli Government Eases Risk of Unilateral Iran Attack - Haaretz",
+        "source": "Haaretz",
+        "published": "Sat, 12 Dec 2026 06:55:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNUmFvaDdRTF84VkZBU3h3NkNVdEk3cGFlX1FydEZ4d29wV0FmWFR6Nm1XUTVnZy1yekxucklPWVlFLXVIYjNSUWZFUktYdjNpN09oSTNobjJmbGlzVUZVYzZiMi1QMnBZaFhISHpxcDg3Unl3OWZ4aGQtVEpmN0dZZUdobzd5Y2pMOE81NDktZlN4aThjMGRiV2RGMzhwUlVzUUlVNkNnTml1Q2RQMkpTTjlTUlVKM09uNUx6NDRhNWJtWWZwQm1OZU5YeTlxbzluQ3FpelhQaDNvVlVSbUtBN0l4dFZLNnJqakk2eHlia1hfcmlsSnBlT0lzcjhFdm5oeEc1cWFHOTlFUQ?oc=5"
+      },
+      {
         "title": "Iran is running out of money as Trump's sanctions squeeze the regime - The Jerusalem Post",
         "source": "The Jerusalem Post",
         "published": "Sat, 12 Dec 2026 02:56:38 GMT",
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6UkVOUS1uY21SMWwycTIyWUlYTkJYUHNlc2d1eW9ua0ZVNFVWczktT3gzT1RLYmpBTC1lcEtRNTA5M0RPbEtDR3FkMGlMd2hvLXNZS2RNbw?oc=5"
+      },
+      {
+        "title": "Brent falls 6% on Dec 11 after US House votes to curb US involvement in Iran war - Nation Thailand",
+        "source": "Nation Thailand",
+        "published": "Fri, 11 Dec 2026 23:37:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YZWc4N1Y4MXZiWnlwVkd1WlQzVTIwa3ZXckVQdERCV2FjUUFlYjY5MWsxQ1UzcFJ5WHlZRHcyZVAtN2NfNnVwbXhrNHl3NnpsZUxleVQ5Ukp2VFk1Tk1N?oc=5"
       },
       {
         "title": "Brent crude oil price on Dec 11, 2026 at 5:00 PM EST - Robinhood",
@@ -8646,30 +8670,6 @@
         "source": "EnergyNow.com",
         "published": "Fri, 11 Dec 2026 22:37:52 GMT",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTzJ2Rmxmd19zVGUwVzJ3bzdEeHp4NTczY0tCM0MxYzlnNUU5UTRIZk45cndabTA0TnNoblRoc1FsWE12bTYtWGVHSWhkdEpBcnNYeDExZC1XWFN5SWhjS20ySEh4M1pHeFJ0RTFaSW9DT0JXYlMzNzdHS1dsWFUxWVZISjNMT045RkZoZmZDOFRHT3pFNHVDTVc0TlJEZVo5cVdMajNZSERCSmJH?oc=5"
-      },
-      {
-        "title": "What to make of the dip in global oil prices - Axios",
-        "source": "Axios",
-        "published": "Fri, 11 Dec 2026 22:12:27 GMT",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nNHdtNFpwak9ncHhrUU02VTFjVUdUQ3ctQmlXU2lNNnk2NVNwZ1JBUzliRFZjTF9ha2lMcmQtU25Wdms1MU91Y2tlT09QN3VsaU10VElNcmV5QXFBQmpOdkh5VTR6XzJmNGhubnBKaw?oc=5"
-      },
-      {
-        "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters",
-        "source": "Reuters",
-        "published": "Fri, 11 Dec 2026 22:01:44 GMT",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5"
-      },
-      {
-        "title": "CLOSING THE WEEK: Oil Prices Plunge on Iran Peace Hopes — WTI and Brent Lose More Than 7% for the Week - EnergyNow.com",
-        "source": "EnergyNow.com",
-        "published": "Fri, 11 Dec 2026 21:59:42 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNzNjVmdWUF8wdU85SEhqbTYtMkw3RnAzRnR6cll2MzdvSjgyX25nX3llZ1c5cXNBY1czOFRTai1HZVllOW1sVGVUS0o5MzhUOVJMWDhMMlhfekNUWWFxQk82MVhXRHRqTTNQZDgzMjgxdHpjdjBqVzFxVTBxUzZvN3gxamxZUWtXS2VEbnhyME1WNEx6aFBHVGFqMGw0eVByNTNmTVoxVGNjTVVtU0xhQ24ydXQ1RGdwTkp1dUJKRzZ0aWxWRWxwbg?oc=5"
-      },
-      {
-        "title": "Consolidated oil market breaks out on possible peace - Oil & Gas Journal",
-        "source": "Oil & Gas Journal",
-        "published": "Fri, 11 Dec 2026 21:54:27 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ0kwTnpuYkZ0dTNTMlc0WE1DdGFPNVF2TGdTN2lfZFRzcWEzY3FkaGRZbWZEanZxWlZNTWg4Y1JaZEhEN094M3FvVmtjeFMyOHZkOTdCTTE0bmt1YUp1cUN2QUcteE9PdTVJT2h0QkNMcmszREJ4TEM0cHhwZ2RwWnVad01ZNzR3Z2hIU1kzbzVZTUdpd2NLTDNYNDItSTBPaVR5Yll0SjRkX2lrazVhN3dnOXVxaHRjZ2JWZnJqOW5uZw?oc=5"
       }
     ]
   }
