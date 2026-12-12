@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-12-11T20:43:25+00:00",
+  "generated_at": "2026-12-12T09:11:43+00:00",
   "fx": {
-    "nzd_per_usd": 1.861572,
-    "as_of": "Fri, 11 Dec 2026 00:02:31 +0000"
+    "nzd_per_usd": 1.857164,
+    "as_of": "Sat, 12 Dec 2026 00:02:32 +0000"
   },
   "crude": {
     "brent": {
-      "latest": 84.09,
+      "latest": 84.77,
       "latest_date": "2026-12-11",
-      "delta_1d_pct": -6.75,
-      "delta_30d_pct": -26.8,
+      "delta_1d_pct": -6.0,
+      "delta_30d_pct": -26.21,
       "series": [
-        {
-          "date": "2025-12-11",
-          "usd": 61.28
-        },
         {
           "date": "2025-12-12",
           "usd": 61.12
@@ -1017,20 +1013,16 @@
         },
         {
           "date": "2026-12-11",
-          "usd": 84.09
+          "usd": 84.77
         }
       ]
     },
     "wti": {
-      "latest": 77.88,
+      "latest": 77.2,
       "latest_date": "2026-12-11",
-      "delta_1d_pct": -4.92,
-      "delta_30d_pct": -23.65,
+      "delta_1d_pct": -5.75,
+      "delta_30d_pct": -24.31,
       "series": [
-        {
-          "date": "2025-12-11",
-          "usd": 57.6
-        },
         {
           "date": "2025-12-12",
           "usd": 57.44
@@ -2033,36 +2025,36 @@
         },
         {
           "date": "2026-12-11",
-          "usd": 77.88
+          "usd": 77.2
         }
       ]
     }
   },
   "nz_retail": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-12",
     "regular_91": {
       "avg": 2.948,
       "min": 2.676,
-      "max": 3.159,
-      "count": 91
+      "max": 3.199,
+      "count": 84
     },
     "premium_95": {
-      "avg": 3.133,
+      "avg": 3.142,
       "min": 2.686,
-      "max": 3.459,
-      "count": 64
+      "max": 3.519,
+      "count": 55
     },
     "premium_98": {
-      "avg": 3.201,
+      "avg": 3.234,
       "min": 2.976,
-      "max": 3.379,
-      "count": 13
+      "max": 3.409,
+      "count": 15
     },
     "diesel": {
-      "avg": 2.715,
+      "avg": 2.708,
       "min": 2.406,
       "max": 3.999,
-      "count": 101
+      "count": 87
     },
     "lpg": {
       "avg": 0.0,
@@ -2070,9 +2062,9 @@
       "max": 0.0,
       "count": 0
     },
-    "observations_today": 255,
-    "observations_yesterday": 14,
-    "observations_older": 0
+    "observations_today": 200,
+    "observations_yesterday": 26,
+    "observations_older": 15
   },
   "mbie_waterfall": {
     "week_ending": "2026-05-01",
@@ -8582,6 +8574,12 @@
   "news": {
     "nz": [
       {
+        "title": "High-powered backing for tradable petrol quotas at the pump - Newsroom",
+        "source": "Newsroom",
+        "published": "Thu, 03 Dec 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNemdTVy1KRHVUTTJRSEJ2TExMNFlCeDRsNURySlJVTUZ3dTZ6Mm5ibWlEZ0w3MUs3Y3ZXRFRPVE1xVFlTcE1iRUNhZDhZckZQbHJlc2ZUeklRYmhUWDM4UEFzYUl2UHRhT0d2dW1Tc29LMDRYX1BGYjJueHhOak91R19Zd05aT1lGd3AzTk9VcVZJNU5rem9QNU13?oc=5"
+      },
+      {
         "title": "Air New Zealand still in the red despite stronger bookings - RNZ",
         "source": "RNZ",
         "published": "Tue, 01 Dec 2026 08:00:00 GMT",
@@ -8618,66 +8616,60 @@
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZzZlbjIyd29LQlRTX2tCdUYzUzJvWHA2U2NUX0xxelFZODA1ZW5FM0dqam9iUE0xeW1EUUp6WGJSc3BKLXFzZnFBRTZVMGVSbjZ0amJFSDNVaVVTRVFxbU1nUExaNFFGbS1aTFJGS2RLdW1XUmZCM0R5OWo0cngzLXZmUFNobEY2eFVURWRPTF94ZGx2SHc?oc=5"
       },
       {
-        "title": "Air New Zealand's '$6.8m-a-day' problem - NZ Herald",
-        "source": "NZ Herald",
-        "published": "Mon, 26 Oct 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRk12NDBBZ0cxRXRGQ191dHBFcGNMd2JzVWY5VktUc19Ka21JcDlubFZUNXczRHlqbFZaTmFqQU1sQXZZNWdPT0x5azJwLWpzUnJHbVNIRXkxWElaY216MDViMFZ1NDIwV2Y3Q1VaOHFsa0xoTTNWVFk5TF9jOVl4V3VPUTZfbGJnT1dUclZPbDhPTHNvTmtzeTVPYjVrZFVZenlCRzYydU02d2h2Z1ZzT3RZckFTVXM0X3BMUF9nT0VPNmNuak5ZVVE4cjNMYTFQcEF3NlVuNERFWHpkSjVlZk4tQ0VQMTgyRF9OR3NB?oc=5"
-      },
-      {
-        "title": "Fuel, electricity & gas prices jump in September year, but not as much as onion prices - Interest.co.nz",
-        "source": "Interest.co.nz",
-        "published": "Fri, 16 Oct 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeVR4OGpNR1AzU1dsQ3NsbXd1ejI2Y2JtaWZaeXRMUXRxbXVld3V5clJtalFQMkxTeTNFcmRjQllCaW9XNjJPcUptRTRGREpMVmpBTVFaZ01EX0YzQXNqWTFzdUc2OHFuMV9oS1g2VlMxVmtScXRzbHItc0hWU0VNZFFEWVlmZTVfbzJuc2NSRXppN0t4blBOeTNpaTZocVFiMi1ZTlJ0V0NHVHlJZ1l2THYwSk5Xck44Y0FvWA?oc=5"
+        "title": "Petrol and diesel prices set to rise as import costs climb - AutoTalk",
+        "source": "AutoTalk",
+        "published": "Fri, 30 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSmxoOXJHVkVSdWdoTTJ6NVpBOWo3cXNHYlE0bDItWFk2OFdFemMxaDRIYUtzdG1VX3VBNmFmSGNZLVp4VWR6Tk5saFMxTUVYd0stUWN2cUFrUnEwUFIyaTROUnBxUjVSckRCUEE3SDF1Q25jWFk0V0IzZG83OUpSX2Z0c1ltSkEwM3c?oc=5"
       }
     ],
     "global": [
       {
-        "title": "Oil Tumbles Amid Broader Risk-Off Mood, Supply Outlook - WSJ",
-        "source": "WSJ",
-        "published": "Fri, 11 Dec 2026 19:18:45 GMT",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWmt4WEtONFZDejJmcVRjS3N2dHpqU0FObVpldW1nRHZMUEFORElyMlZKY3BYZVhmM2p2Nm9FQURmcHRCRmZnT0NsaFdOVE9MN2NUVkZwQUtyNFBDYUxLOFd4MldqZEYzcnd3Ml9uME8wSWM2Rml4RXVrQkd0dGdwNkllSzVPWkRvM09IUnAzZWpkRmZkeXdDLW0yMzF4bmxCNDE0ZA?oc=5"
+        "title": "WTI Crude Oil futures fall to $77 as global supply stabilizes. - CME Group",
+        "source": "CME Group",
+        "published": "Sat, 12 Dec 2026 08:31:30 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbTIzazE4VmFlQkxZZ0pRdms5UjJHaVA0VVBlSWYyUktEU1psaHo3OW9TNnljeUlSZGU1Z1dkTklOUTFQWHRibjA5blBLYmRYdm1YM1ZhQW9RN3RYZzl0ZFNNbWw3UUJJZmZrLWNuUkNlN190T1l1Wkl1eElVcUFVNzVxT3JDNVl2aVh1OFoyNG1sbGVqR2RNZFhnZmljalN3dEd3M3BsdGQwV05LVldB?oc=5"
       },
       {
-        "title": "Crude Prices Plunge to 4-Month Low With A Focus on 2027 Surplus - Nasdaq",
-        "source": "Nasdaq",
-        "published": "Fri, 11 Dec 2026 18:43:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbUNrLUN1UXdBck4ySndPUGw1NDZIeEdjYnc0WFlDN2N6czhCY2x0aHdpNjFjWjdfUDU0Rng1V0NGUkQ3b1puTXFwY0pIM01ITTNIRmNXcV9VbXV6MUxfUUxIbGtkTGZULXdRbUktMGtHMkNsTjNzcDFkajMyU1BqcnR6cXE3QWloUUE?oc=5"
+        "title": "Iran is running out of money as Trump's sanctions squeeze the regime - The Jerusalem Post",
+        "source": "The Jerusalem Post",
+        "published": "Sat, 12 Dec 2026 02:56:38 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6UkVOUS1uY21SMWwycTIyWUlYTkJYUHNlc2d1eW9ua0ZVNFVWczktT3gzT1RLYmpBTC1lcEtRNTA5M0RPbEtDR3FkMGlMd2hvLXNZS2RNbw?oc=5"
       },
       {
-        "title": "What does Romania say on India buying oil from Russia? Watch here. - Howl.Link",
-        "source": "Howl.Link",
-        "published": "Fri, 11 Dec 2026 17:46:47 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5sV1JoejBuRmxoNEgwSTFDVjI4ZnE1TWxhLXM1OG9JRHFoV3FuZVJhYWhnQ2JHd2ZXRzI4?oc=5"
+        "title": "Brent crude oil price on Dec 11, 2026 at 5:00 PM EST - Robinhood",
+        "source": "Robinhood",
+        "published": "Fri, 11 Dec 2026 23:17:15 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeWdPdm93RTYydjd4Q0RqRW1WWmZqNm5xUnpuemJPSDFzWFZ6czh0ZUc5ZmE3UGUxcnkwUlNyei01aHJDX0VVblhIWGFuOGp4VEUtZ01PTVROZ01uSExEMmZmSWg2Nk15Q3hfYTdMeGs5WXZMSU5KdW92N1prVjlneXJNZ2hDaC1YamkwME1SbjNlb2xKNnpjZDd5S0w3T1M4ZzBpa1BWWVdReFNfcXlWYmV5MGRZQzFfbWdLbXJ6MFpFMFd1UG5zVVZB?oc=5"
       },
       {
-        "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - The Guardian",
-        "source": "The Guardian",
-        "published": "Fri, 11 Dec 2026 17:42:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTNkMnhWNENIXzBvNEFiV0lrTzZWcTdHQTdhQVVaQWt6bC1BMjhBTG03V2hBMVN2eHFXdEVCNEkzVG82X2l5NzM2eVptWmRrbW9QMDhWeUVSTWM2REN4ZkM5dlh1MV9BS0VzdDJhX0tkbnJmaG10QktOSFZrbHBaUHBZZmtaQS1rczRzR0xLc3BxVncyMlQ5QW04MTkzSkxody1WWWJTMzk?oc=5"
-      },
-      {
-        "title": "IEA cuts 2027 oil supply forecast as disruptions intensify - Oil & Gas Journal",
-        "source": "Oil & Gas Journal",
-        "published": "Fri, 11 Dec 2026 17:28:51 GMT",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ0s0bWtUWEctWUtORnplNUJYS0QxbkduTldfQWlZaDR4TWpHbzFtOHowVG9CeWdNR29wX3VCS0ZjeFhGaWdrNlUwYS1GV3JsQUdvOVlnc1lXNnRWVnJrZ05teFJTd0psdGZJelVzVTdxMFRhYXN2cTFaN2UtZDB5ZUlNdHh6TDRvVHJzMURkeHh6UHVfemtxVXNsdGFkQWpPc0JiUFRRWnpCQUNxQ2s0NFZ0a1RJNVdGSmZud09YcHRqZExrOXc?oc=5"
-      },
-      {
-        "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters",
-        "source": "Reuters",
-        "published": "Fri, 11 Dec 2026 17:28:47 GMT",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5"
+        "title": "Global Oil Inventories Depleted, Next Price Spike Could Roil Economies, Markets - EnergyNow.com",
+        "source": "EnergyNow.com",
+        "published": "Fri, 11 Dec 2026 22:37:52 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTzJ2Rmxmd19zVGUwVzJ3bzdEeHp4NTczY0tCM0MxYzlnNUU5UTRIZk45cndabTA0TnNoblRoc1FsWE12bTYtWGVHSWhkdEpBcnNYeDExZC1XWFN5SWhjS20ySEh4M1pHeFJ0RTFaSW9DT0JXYlMzNzdHS1dsWFUxWVZISjNMT045RkZoZmZDOFRHT3pFNHVDTVc0TlJEZVo5cVdMajNZSERCSmJH?oc=5"
       },
       {
         "title": "What to make of the dip in global oil prices - Axios",
         "source": "Axios",
-        "published": "Fri, 11 Dec 2026 17:16:22 GMT",
+        "published": "Fri, 11 Dec 2026 22:12:27 GMT",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nNHdtNFpwak9ncHhrUU02VTFjVUdUQ3ctQmlXU2lNNnk2NVNwZ1JBUzliRFZjTF9ha2lMcmQtU25Wdms1MU91Y2tlT09QN3VsaU10VElNcmV5QXFBQmpOdkh5VTR6XzJmNGhubnBKaw?oc=5"
       },
       {
-        "title": "The United States extended the sanctions waiver for the Serbian oil company controlled by Russians - Українські Національні Новини (УНН)",
-        "source": "Українські Національні Новини (УНН)",
-        "published": "Fri, 11 Dec 2026 16:19:53 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSWpXSXdQZUkyTm1wajNjVmpxTUR3c2ZvdjRKOThWaFlOeExnNExVT2s3SUZnWFZoZDNCR1RHM3dTS09rQTV3OGxnQlo2YVZ2R3FsUUZ2TjNFUTdqLVhaSkM4MklRR0R6WUdiWFZIcGxxdXBTcjRoMEZDT3RmYXRkczZlVWRaQ0d1VlR4UFVJVG9EdGZQVkt5N24zeVRXTlYyUkFFbE9aTEhGUDlWcFZydFc5MW5vODVCN1YwdHVn0gG8AUFVX3lxTFB6THFJbGhSdGRkcDJnamdUb3B1UC1CWlZKVzZtajc4MVg3RnUtZ1BlX0JPak81ZGZlenBGUjNtSWp3ellnNDN5bGxIZ0VsZXNUdWd2Y2NZUk50ZzBscXJpSnJiVUM5RzlJSlRzZS12OGhzNVl5Sm56V0tjNzNGdWU1cVlFQi1wYlBZU0U3bGpKMUlEZmJhY2tiaDFsU0tNN3piWFhobmEzek1EaHpZcHZSX1RGOEFFaGtldkU1?oc=5"
+        "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters",
+        "source": "Reuters",
+        "published": "Fri, 11 Dec 2026 22:01:44 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5"
+      },
+      {
+        "title": "CLOSING THE WEEK: Oil Prices Plunge on Iran Peace Hopes — WTI and Brent Lose More Than 7% for the Week - EnergyNow.com",
+        "source": "EnergyNow.com",
+        "published": "Fri, 11 Dec 2026 21:59:42 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNzNjVmdWUF8wdU85SEhqbTYtMkw3RnAzRnR6cll2MzdvSjgyX25nX3llZ1c5cXNBY1czOFRTai1HZVllOW1sVGVUS0o5MzhUOVJMWDhMMlhfekNUWWFxQk82MVhXRHRqTTNQZDgzMjgxdHpjdjBqVzFxVTBxUzZvN3gxamxZUWtXS2VEbnhyME1WNEx6aFBHVGFqMGw0eVByNTNmTVoxVGNjTVVtU0xhQ24ydXQ1RGdwTkp1dUJKRzZ0aWxWRWxwbg?oc=5"
+      },
+      {
+        "title": "Consolidated oil market breaks out on possible peace - Oil & Gas Journal",
+        "source": "Oil & Gas Journal",
+        "published": "Fri, 11 Dec 2026 21:54:27 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ0kwTnpuYkZ0dTNTMlc0WE1DdGFPNVF2TGdTN2lfZFRzcWEzY3FkaGRZbWZEanZxWlZNTWg4Y1JaZEhEN094M3FvVmtjeFMyOHZkOTdCTTE0bmt1YUp1cUN2QUcteE9PdTVJT2h0QkNMcmszREJ4TEM0cHhwZ2RwWnVad01ZNzR3Z2hIU1kzbzVZTUdpd2NLTDNYNDItSTBPaVR5Yll0SjRkX2lrazVhN3dnOXVxaHRjZ2JWZnJqOW5uZw?oc=5"
       }
     ]
   }
