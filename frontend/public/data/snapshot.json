@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-12-13T02:46:02+00:00",
+  "generated_at": "2026-12-13T07:20:17+00:00",
   "fx": {
-    "nzd_per_usd": 1.857164,
-    "as_of": "Sat, 12 Dec 2026 00:02:32 +0000"
+    "nzd_per_usd": 1.856944,
+    "as_of": "Sun, 13 Dec 2026 00:02:32 +0000"
   },
   "crude": {
     "brent": {
-      "latest": 84.77,
+      "latest": 83.04,
       "latest_date": "2026-12-11",
-      "delta_1d_pct": -6.0,
-      "delta_30d_pct": -26.21,
+      "delta_1d_pct": -7.92,
+      "delta_30d_pct": -27.72,
       "series": [
-        {
-          "date": "2025-12-12",
-          "usd": 61.12
-        },
         {
           "date": "2025-12-15",
           "usd": 60.56
@@ -1013,7 +1009,7 @@
         },
         {
           "date": "2026-12-11",
-          "usd": 84.77
+          "usd": 83.04
         }
       ]
     },
@@ -1023,10 +1019,6 @@
       "delta_1d_pct": -5.75,
       "delta_30d_pct": -24.31,
       "series": [
-        {
-          "date": "2025-12-12",
-          "usd": 57.44
-        },
         {
           "date": "2025-12-15",
           "usd": 56.82
@@ -2031,30 +2023,30 @@
     }
   },
   "nz_retail": {
-    "as_of": "2026-12-12",
+    "as_of": "2026-12-13",
     "regular_91": {
-      "avg": 2.948,
+      "avg": 2.942,
       "min": 2.676,
-      "max": 3.199,
-      "count": 84
+      "max": 3.159,
+      "count": 77
     },
     "premium_95": {
-      "avg": 3.142,
+      "avg": 3.116,
       "min": 2.686,
-      "max": 3.519,
-      "count": 55
+      "max": 3.299,
+      "count": 43
     },
     "premium_98": {
-      "avg": 3.234,
+      "avg": 3.247,
       "min": 2.976,
-      "max": 3.409,
+      "max": 3.469,
       "count": 15
     },
     "diesel": {
-      "avg": 2.708,
+      "avg": 2.704,
       "min": 2.406,
       "max": 3.999,
-      "count": 87
+      "count": 83
     },
     "lpg": {
       "avg": 0.0,
@@ -2062,9 +2054,9 @@
       "max": 0.0,
       "count": 0
     },
-    "observations_today": 200,
-    "observations_yesterday": 26,
-    "observations_older": 15
+    "observations_today": 169,
+    "observations_yesterday": 8,
+    "observations_older": 41
   },
   "mbie_waterfall": {
     "week_ending": "2026-05-01",
@@ -8574,22 +8566,16 @@
   "news": {
     "nz": [
       {
-        "title": "Air New Zealand still in the red despite stronger bookings - RNZ",
-        "source": "RNZ",
-        "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUVRyYW56T2duN2N6NmhSQzc3d210VVVSNERJVzZLekptOWdyLTVwUXlhRFluc1pfVS1LNW9ReE93UVhiX0VzTUNPWFAxd0NCX2Znd2hCdnc5ZVpKLW1BMVNiYVg5Z2pqZjRYMzBHcWRrRklxaHNZWklVNER4ZjMzWGtfNU52bk9scUZJYXJhdU5fV2x3TjAxc1N6SDQxWmNBV0VfWQ?oc=5"
+        "title": "High-powered backing for tradable petrol quotas at the pump - Newsroom",
+        "source": "Newsroom",
+        "published": "Thu, 03 Dec 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNemdTVy1KRHVUTTJRSEJ2TExMNFlCeDRsNURySlJVTUZ3dTZ6Mm5ibWlEZ0w3MUs3Y3ZXRFRPVE1xVFlTcE1iRUNhZDhZckZQbHJlc2ZUeklRYmhUWDM4UEFzYUl2UHRhT0d2dW1Tc29LMDRYX1BGYjJueHhOak91R19Zd05aT1lGd3AzTk9VcVZJNU5rem9QNU13?oc=5"
       },
       {
         "title": "Consumer confidence climbs back above 100 as fuel prices ease - RNZ",
         "source": "RNZ",
         "published": "Fri, 27 Nov 2026 08:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSnBoRk5xSlRJR3ZhVXJqQWhqNjJLUVJOeloxNUU0bkl4bmtLZEs2akdEb1k5UGQxbVN0dGJyTmZGZU1VblI1djRXbHRYSWl3Skw4bFlvVGU2ZFhzNzkwQTA4ZzZfb1pvTXRVSFdlZnpBdGVSWXRpNF92UzAtOUxUYWMtVHJ3UnpPVFZ6QTdRU0kwcENfeEZyRVc1MEhBUHRNQzhyZ1Y0WnI?oc=5"
-      },
-      {
-        "title": "Pair turn fuel price frustration into AI-built carpooling app - The Press",
-        "source": "The Press",
-        "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPendCM3FkN0tFMUlKMnJCaHA2cFZKdnhpQ3BidjU0WDc5VXpranNHZmEwdDFJUU9IZ3dqemdBRTBUT0NDOG9RWjVocUZjRndGRW41Nmw2eEJHZTVfa2tDQUxZcVZRWklYbEk1blIwRm9WdFR1Q0laMmUyMEFRVUNjUWw3aFpucmhmcVNCanBUTEx2d1NFandjSmlPenYxU2U4ZEZn?oc=5"
       },
       {
         "title": "Will petrol prices soften further ahead of Christmas? - 1News",
@@ -8620,6 +8606,12 @@
         "source": "NZ Herald",
         "published": "Mon, 26 Oct 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRk12NDBBZ0cxRXRGQ191dHBFcGNMd2JzVWY5VktUc19Ka21JcDlubFZUNXczRHlqbFZaTmFqQU1sQXZZNWdPT0x5azJwLWpzUnJHbVNIRXkxWElaY216MDViMFZ1NDIwV2Y3Q1VaOHFsa0xoTTNWVFk5TF9jOVl4V3VPUTZfbGJnT1dUclZPbDhPTHNvTmtzeTVPYjVrZFVZenlCRzYydU02d2h2Z1ZzT3RZckFTVXM0X3BMUF9nT0VPNmNuak5ZVVE4cjNMYTFQcEF3NlVuNERFWHpkSjVlZk4tQ0VQMTgyRF9OR3NB?oc=5"
+      },
+      {
+        "title": "Fuel, electricity & gas prices jump in September year, but not as much as onion prices - Interest.co.nz",
+        "source": "Interest.co.nz",
+        "published": "Fri, 16 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeVR4OGpNR1AzU1dsQ3NsbXd1ejI2Y2JtaWZaeXRMUXRxbXVld3V5clJtalFQMkxTeTNFcmRjQllCaW9XNjJPcUptRTRGREpMVmpBTVFaZ01EX0YzQXNqWTFzdUc2OHFuMV9oS1g2VlMxVmtScXRzbHItc0hWU0VNZFFEWVlmZTVfbzJuc2NSRXppN0t4blBOeTNpaTZocVFiMi1ZTlJ0V0NHVHlJZ1l2THYwSk5Xck44Y0FvWA?oc=5"
       }
     ],
     "global": [
@@ -8642,16 +8634,22 @@
         "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPazQ2SG82T19Wcm12NThMQV9aenQ5YTlTRVJSSXFRQUFmQ1AzLWl2MkNVS0dBUmRhMkYwUlFGQnlQb2VRYUV5dVpwZjhGR29LMENZNmRNQnJkeW1oWDVvdjI4MkgtU0JKMW8xUndaeWFrWHF4TnBodUVTd1huU3FjbXNWMFNVZU9DT0FfU0xNN3ViZFpfUWlzTTdGS3lIbmhnM1RaVzJtUjFvUGlhSFV0X2ttcEdtR2F6Q18wa0gyY2lnZDM0R0tYYURhSThjNFdPYnRnb3hNMWt4eDB2RjRNUlp1cHd0emNyM1c2TnZkcFFMRkdyTk5ETWQzalJGVnF4QTFRNHBYUkE1SS1IS0hnTDNqa3ZTVUxtd2g4SA?oc=5"
       },
       {
+        "title": "US extends sanctions waiver for Russian-owned Serbian oil firm - Macau Business",
+        "source": "Macau Business",
+        "published": "Sat, 12 Dec 2026 10:33:24 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc1FBVHQ2X1ZmUzhrWHJpQU1qNHdJTzVEb1VsMHQxQi1lbDFaSFdEWTFfR1YwVFhTVUZIQU5FOWNsOTFScUFwellBb3lpREFvbXFBVjhDRlpIdldaOVJrTDFaVkFSVmd5b2pXREV0al96YkMzdWttdWJVcDVoQUpqMDY0UXA3Nm9sM1o5dUNnOElJZGs?oc=5"
+      },
+      {
+        "title": "EU Agrees on 22nd Sanctions Package Targeting Russia - اسلام تايمز",
+        "source": "اسلام تايمز",
+        "published": "Sat, 12 Dec 2026 09:34:26 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZDdjNTFkQ1BwY3pqOU1nNG5ZYlpuRGVidEdfX1dvZllMUzRibFZYUWw1d0ptd2lKYi1tRHpYQ1JkTUNpWWJxci0zQmNjS2IxanJwNkZDejJIR29QNTgwN1Q5eG9YV2FUT3dnTFdKS3VQUkNkYW1ubEpsZi1qb3BVa3BSY0dHNjQ3bk5CaDBTUzhsbUgtRkpPS0J3RQ?oc=5"
+      },
+      {
         "title": "WTI Crude Oil futures fall to $77 as global supply stabilizes. - CME Group",
         "source": "CME Group",
         "published": "Sat, 12 Dec 2026 08:31:30 GMT",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbTIzazE4VmFlQkxZZ0pRdms5UjJHaVA0VVBlSWYyUktEU1psaHo3OW9TNnljeUlSZGU1Z1dkTklOUTFQWHRibjA5blBLYmRYdm1YM1ZhQW9RN3RYZzl0ZFNNbWw3UUJJZmZrLWNuUkNlN190T1l1Wkl1eElVcUFVNzVxT3JDNVl2aVh1OFoyNG1sbGVqR2RNZFhnZmljalN3dEd3M3BsdGQwV05LVldB?oc=5"
-      },
-      {
-        "title": "Treasury Department Targets Iran’s Oil Network - The Presidential Prayer Team",
-        "source": "The Presidential Prayer Team",
-        "published": "Sat, 12 Dec 2026 08:30:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc2sybkRPeWhFUlpYcXRSaExSZ09RTkdMRkFmZTN3RmhnQ2RFX01YbnBMQ3BVZ3BQUWNNRWZOb3JsaEEyRnRyMGkydlVCYzhUWTduREtneG5XSXBJT0lPWGtGd0RfMDR0aXlSWkRoR3NrY0lQTDl5S2xXa1pqaFFiRVpURUJYR2pPaUtWUEJuckFIVFprMDlxYTRsM2Q?oc=5"
       },
       {
         "title": "Brent crude oil price on Dec 11, 2026 at 5:00 PM EST - Robinhood",
@@ -8664,12 +8662,6 @@
         "source": "EnergyNow.com",
         "published": "Fri, 11 Dec 2026 22:37:52 GMT",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTzJ2Rmxmd19zVGUwVzJ3bzdEeHp4NTczY0tCM0MxYzlnNUU5UTRIZk45cndabTA0TnNoblRoc1FsWE12bTYtWGVHSWhkdEpBcnNYeDExZC1XWFN5SWhjS20ySEh4M1pHeFJ0RTFaSW9DT0JXYlMzNzdHS1dsWFUxWVZISjNMT045RkZoZmZDOFRHT3pFNHVDTVc0TlJEZVo5cVdMajNZSERCSmJH?oc=5"
-      },
-      {
-        "title": "CLOSING THE WEEK: Oil Prices Plunge on Iran Peace Hopes — WTI and Brent Lose More Than 7% for the Week - EnergyNow.com",
-        "source": "EnergyNow.com",
-        "published": "Fri, 11 Dec 2026 21:59:42 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNzNjVmdWUF8wdU85SEhqbTYtMkw3RnAzRnR6cll2MzdvSjgyX25nX3llZ1c5cXNBY1czOFRTai1HZVllOW1sVGVUS0o5MzhUOVJMWDhMMlhfekNUWWFxQk82MVhXRHRqTTNQZDgzMjgxdHpjdjBqVzFxVTBxUzZvN3gxamxZUWtXS2VEbnhyME1WNEx6aFBHVGFqMGw0eVByNTNmTVoxVGNjTVVtU0xhQ24ydXQ1RGdwTkp1dUJKRzZ0aWxWRWxwbg?oc=5"
       }
     ]
   }
