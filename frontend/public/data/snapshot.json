@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-14T07:12:04+00:00",
+  "generated_at": "2026-12-14T07:23:39+00:00",
   "fx": {
-    "nzd_per_usd": 1.856944,
-    "as_of": "Sun, 13 Dec 2026 00:02:32 +0000"
+    "nzd_per_usd": 1.856584,
+    "as_of": "Mon, 14 Dec 2026 00:02:31 +0000"
   },
   "crude": {
     "brent": {
-      "latest": 83.04,
-      "latest_date": "2026-12-11",
-      "delta_1d_pct": -7.92,
-      "delta_30d_pct": -27.72,
+      "latest": 83.62,
+      "latest_date": "2026-12-14",
+      "delta_1d_pct": -1.36,
+      "delta_30d_pct": -28.92,
       "series": [
         {
           "date": "2025-12-15",
@@ -1009,15 +1009,19 @@
         },
         {
           "date": "2026-12-11",
-          "usd": 83.04
+          "usd": 84.77
+        },
+        {
+          "date": "2026-12-14",
+          "usd": 83.62
         }
       ]
     },
     "wti": {
-      "latest": 77.2,
-      "latest_date": "2026-12-11",
-      "delta_1d_pct": -5.75,
-      "delta_30d_pct": -24.31,
+      "latest": 77.61,
+      "latest_date": "2026-12-14",
+      "delta_1d_pct": 0.53,
+      "delta_30d_pct": -25.46,
       "series": [
         {
           "date": "2025-12-15",
@@ -2018,45 +2022,49 @@
         {
           "date": "2026-12-11",
           "usd": 77.2
+        },
+        {
+          "date": "2026-12-14",
+          "usd": 77.61
         }
       ]
     }
   },
   "nz_retail": {
-    "as_of": "2026-12-13",
+    "as_of": "2026-12-14",
     "regular_91": {
-      "avg": 2.942,
-      "min": 2.676,
-      "max": 3.159,
-      "count": 77
+      "avg": 2.944,
+      "min": 2.656,
+      "max": 3.199,
+      "count": 89
     },
     "premium_95": {
-      "avg": 3.116,
-      "min": 2.686,
-      "max": 3.299,
-      "count": 43
+      "avg": 3.118,
+      "min": 2.816,
+      "max": 3.319,
+      "count": 57
     },
     "premium_98": {
-      "avg": 3.247,
-      "min": 2.976,
-      "max": 3.469,
-      "count": 15
+      "avg": 3.261,
+      "min": 3.119,
+      "max": 3.499,
+      "count": 16
     },
     "diesel": {
-      "avg": 2.704,
-      "min": 2.406,
+      "avg": 2.701,
+      "min": 2.426,
       "max": 3.999,
-      "count": 83
+      "count": 99
     },
     "lpg": {
-      "avg": 0.0,
-      "min": 0.0,
-      "max": 0.0,
-      "count": 0
+      "avg": 1.79,
+      "min": 1.79,
+      "max": 1.79,
+      "count": 1
     },
-    "observations_today": 169,
-    "observations_yesterday": 8,
-    "observations_older": 41
+    "observations_today": 248,
+    "observations_yesterday": 0,
+    "observations_older": 14
   },
   "mbie_waterfall": {
     "week_ending": "2026-05-01",
@@ -8616,28 +8624,16 @@
     ],
     "global": [
       {
+        "title": "WTI Crude Stabilizes Near $77 After Tanker Incident Off Oman - TradingPedia",
+        "source": "TradingPedia",
+        "published": "Mon, 14 Dec 2026 07:18:22 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYi1JZVEtaGw2U0YtRE5WREpCRWVONUp4Um4tNGRKOEU0MGQ0ZmtYMVE2TEFQTkhYanl4dWk5X3ZlS0JwVC1ySlE1cHR3WkRYb05BOUJ1NGFKc3RjTldGQUc1WGtVNks2VWM3Nms3Q2FTeWJtS0VZZVFMVFB3VFR4N2NQWDQ2QldMN0p2dkFuaEJGaFVFTzBzV09PZHF4SHhQb3c?oc=5"
+      },
+      {
         "title": "Brent climbs back above $85 after Friday’s 6% plunge - PRESS Insider",
         "source": "PRESS Insider",
         "published": "Mon, 14 Dec 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVUd5Zk9TVXJGUmtScGNxVE5GTG9wdi1UY1BPTTdPdFZjWmktVVVKWFkxM3hpVzdhMEQtdUZXeG5XTXo1MzI4LXBQWDlEOGMyeG9hb0swcFlzekJlSHZUcmNrc1V2TDNlSV8tTXJkbURRTnVkLVdha3NjVHJlTmZ5WEs1VlNDa3M5Y1RRVw?oc=5"
-      },
-      {
-        "title": "Natural Gas and Oil Forecast: Houthi Strikes Lift WTI, Can It Clear $79.57? - FXEmpire",
-        "source": "FXEmpire",
-        "published": "Mon, 14 Dec 2026 06:42:36 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWjZYcTN1Qkg0c3IwR3hpX1dISkl6T21yRS1iWGlINWJfWEV0N2xTLVRDRkVtVWdzUTRPbnA2VWFTMEUtVUFYMUNORHUxLWhERlc3dEJIRldIVmd2ZWhFeWZXTDNJQUFrcG1nMXU0cVhWc3E4Q3E2V05seW9vOWhzZlQ3aTZGRHgxNmM3MWhEQ0FrT2ZwT25hQk5YenZ6bmVBY0Y3dElPZk1SMkNZQUFqekdKLXZVQzZKRWZNdi1ZNA?oc=5"
-      },
-      {
-        "title": "WTI recovers above $77.00 amid fear of more Houthi attacks - FXStreet",
-        "source": "FXStreet",
-        "published": "Mon, 14 Dec 2026 06:24:31 GMT",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOEd6MW9zeUo0UjRyaUEtV2JkN2pxdWlsQkk3WGxDeGNtajRxdEJHLTY4bk9VdW1PQ0JGdkZnbEZnR2g3VU56dVdvWnJEVlF0dE43YllvYmxYek91UmlXbG5yeDkyVkJNV3ZhcVBhNXVtMTdXd0tqSUhFZE1lU3ZqaWVrMFJqNy1VbklsTGExb2pVMnhGVVBYSXJJcUUyb1Js?oc=5"
-      },
-      {
-        "title": "Oil prices recover after heavy weekly losses amid Middle East supply concerns - Latest news from Azerbaijan",
-        "source": "Latest news from Azerbaijan",
-        "published": "Mon, 14 Dec 2026 06:24:06 GMT",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaDZEQlJ4b0xjTkVkT2JuZmdyd1ZpdUtFT0tDNVBUaEhVaGRaUkZ3RHJnWnZ1c2FPVWVwTUhBellHM3EzTkU0QnViNEpvVmxMYjZKdHhRdGpfeFd1Tk1HWGQtanl2bVltS1BhSl93VjJQZUpScW1zRHJoZklXSG04M3ZJcUV2ZmJVWVNLSW5raDNKeG05TllmdWI1WThBOFk?oc=5"
       },
       {
         "title": "Oil Prices Rebound After Reports of Houthi Attacks on Saudi Arabia - Crude Oil Prices Today | OilPrice.com",
@@ -8646,10 +8642,10 @@
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN0h0TjRvb3RqYXFFS2lxSlpUUTJ1NEl2T3JwRE41YnRDdmluampHQTVwRkVqMmpKa293bGZFR3RCMTVZcGZseldVMXc3SS1xN3dKUHhLc084cFBHZWNULUVUODdKNzVFNFpJSlFqd01WSGdLcjYwSXp2VWxhVE9YZk1wbkJwdmJBYmJocnBEZGd3a3c2R29SZ1dTcDVfaGJWaURyRHFlSzg4SkVlczhnQWhPcUtyNng4b3JPRUtHUdIBxAFBVV95cUxNSF9icHc1dGwtRVNlWGFRX09qTDdBQm91WWk4enM3MVBuTFlFR1ZuSG1xeU8zd25YQXJhVFZsbUM4RDAzdXl3VnVMeVpOTFYtU2tkVExKUzV0OGdad1BZN0hUaDVVMnB0RU9jMlZJd0tUcFh4MExHeEFMVWxxVC16VlE1SmFFT2NuRzFIWFhldmx2VDNvNlR0NUo3MUZtNngtZHUzT2tESUo1d0dEOEFrVWRYNHJmM3NMU1o5N08wT3RTb2JV?oc=5"
       },
       {
-        "title": "Ship & Bunker Lowers Q4 Bunker Price Outlook After EIA Cuts Q4 Brent Forecast to $105/bbl as November Prices Fall - Ship & Bunker",
-        "source": "Ship & Bunker",
-        "published": "Mon, 14 Dec 2026 05:26:05 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMEN5ZDFvWGJ4aFBOZFZHcjUzcFoycVB3SWVkSDF5YXlZVkluMlVub2RxOFczbngzYTlka0JIaEFveUI4dndtU0Nhd3dFc2hfR29GejJZUHlUVTdPYmZPZlpNdkxUVl9USUEtTVBKN0dMbTFZanVPUl9jd2dURURndnZ0QWRjQ21mYUpuVDdDdUdzTXNwcmJYOHBTby1aU2p3Q1pDNk53X0t2SV9YYzRKQTBoUkFMVUdCVDJwOUJmVmpoeVFFaW9vZnNENmx2VXVCM29vR2lQVkhfWmdQajFteEFEWl9xbWow?oc=5"
+        "title": "Brent crude oil price has formed a rare pattern pointing to a crash to $23 in 2027 - Invezz",
+        "source": "Invezz",
+        "published": "Mon, 14 Dec 2026 05:41:10 GMT",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUlZqcVhicGtORFBIdTRHUXRUaTgzbk5obTdaT2FDMTFrcG1vQmxnSXRiM1FhdThNby14dGJmUDNUSHl0SGhzMWZxazdVRW9USU1ZdEFmdTFaT056T1VRV1UtREp5OFpHYUg0cVZ3c3p6QWNKLU9TX2s0ejJndENsRlotWDVGVzRQbXQwSGZ0LVJxcnpVcWF6dzJwbkxreExEWWJiZHpXM3lGZjJJNFlNbEF4UnJLSU80MjZVSGh3S3BfdVB5?oc=5"
       },
       {
         "title": "Oil Trades Near August Low as Glut Concerns Outweigh Hormuz - Bloomberg.com",
@@ -8662,6 +8658,18 @@
         "source": "The Times of India",
         "published": "Mon, 14 Dec 2026 01:44:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVk9ucm9XbS1NV2dQd040aHJVQnZoSHpfY09XQzZZcnh3a3BqbHMyZEZKTHJ3a2tZZHlSRGlvRkI0QWlaSW95YU9xT01HaTBzS0hkWE9kenc2YUxvdU85Zzl5NEp3andJY2NCTmNTbDVzUHJTa3ItNmRTUFF3N25peTA1S0NFTi1EbFBrYkkzeDZnMnVFczBEQUlaa1I0a21Gd0VKU1JOU3RscG9SYnpQQlBzdC16TXVLQ3pGZmc5Ums5VHV6V0otMXJqbXRsQ1htNDZJaF93S3k1aE8wSWZlV0tKQkIzd1BLUzVxbS1TSGVUMnNrcnZPX9IB_gFBVV95cUxQZkdXajNkV0ZPRk52OENSWUlDVU5XYktOaXR6TUU3eUZoMjVaWjUzU1F3RTdnM2xiUlFQblVraVRsRGoxQWROcnpiMHc2aVZSenZLR2FxNUlkTGxZVVlsYzBpMG1ldE9wWWhZTmJpQVpPb3pzLTBjYVphbFJ5VHYzMGNsT21ibXFSNWowY0Joa1BzNFZ5b05jSnlhTmFhU3Y3cEYwNTVDMGUzQk5FaWxLSXZtM2hlSWFNY3Nrb0pRY0dKcTlYZlZFMHdhZW1JLWMxVlFHUnU0cGFQSjl4cDI0UGJBVkhaVjNhODJ6S21WVXpZcGJINGM4allzM2J4Zw?oc=5"
+      },
+      {
+        "title": "Oil Futures Edge Higher on Likely Technical Recovery - WSJ",
+        "source": "WSJ",
+        "published": "Sun, 13 Dec 2026 23:58:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM2dKWVJDbEZfaEcwbmlYSkJVSkxlc3FBdXNvSVdMbUNTUzN4UC1FeTZmaTMwb3otMGRuWmpSYTNHQjdIMm03eUduTXZYYjlkdWp2VTZsZUZwSGJSdVhfb1c2Uk94MVZnb1dGNGdZcmdrSVBDUTVfSFFwSkhLUUE1OEQySm16Zm9qZXJYcHBVc1M2VWRZd2NoMm4wR0lVN25MWkRqNHlKNnZiNjJOR2c?oc=5"
+      },
+      {
+        "title": "Brent crude plunges 6% as easing geopolitical tensions offer relief for Australian inflation - Proactive financial news",
+        "source": "Proactive financial news",
+        "published": "Sun, 13 Dec 2026 23:48:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYXE0WEgyN29wa2gzMlE1d2ZiLXgxWmJCb3c1Q3lCYzNNOU4xakczNERWMlBEaHgtdWpPYXlzNmFFWFVrZzZrdzZ1LWtsVElTVkNLdjZOeHpBVXVTYzFtZ2xKMldHNjhkMFhGcWNjUWRKaTVabE1KMTJHLVBLamo3MHctVWpDRE4xQ29Bak80blJ6Y0dnTzZqeHRoelZ4RWNUU3ZNRjlid2JCaWpWaWNkVnc2ME1WbUdsVTJ1N0x6amhRdU5janRLMW1CYkNpTURlbFRFUHFnNXJ4ZTh6VlhtNUJQdW5TSzdGS2tPWm8xWXNUaUxI?oc=5"
       }
     ]
   }
