@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-15T03:54:41+00:00",
+  "generated_at": "2026-12-15T13:43:03+00:00",
   "fx": {
-    "nzd_per_usd": 1.856584,
-    "as_of": "Mon, 14 Dec 2026 00:02:31 +0000"
+    "nzd_per_usd": 1.868028,
+    "as_of": "Tue, 15 Dec 2026 00:02:31 +0000"
   },
   "crude": {
     "brent": {
-      "latest": 83.62,
-      "latest_date": "2026-12-14",
-      "delta_1d_pct": -1.36,
-      "delta_30d_pct": -28.92,
+      "latest": 82.82,
+      "latest_date": "2026-12-15",
+      "delta_1d_pct": -2.31,
+      "delta_30d_pct": -20.95,
       "series": [
         {
           "date": "2025-12-15",
@@ -1013,15 +1013,19 @@
         },
         {
           "date": "2026-12-14",
-          "usd": 83.62
+          "usd": 84.78
+        },
+        {
+          "date": "2026-12-15",
+          "usd": 82.82
         }
       ]
     },
     "wti": {
-      "latest": 77.61,
-      "latest_date": "2026-12-14",
-      "delta_1d_pct": 0.53,
-      "delta_30d_pct": -25.46,
+      "latest": 77.15,
+      "latest_date": "2026-12-15",
+      "delta_1d_pct": -0.48,
+      "delta_30d_pct": -20.02,
       "series": [
         {
           "date": "2025-12-15",
@@ -2025,45 +2029,49 @@
         },
         {
           "date": "2026-12-14",
-          "usd": 77.61
+          "usd": 77.52
+        },
+        {
+          "date": "2026-12-15",
+          "usd": 77.15
         }
       ]
     }
   },
   "nz_retail": {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "regular_91": {
-      "avg": 2.944,
+      "avg": 2.958,
       "min": 2.656,
-      "max": 3.199,
-      "count": 89
+      "max": 3.449,
+      "count": 95
     },
     "premium_95": {
-      "avg": 3.118,
-      "min": 2.816,
-      "max": 3.319,
-      "count": 57
+      "avg": 3.14,
+      "min": 2.886,
+      "max": 3.699,
+      "count": 67
     },
     "premium_98": {
-      "avg": 3.261,
-      "min": 3.119,
-      "max": 3.499,
-      "count": 16
+      "avg": 3.214,
+      "min": 3.049,
+      "max": 3.379,
+      "count": 12
     },
     "diesel": {
-      "avg": 2.701,
-      "min": 2.426,
+      "avg": 2.69,
+      "min": 2.416,
       "max": 3.999,
-      "count": 99
+      "count": 104
     },
     "lpg": {
-      "avg": 1.79,
-      "min": 1.79,
-      "max": 1.79,
+      "avg": 1.999,
+      "min": 1.999,
+      "max": 1.999,
       "count": 1
     },
-    "observations_today": 248,
-    "observations_yesterday": 0,
+    "observations_today": 0,
+    "observations_yesterday": 265,
     "observations_older": 14
   },
   "mbie_waterfall": {
@@ -8586,10 +8594,10 @@
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNemdTVy1KRHVUTTJRSEJ2TExMNFlCeDRsNURySlJVTUZ3dTZ6Mm5ibWlEZ0w3MUs3Y3ZXRFRPVE1xVFlTcE1iRUNhZDhZckZQbHJlc2ZUeklRYmhUWDM4UEFzYUl2UHRhT0d2dW1Tc29LMDRYX1BGYjJueHhOak91R19Zd05aT1lGd3AzTk9VcVZJNU5rem9QNU13?oc=5"
       },
       {
-        "title": "Consumer confidence climbs back above 100 as fuel prices ease - RNZ",
+        "title": "Air New Zealand still in the red despite stronger bookings - RNZ",
         "source": "RNZ",
-        "published": "Fri, 27 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSnBoRk5xSlRJR3ZhVXJqQWhqNjJLUVJOeloxNUU0bkl4bmtLZEs2akdEb1k5UGQxbVN0dGJyTmZGZU1VblI1djRXbHRYSWl3Skw4bFlvVGU2ZFhzNzkwQTA4ZzZfb1pvTXRVSFdlZnpBdGVSWXRpNF92UzAtOUxUYWMtVHJ3UnpPVFZ6QTdRU0kwcENfeEZyRVc1MEhBUHRNQzhyZ1Y0WnI?oc=5"
+        "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUVRyYW56T2duN2N6NmhSQzc3d210VVVSNERJVzZLekptOWdyLTVwUXlhRFluc1pfVS1LNW9ReE93UVhiX0VzTUNPWFAxd0NCX2Znd2hCdnc5ZVpKLW1BMVNiYVg5Z2pqZjRYMzBHcWRrRklxaHNZWklVNER4ZjMzWGtfNU52bk9scUZJYXJhdU5fV2x3TjAxc1N6SDQxWmNBV0VfWQ?oc=5"
       },
       {
         "title": "Will petrol prices soften further ahead of Christmas? - 1News",
@@ -8624,52 +8632,52 @@
     ],
     "global": [
       {
-        "title": "3 US Oil Stocks Investors Are Watching After Middle East Supply Shocks - Yahoo Finance",
-        "source": "Yahoo Finance",
-        "published": "Tue, 15 Dec 2026 02:09:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRlBwdk5LbFhMTzR4RzBkNUQ3aXZuYUlEeVZaSXdmSm5IaFBFN1JFYWxzT1lkcmc0MU02RnNrT0pNYTZkcm1GYm5RRHdUTGxrWVg3UzBFTUdYY1NGWG1SLVVJdUc0alJVNVlRdzE1bTBqWDN3U2dDN2FKZnU4TUJrbTM0NUcyUGVwa1E?oc=5"
+        "title": "WTI Oil Below $80/Barrel May Not Signal A Stock Market Rally For Next Year (SPY) - Seeking Alpha",
+        "source": "Seeking Alpha",
+        "published": "Tue, 15 Dec 2026 13:15:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcUhZd1ZHUTVNU1JRWDJrS2gyR0wzT29wWGF2bXRySVJzLVVmNkVKcFFTcUV4bXE3d2RXdHNscDlyejdvVU5fUDEzMXAtYmxSQWI2dldrOFpxM282ZThrMHNqZXZSbEYyTGNoYmE1S0VXZXhfRjZ5MDNpRlNKd1EtMGJHR3U2WF9mSTFNRndxNGZrQXRCaVVzbE92WjRLak1XWFh2dzk2b3NiNWprTncwRQ?oc=5"
       },
       {
-        "title": "Oil holds near 4-mth lows as supply glut fears outweigh Middle East risks - Investing.com",
-        "source": "Investing.com",
-        "published": "Tue, 15 Dec 2026 01:36:34 GMT",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObFN5YmFPeTJ6X0phbHE4MTVaMEpZOU9iNzBzaE5xanFWSDdiVVFncndXS1lQeE4ycTJPaVNqeUFXMXFKY3hSWV9hazktMWd1QnMwOExxUTJnOUpRS3ppMUhvZ1RUYnFuQkNyaV96bGowc3o0bUxKYk5pLTdkbllHTTljd00ydFBOalZ6ZGhPN1c4cl9nMTBwWmcyQ0lLbHhWNHkzZVJ0UnpUbU1TWGpIemw5YkpxdTBfTEZKLWozSFlKV0NiTndB?oc=5"
+        "title": "November Sees Biggest Ever Monthly Oil Price Drop - Rigzone",
+        "source": "Rigzone",
+        "published": "Tue, 15 Dec 2026 13:08:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTTgxbHFuOERrclpOYmVLQmg3blFRcFZlVE5pUlVVaEM2RGdkZndLR1pCNGpkSEFSUDlYNGdRdTREWHNTOUVrNGVlWkN0dmRJVlZmM3RJMnVHNlNnbVllcFlpaHpPcm1waXNJTE5TMUgyWUFzQ2dCdXJaV0JxQjZRdVF3TjZsWkVISG1aRXNfNkdmemRrUjVzMFRqOGRZOVBFZjFOTGhKclU5dw?oc=5"
       },
       {
-        "title": "China's Oil Demand Has Peaked, but Its Crude Imports Haven't - Crude Oil Prices Today | OilPrice.com",
+        "title": "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks - Bloomberg",
+        "source": "Bloomberg",
+        "published": "Tue, 15 Dec 2026 12:40:44 GMT",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWdFX0JoNW8wbk1FcC05NW42UmlHM1BzYUZNSHJBX1RGQ3ZQS3RaNF8zOEJxRDJlZXVtZmF2dGthU1lhdF9rcEJhSzV1TVJEd1ZOUnMwVjU2WkdZOTgtWXVwbG03MHJfSk5QRm5HVVdlM1ZuTjAyMVBFVEpKaTZQMVFmeFFnUnRxRGViZHpJemdNVjYzN0h0SXctOVNJZw?oc=5"
+      },
+      {
+        "title": "China Builds Oil Stocks Again as Refining Rates Slide - Crude Oil Prices Today | OilPrice.com",
         "source": "Crude Oil Prices Today | OilPrice.com",
-        "published": "Tue, 15 Dec 2026 01:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMWk4aWJJSm03MlRVVUQ0NjhkelNuV1pHM2xiTzNMQ1RkRG1mVnJLd0tJMzNkTkRhRlNiS0thRC1ab0h0UzJGSkhkeVZvd2V0MGtyN0VCQ0tHbkd1R3dsWXBvSXFSYUx5aEJlQUl5VHFxWTdnOEN6XzVnQTI3Q2tMYkMtUWwwSzZUVUZRWXozdEZvMUE4MW96UzdOOWhkYU1ieFHSAacBQVVfeXFMTWF5OEVXUjI3MkpyNWJObzNfRWZieGpxQVV3c2dJTFp4WFVlMHdBQkhLY2VPaVo4c2oya04xeU9rWDVTSGJMMlFiZ2JfMi03ci03M3BHY3hheHA5NjhUbWJrWTNxQ1d3R0JzZ2RLanJfeXB5dDhUQXNxVG9TTlY1TWZyeEdUOFJEYWh5YnBvTU82VEdPWERFWmtxc1hRZl9CSkd4VGl3a0E?oc=5"
+        "published": "Tue, 15 Dec 2026 12:30:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYU5xOE9mYmtvSkJCMzE3WkhhZGJwWVpIb0MyZHBwTjR3M2k5NFBhRVJydDVfRjBlUG1nQ1AwVUY0ekxNTUtBY2N6MVVZN3dDRDcxRjZDanh6LXhfM0xNMkszQU5TcmhNQUk1bExKejNETzUwT3lhRjF2UWpQRy1IcFFSYVZCMUxsM2hvMkpsUzVsM0hxT08tQlNSWDhRNktxNnFMNk1uM2dKOU01RXfSAbMBQVVfeXFMTjk3Sm5JZEJfN1BXVE9FYjJLX2RwcXpjcGhidzJHdjBqQmJaTVhUUTJqUTc2Uk9FMDlZSmpkVWRfTEpobzBwelFHT1lVcXFBdkRSU1FQTE14bEI4a3g3Qi1fODBOem5fOEdZbTJMblVOdkpWNkRJbGFzd1JLMHFkakllVWRjSkxkNzduVVJXVmRGZlk3NndmVFFYTXk3TkFZYmYyME1VYWJ1YkxJWkI2U0VYM2c?oc=5"
       },
       {
-        "title": "Oil Prices Today: Brent Crude Near $84 As Supply Surplus Outlook Offsets Middle East Risks - NDTV Profit",
-        "source": "NDTV Profit",
-        "published": "Tue, 15 Dec 2026 00:48:27 GMT",
-        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNY2RDWmlNdU9DOTFCejNZRlpVT19lYS1HMXFQRmt4QTBuclB2RGR5YVZLZUx0NDQ3aDJzek8ySkl2OGM3MXFaRll0UnJpdS1pQi04dDFqVTlJYzQ1YTFsWndyVzk3T1lpdkxRWWRCaXIyVUV5LXIxSHB3RU9BdXpNYldpOGpaZFUyamE0S2tUbGdoMlgwaDNRdm1QdFBjZkdpcHZ0aVU3dl9FNUVqeUsyVkNsM2xJTnprZ1lfZWNBbmVjSVdZMFEtMmFHMjdaMFU0a3dzbjlqZWRIa1dpM0dvWTdlbXZXV3doQmNNczFmTC1LdDJEMDNmSDZtcXBaV096REx6VkgwOGRaOWtWa2I3SWhR0gGaAkFVX3lxTE02TFJIb3hyZHJUWGZ3N1plR1RnZ25vU19fWERVQ0ZFeXBSb2g1SW9DQmlzandoVmFVNTctdFc1UEFPek1ndjBySWJHbXUyeEEwNmRxWlhYWlFqYTRzZHZidlFqVTBPSHJsQm9BaWNrbDNrWkhMNHdOYkZFRWNGQ3NXTnNUTkhHUlFXN29oSFJrdTg5eHc3OUZJc0FGYkNqSXRVY2xOUVJnNUJTYlF5cFdfLVhPZVg2am8yUU1WZTlOMmZOZDM3dmE1Y2xNa0kzamstaHpfdU9GUDBMSF9FRGgyOURrZXVSTGhJN3dUU2NiNEdyUnRsLVh5a0hmaV9XRDZ1OWY2SlFQR0RxelBUT05HUzRFNkFJVjJTUQ?oc=5"
+        "title": "Current price of oil as of December 15, 2026 - Fortune",
+        "source": "Fortune",
+        "published": "Tue, 15 Dec 2026 12:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fTHNnX0VYdlJPUEs1NkxqTFZDalJweG5XM3NPZ3dsLW9waHZUa244ZER2dDZDWGZGVDNic0xFYWVraHVQVHN0cHQ2SllkQWlxMmJEalIyNERWaWtZVjd1aERn?oc=5"
       },
       {
-        "title": "Brent holds at US$84.78 on Dec 14 on 2027 surplus outlook - Nation Thailand",
-        "source": "Nation Thailand",
-        "published": "Tue, 15 Dec 2026 00:31:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpc2EySGt6Q1hkRWxCMmx3NU8xeHNNMXBvQnRya2hQczFxTXhxMlZMVzIyT0g3aW1XMkFRYkJMUlBTSjNwenliUTlqQnoyYmJQdnlHQVQwNDhtVHdwMkU4?oc=5"
+        "title": "Oil Prices Edge Lower as Global Supply Surplus Concerns Outweigh Saudi Production Cuts - EnergyNow",
+        "source": "EnergyNow",
+        "published": "Tue, 15 Dec 2026 11:30:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNHRkNDNZWFFhekFCZkk5RlRQNy1Mdy1WajZRVjhEc0pMNkFQVUZ5NWE1MWhrRDVXbHptaGQtaUwwQWR2bUVXbm1uTDdobENudDc5S3h4VmY1czVhMkcwWVZQZ2pWZllVRnVpYlM2RmVoYzF2c2lQWFpwY2Y2UmtYWHFPV1VVaTNqeVFqckRmZVFmcjFob0FaOFBTc1NWbDBHSmlBUk9iQ2VuOUliSHBfZFU0Z2xIdGM?oc=5"
       },
       {
-        "title": "West of Suez: Brent steadies, LSGO cracks hit fresh 6-mth low - Quantum Commodity Intelligence",
-        "source": "Quantum Commodity Intelligence",
-        "published": "Mon, 14 Dec 2026 22:27:07 GMT",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcHE5bEN0UnM0ekJvRmpzR0JNVHlRclQ1X1VwTi1ZTUJFc0QxT3NBNU5ITGY1Tk1wMFQ3QUZPOTVpRjlZM2pDV01iWDc5QlBfWkxvMWNoRjJYVW5VVWdrZFVWUkxSNDdOckU3WVU0aHNyUFNJRVo1QUpkdF9LSG1tY19BYklvbm9iYzMyTE1McGs0TGdmT2ktY3lDeEJ3YXppMlkzUA?oc=5"
-      },
-      {
-        "title": "The Iran war a threat to Middle East oil dominance - Troy Media",
-        "source": "Troy Media",
-        "published": "Mon, 14 Dec 2026 20:53:49 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUTNLUlVXS0RlY21KSUl6ODBpa3RsMnJBeXIweGJKcEZkU1BhQjZKdlhIYk9ld0dOTlhyWUszaHFVV3RTb0RqNU1QQmlkUG9fUjFRdF9xLTViQ3ZJYjJGakVOeVhfNW5KX01pYVBwM0J4OTN2Q2tEX0dySm5fb0twTC1od0Nxd0ZubUE?oc=5"
-      },
-      {
-        "title": "US Imposes Fresh Sanctions on Iran’s Military Oil Sales, Treasury Says - EnergyNow.com",
+        "title": "Oil Prices Edge Lower as Global Supply Surplus Concerns Outweigh Saudi Production Cuts - EnergyNow.com",
         "source": "EnergyNow.com",
-        "published": "Mon, 14 Dec 2026 20:44:08 GMT",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY3p2Z091R213TGV1WGtBN2hmcFlFRS1lVjhBS2NBRHE1MWNiMjdxUVlIZTJTbUxYZ1VkTHhpc0psMXFvSWJjaHFCblBJM1hkZlVlNDRHX09oRTFxRGJJVlV2LWozWHJRdjFDc2NkYWJVdVRKdXNxekdhRF9ZVzNzMkdDNjV2X3UwbHJOTm1fSFdQOUNoNEFmZ2hEcFZTMGds?oc=5"
+        "published": "Tue, 15 Dec 2026 11:30:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0Y2ME5HQVkxaWRqWExQdVh2bFBTeU9yZXFuUllZNW8zNGhDdHNDYzZsU2xxeF9oZWJpeGJqc1NXblJwaERPS1NLdEQzRlpuT0JWVkNLbFp3ekpUbDBDVGRrbFJXMlpIZDhNSW0zMFptaEtwYWFuQUlpSjBpdk1PSVZYd0pxVXM2aFZ2YmFkc2xmUTB6Qy1lZTdIUUJtbjl4WEFNVm1aRFU5dW5lZzl2RV9ReFU0UVlJ?oc=5"
+      },
+      {
+        "title": "Oil holds near 4-month lows as supply glut fears outweigh Middle East risks - Investing.com",
+        "source": "Investing.com",
+        "published": "Tue, 15 Dec 2026 11:15:12 GMT",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObFN5YmFPeTJ6X0phbHE4MTVaMEpZOU9iNzBzaE5xanFWSDdiVVFncndXS1lQeE4ycTJPaVNqeUFXMXFKY3hSWV9hazktMWd1QnMwOExxUTJnOUpRS3ppMUhvZ1RUYnFuQkNyaV96bGowc3o0bUxKYk5pLTdkbllHTTljd00ydFBOalZ6ZGhPN1c4cl9nMTBwWmcyQ0lLbHhWNHkzZVJ0UnpUbU1TWGpIemw5YkpxdTBfTEZKLWozSFlKV0NiTndB?oc=5"
       }
     ]
   }
