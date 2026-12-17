@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-12-17T19:50:57+00:00",
+  "generated_at": "2026-12-17T21:49:30+00:00",
   "fx": {
-    "nzd_per_usd": 1.866278,
-    "as_of": "Wed, 16 Dec 2026 00:02:31 +0000"
+    "nzd_per_usd": 1.879391,
+    "as_of": "Thu, 17 Dec 2026 00:02:32 +0000"
   },
   "crude": {
     "brent": {
-      "latest": 84.88,
-      "latest_date": "2026-12-16",
-      "delta_1d_pct": 2.06,
-      "delta_30d_pct": -18.07,
+      "latest": 87.44,
+      "latest_date": "2026-12-17",
+      "delta_1d_pct": 1.46,
+      "delta_30d_pct": -7.59,
       "series": [
-        {
-          "date": "2025-12-16",
-          "usd": 58.92
-        },
         {
           "date": "2025-12-17",
           "usd": 59.68
@@ -1017,20 +1013,20 @@
         },
         {
           "date": "2026-12-16",
-          "usd": 84.88
+          "usd": 86.18
+        },
+        {
+          "date": "2026-12-17",
+          "usd": 87.44
         }
       ]
     },
     "wti": {
-      "latest": 78.77,
-      "latest_date": "2026-12-16",
-      "delta_1d_pct": 3.54,
-      "delta_30d_pct": -18.02,
+      "latest": 80.58,
+      "latest_date": "2026-12-17",
+      "delta_1d_pct": 2.86,
+      "delta_30d_pct": -8.56,
       "series": [
-        {
-          "date": "2025-12-16",
-          "usd": 55.27
-        },
         {
           "date": "2025-12-17",
           "usd": 55.94
@@ -2033,45 +2029,49 @@
         },
         {
           "date": "2026-12-16",
-          "usd": 78.77
+          "usd": 78.34
+        },
+        {
+          "date": "2026-12-17",
+          "usd": 80.58
         }
       ]
     }
   },
   "nz_retail": {
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-17",
     "regular_91": {
-      "avg": 2.916,
-      "min": 2.59,
-      "max": 3.296,
-      "count": 86
+      "avg": 2.871,
+      "min": 2.456,
+      "max": 3.109,
+      "count": 76
     },
     "premium_95": {
-      "avg": 3.117,
-      "min": 2.886,
-      "max": 3.599,
-      "count": 53
+      "avg": 3.05,
+      "min": 2.616,
+      "max": 3.289,
+      "count": 44
     },
     "premium_98": {
-      "avg": 3.199,
-      "min": 3.049,
-      "max": 3.569,
+      "avg": 3.179,
+      "min": 2.956,
+      "max": 3.379,
       "count": 10
     },
     "diesel": {
-      "avg": 2.675,
-      "min": 2.406,
-      "max": 3.109,
-      "count": 94
+      "avg": 2.624,
+      "min": 2.206,
+      "max": 3.279,
+      "count": 80
     },
     "lpg": {
-      "avg": 2.474,
-      "min": 1.999,
+      "avg": 2.949,
+      "min": 2.949,
       "max": 2.949,
-      "count": 2
+      "count": 1
     },
-    "observations_today": 209,
-    "observations_yesterday": 26,
+    "observations_today": 163,
+    "observations_yesterday": 38,
     "observations_older": 10
   },
   "mbie_waterfall": {
@@ -8632,16 +8632,34 @@
     ],
     "global": [
       {
-        "title": "January WTI Crude Oil Contract Closes Up $3.17, or 4.1%; Settles at $81.51 per Barrel. February Brent Oil Was Last Seen Up $3.15, or 3.7%, to $89.33. - marketscreener.com",
-        "source": "marketscreener.com",
-        "published": "Thu, 17 Dec 2026 19:37:12 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcTZYa2dFSURKaGZPQkRuWmhObVhHREpkMG1qa3VMa1RoQVJ4YXRsdlhKYnM4VmxLZ2JZRlBCX1VxOGNoVGV0VWRMTVowYlBaV3REMGF6ZFZzOVFwQXJzN0ttWWNrZldORzVBOGJkT1QyWjlWcGdocm80eE5QanlBSnFSa0NJaUlxd2tqbXlnT0h0WnpGeGxVcWJDcS1QaFNsTVFFUnRvREFoa2RsTkQ3QTdOX2J4bUxuMzRIcDdLeFFUU1IwdlZHaGtMTlAzb1Ffb2QxMFhqM05BZlNiQlBUMw?oc=5"
+        "title": "Oil Prices Extend Gains as Middle East Tanker Attacks Fan Supply Concerns - ASHARQ AL-AWSAT English",
+        "source": "ASHARQ AL-AWSAT English",
+        "published": "Thu, 17 Dec 2026 21:31:03 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcnBsUWFmaHhPVmdSVDJvS2ZYTlZVZEtNUnl0S05neGFoMFI4M2hSZDdMSTlYX1FESUUxV2NwNFdtZ0U5SHlxM2RicV9ER25oZGRnN3hkVDRTU3NSekpKMjAyWlNRbWxTNjNCczBRbEEtc2dHOGs1ZlR2VEh6U3VhQndsZ0Z2d1k3bi1CcGJJa0NTSXZPQ2FUa1ZrcGJDTzlaNGNUUGhnRmhBbXNQaXRERlNaQ18?oc=5"
+      },
+      {
+        "title": "Crude Prices Sharply Higher on Middle East Supply Concerns - Barchart.com",
+        "source": "Barchart.com",
+        "published": "Thu, 17 Dec 2026 20:13:49 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV1haTlVMeXJ4d3U3bWloR3BYM0l0REdOR3Fpa1RiTHNabUVNZGlHTktIYWg0blRKRF9Sa2FfZXBwM1ZHeWlOQUtLOW04NG5HUFRkRTduVllWRnpmYlY5OFc0bnotNnNnc2U4ei1HVFoydUdBRjlWYmRUanJGZHRYSHlwZzd6dmpQWERQU3JQWDhaQmNwcDA0MlFxMG1rMDZfYmhxUA?oc=5"
+      },
+      {
+        "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
+        "source": "Reuters",
+        "published": "Thu, 17 Dec 2026 20:01:35 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5"
       },
       {
         "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Soars As Iran Attacks Another Vessel In Hormuz - FXEmpire",
         "source": "FXEmpire",
-        "published": "Thu, 17 Dec 2026 18:54:11 GMT",
+        "published": "Thu, 17 Dec 2026 19:48:13 GMT",
         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb2Y0RUd6akxMeUh1MWdNQVo5clpBeUVTYkxLejNudi1kVHlRTHlHSWNnTkRNNHRfeWMyT09rYWc3TVlxTDk1VWJnVUpJbW94aDRqTVJPUC1UVVNnZW5BMG5yeXViQTIwZWVZOEwyb3E3c2FHbXVMNi00MEtWZFM1MFV0X0JLdmpUU0o5Tkl4R2hDeW54MXZkZGplSmpSSnFJOTVZbnk3ZHlPY0dTZ283LWk2allDU0F5T0dNejBkYWFCWXZVT0dYRVNZRGM2RnYzclZtOGVIQmM?oc=5"
+      },
+      {
+        "title": "January WTI Crude Oil Contract Closes Up $3.17, or 4.1%; Settles at $81.51 per Barrel. February Brent Oil Was Last Seen Up $3.15, or 3.7%, to $89.33. - marketscreener.com",
+        "source": "marketscreener.com",
+        "published": "Thu, 17 Dec 2026 19:37:12 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcTZYa2dFSURKaGZPQkRuWmhObVhHREpkMG1qa3VMa1RoQVJ4YXRsdlhKYnM4VmxLZ2JZRlBCX1VxOGNoVGV0VWRMTVowYlBaV3REMGF6ZFZzOVFwQXJzN0ttWWNrZldORzVBOGJkT1QyWjlWcGdocm80eE5QanlBSnFSa0NJaUlxd2tqbXlnT0h0WnpGeGxVcWJDcS1QaFNsTVFFUnRvREFoa2RsTkQ3QTdOX2J4bUxuMzRIcDdLeFFUU1IwdlZHaGtMTlAzb1Ffb2QxMFhqM05BZlNiQlBUMw?oc=5"
       },
       {
         "title": "EU Targets Russian Oil Products Imports in New Sanctions Package - Energy Intelligence",
@@ -8660,24 +8678,6 @@
         "source": "Oil & Gas Journal",
         "published": "Thu, 17 Dec 2026 18:31:25 GMT",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNa2g1eW5QWHZQSFkyVjY0UlY3bVI1TEJWMlhwaENVcGZ4dzN2anJtbzhHVU85d2pyUTlETFA3ZWJpbmh5dE9XUGpsb2dNdkxrYUl0Ni04MVlIbXVGei01ZVRiS3Y1VEYyT1B6bTd3VUF0R0RjQVVQZTJXd09ZR0ozRERRVE1WWnFOa096cW82NEVYd3piOTcwdXBzWmlNa0VVLUxWU180cC1mV3VScjQ4cGJSeV9KWllIRzkwXzdXVmlpcDNRTGc?oc=5"
-      },
-      {
-        "title": "Oil prices up more than $3 as Middle East tanker attacks fan supply concerns - Reuters",
-        "source": "Reuters",
-        "published": "Thu, 17 Dec 2026 18:31:12 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5"
-      },
-      {
-        "title": "West of Suez: Brent, LSGO cracks extend rally on Hormuz attacks - Quantum Commodity Intelligence",
-        "source": "Quantum Commodity Intelligence",
-        "published": "Thu, 17 Dec 2026 18:24:46 GMT",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaC1Gb3E1RGxJQS1QMFM1cmg0V2RZNTBCTUVuWVdKajBmandqVkxFYnBKWlV3ejdBQmxzdmdlLWZ2NTk1UlVTQzZNdEZXQmhJNWExLUNDV2RZNmt5QlBTWC01ZUVDeVgwemU2SF9sV0tWN1M4UjNaTlZyY3dGQTFIRUlQeVpvbnNZX0plMkdJTkI4OHYtV0FRTEFMdFBuZkpWQWQ1b2JIQQ?oc=5"
-      },
-      {
-        "title": "EU Targets 735 Shadow Fleet Vessels in New Russia Sanctions Package - Crude Oil Prices Today | OilPrice.com",
-        "source": "Crude Oil Prices Today | OilPrice.com",
-        "published": "Thu, 17 Dec 2026 17:30:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWljUVh2aW8xaFBHTV83dG1HSWtkT2tUZkI3c0NhSXFRZmp2dEExdVBKN1FHbmVyMFc0OE9HblpPX0ZfV1h0cFR2ZVRmUzk2ZXdrSWphbF9SQmd6d2otOUxnTFpuYmNkeUF4clN0WEE5cXVLWmczRkhqMlAxMGZDYUVPbTVERF80OXJubzl1bGdha2xsbjc4a3JjT19fOHhPQUM2bFBHbzZwNHFzT1NwcWF2ZnVuZlFOZDU5YWRMd0_SAcYBQVVfeXFMTmZZai0xODYtcElKdWFfb1ZkeGhTY01zRHpHXy1jZnRzNEE0eVhGSm44WDhLel9LeUU3UHVXOXNQQkNxNGt1eHVKQnJrdVdfVzJocHhRMkIwVVQtXzB5S2YzaWwtRkhQVExUUEpnVTN1Q1BVa21UZnV1NkkzWWlNaE5nYnRMS0hGYkE2OFRjOG90dVBvOEVjTGNIdnktVU9RVkt5aVNFTVkxWlN2ZGZib01KVVpqczhXSUtFXzhxSUJReGxXQ2VR?oc=5"
       }
     ]
   }
