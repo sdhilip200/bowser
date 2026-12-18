@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:45:50+00:00",
+  "generated_at": "2026-12-18T09:26:30+00:00",
   "fx": {
     "nzd_per_usd": 1.879391,
     "as_of": "Thu, 17 Dec 2026 00:02:32 +0000"
@@ -8580,105 +8580,7 @@
   },
   "fuel_stocks": null,
   "news": {
-    "nz": [
-      {
-        "title": "New Zealand Drivers Got Relief At The Pump In November - Finimize",
-        "source": "Finimize",
-        "published": "Wed, 16 Dec 2026 23:41:52 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVmphZnJPajAzTHJmZ290SmhoTWVwd2lzcTFFTzA4bHVWR0RfU05QTXVXRGl2c01lU2NiVWF5dFhaSV9xUnkzTEhYZXBVT0Y1OWNsZzZSTC1IbEJGelJKQnBzYV9HTlVzdDMtQlUydllGeVFhQmt2cXlCMFowWFJDbER3dEx1SzlPcFVZ?oc=5"
-      },
-      {
-        "title": "Caught between fuel hikes, inflation and soft demand, NZ businesses look to 2027 - The Post NZ",
-        "source": "The Post NZ",
-        "published": "Sun, 13 Dec 2026 15:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWm5XN29nUXJNbFoweGlOMmpjclJOLVhzZ1JwZGdLMldNNkxnOVUyN1VBdUJLb2xjSW1BSGRIcWhXRVgzekx6S0M5bXlTMUdCTklpMGF6cU13cXR0UHpTbFZ6ZFRKcjlSM1FvT1VXXzI5ek82RDhKZkJycTJ4VWhNeVpOQnByQ2xVTGI2ZTdrTUgwczhBQzhZQWxWakpNOGJ1eUZ4TlJpRmN4NTEyYlZZcFJvS0tsTnJFdDY3aA?oc=5"
-      },
-      {
-        "title": "High-powered backing for tradable petrol quotas at the pump - Newsroom",
-        "source": "Newsroom",
-        "published": "Thu, 03 Dec 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNemdTVy1KRHVUTTJRSEJ2TExMNFlCeDRsNURySlJVTUZ3dTZ6Mm5ibWlEZ0w3MUs3Y3ZXRFRPVE1xVFlTcE1iRUNhZDhZckZQbHJlc2ZUeklRYmhUWDM4UEFzYUl2UHRhT0d2dW1Tc29LMDRYX1BGYjJueHhOak91R19Zd05aT1lGd3AzTk9VcVZJNU5rem9QNU13?oc=5"
-      },
-      {
-        "title": "Air NZ hopes to improve earnings amid continued high fuel costs - FlightGlobal",
-        "source": "FlightGlobal",
-        "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeVRuS3FWRVhFRTB1eUFaNEpMbk01QVFoYmdGRXdraUJxd2tsbW05akpKNzU1eWlndTAxRHFGMkZOakd2aENaYnk5M19PWnFqOE1ESjVDMmpjbmJUemhlUmt0SDhQc0lnWEk5a2VHb1hxZ1JUZ1JXV0RTd0NRWTJnQTNjWWxSWlZOdTNPSUtlazMzMnB4ajZjOW8tN2JralFRSk45RFVZaFpDY1BPV1NZ?oc=5"
-      },
-      {
-        "title": "Consumer confidence climbs back above 100 as fuel prices ease - RNZ",
-        "source": "RNZ",
-        "published": "Fri, 27 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSnBoRk5xSlRJR3ZhVXJqQWhqNjJLUVJOeloxNUU0bkl4bmtLZEs2akdEb1k5UGQxbVN0dGJyTmZGZU1VblI1djRXbHRYSWl3Skw4bFlvVGU2ZFhzNzkwQTA4ZzZfb1pvTXRVSFdlZnpBdGVSWXRpNF92UzAtOUxUYWMtVHJ3UnpPVFZ6QTdRU0kwcENfeEZyRVc1MEhBUHRNQzhyZ1Y0WnI?oc=5"
-      },
-      {
-        "title": "Will petrol prices soften further ahead of Christmas? - 1News",
-        "source": "1News",
-        "published": "Wed, 25 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSFAyRG9zTndZZEVtTUlIRTB5T0syT0tpWVVJTFZjYUdncXJMX1VlbjRHNVRqVWd1N1hnQ016TjUwZkRmek1XRzlxSy0xTXlVUV9LRTEyZ1Q0NG5fZXIwSnpxczhJdE92djdZb25GTFZHbnp0ZVZvUE9lZlBwYy1xUVVYdnZqRDZXZ3RkZmtIdjNKdw?oc=5"
-      },
-      {
-        "title": "Petrol and diesel prices continue to surge according to new numbers - 1News",
-        "source": "1News",
-        "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMG1BOVNzOWJQM2YxWmx5eEswQW5GQ1UyT2tZQ1JHOUJqZm9faUdvdUVaeGhjbXBuSDVUenpZbkNPaDhfNWc4eHRlakFMeVJrNXR0U0N2ZEZDeWxPVTVFWTlieUExeVVNNGhham9NeHVPeXd4SldWcU9pMktTS3k5NEtZVEVPYUFteVdtUFJpWC1DX1g2eHhRSkxSNkxYbVJsa0htQ2dn?oc=5"
-      },
-      {
-        "title": "NZ facing fourth-largest increase in fuel costs - RNZ",
-        "source": "RNZ",
-        "published": "Fri, 30 Oct 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZzZlbjIyd29LQlRTX2tCdUYzUzJvWHA2U2NUX0xxelFZODA1ZW5FM0dqam9iUE0xeW1EUUp6WGJSc3BKLXFzZnFBRTZVMGVSbjZ0amJFSDNVaVVTRVFxbU1nUExaNFFGbS1aTFJGS2RLdW1XUmZCM0R5OWo0cngzLXZmUFNobEY2eFVURWRPTF94ZGx2SHc?oc=5"
-      }
-    ],
-    "global": [
-      {
-        "title": "Europe Has Extended Sanctions On Moscow Until 2029. Russia's Answer To Elon Musk's Starlink Is Now A Target. - International Business Times",
-        "source": "International Business Times",
-        "published": "Fri, 18 Dec 2026 01:26:01 GMT",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMmVNQWdwZU4wQ2dTRnFXaHZmb2JrLUdjUEhCc3M4MG9TNVZMeFJ5a0RCWloxRmZ3X2U5TmpSRFpkNWx0YklJUHNIb0lRZ1V0ZEJQc1F0c21sWXJOQ2RKcy1lVElnTWNxdmpzMGd2SVNQay1Qa25PaktYWlpZdHpHQXdkallNNWM5QVBGXw?oc=5"
-      },
-      {
-        "title": "Oil's Wildest Trading Days of 2026 - Crude Oil Prices Today | OilPrice.com",
-        "source": "Crude Oil Prices Today | OilPrice.com",
-        "published": "Fri, 18 Dec 2026 01:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY2YzQjd4OUtDS0E4eHlHWGREX2FKTFRDakk4XzlIcFByYWEtNzZuYTZXRUZIZVpXbFQzQThkNWdxbXRMZFozeVo5RnRiNnk3cGtGb3N5aERKN19rZnFGVWZTbDRPa1ZMdDBwcEh4M2xBR0hlMmVSdkEwaF84NHN6Ynln0gGHAUFVX3lxTE5RLTRTX18xdXpPOGRxMzBGN01PWkdBbTItWlg2SG5GT25kYlhWd2lRTTQ4MEVGd296cFZyZnV5bHlqTGRmVlJYMXM1UVpmX1BxZUpobjZKcllUeDItMlpLTVRmOGhCQUk5dHVVc0FGSHhmUWVOUEpxb21rQkRrX1JKYmthaVJ5VQ?oc=5"
-      },
-      {
-        "title": "Oil Prices Today: Brent Near $89 Despite Five Tanker Attacks, But 23 Million Barrels A Day Keep Supply Fears In Check - NDTV Profit",
-        "source": "NDTV Profit",
-        "published": "Fri, 18 Dec 2026 00:53:38 GMT",
-        "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOa3BPN1FyV3VTOXBnUDQyM29mdlYwc0ZMUHJoaE1FVmw3aDZkcFRCalNxYzNGOFRrN3VlWEdMSUtNaUxkeDdrUzdKNFZqMUlFOTVKTzFvcnBvNk5wdXh5N093SmVWSnB2bjdKelllbkNNeUNfa29CMmZ1MTZpX1ZWdGZudkZPRnR0WWJ1RXN4ck1pM3FOM2dhRF9HeFdHck1pR0NSeUU1UC1oNXdJVUkyLVhiSVVSTXZIY2w0VEpxNDd6elY1M21ya1ZObmZMU0l6ejZRZ3pFcHktRWExTGNtNW1IRjFvcU5iRkIxNGp2Zm1xVGEyYzlSVFVQTUsxZ1V1dTVkZERUY1hpQTBFVE10OGJDdXI5Nkcx0gGgAkFVX3lxTFBGOXR3LTFfLXROU0JxMzZCNFZoWWVSZnlwYWZIUEZWTEs2VDliV2JNbWVRNUVFaU1RWmRzUjlDcHdES0NNZnYwVVE4Vmxxa3I2blRXakhHOF8zbUZ1anhHV1g0N1dCZVhQN0NnQURxSjRoTjFOOEhOck4wM1FJa2N1dm84WnJqeE1NREpjc2RCWnRGYk1HLXIxMjY1X3ZoWnRPZzc2aWZxY0N1am5wMndnbmxHYlUwYXg0ZlBfOFM4b0xyZlF6c2xaXzM0b0s0NDUtQ3dGY1lsUW5qT1ZZOV9BUXAyVkpqekpLSldoNV9mODlyUXRaTGV3b0RFODBXWDZsMkhOWnVXTzVOai1CbU1NZkVDVV9TZlYyemt4M2tGNQ?oc=5"
-      },
-      {
-        "title": "WTI rises above $80.00 as Iran steps up attacks on shipping, crude oil inventories drop - FXStreet",
-        "source": "FXStreet",
-        "published": "Fri, 18 Dec 2026 00:18:53 GMT",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObjU3dWVuOTNiT1NIN09tNWdhV3BkUFF0UmJlcURoNmF4WU14aHBaMHlWanJpbmZjcG9aSlV4SndNQ0VTVGkydzEtZ0tzaV9lSFJaeXotU2NMcVAtb2RHdjhOdWgtM3BIVWhZZWZEN0UydmQ0MURwWUZ4VzdRdDB6dkQtN2hPYldtTlItVEZNMXlvQVh4VHY3RVJUbHk3akFxemFlY3N4UEZIMVVmM2NQaFR5NDV1WDlYdHFzR1NiWGoteTBJc3c?oc=5"
-      },
-      {
-        "title": "Goldman Sachs Says Global Oil Demand Takes Big Hit, Sees Risks to Price Forecast - EnergyNow.com",
-        "source": "EnergyNow.com",
-        "published": "Thu, 17 Dec 2026 22:58:23 GMT",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN3Y1MVB3RUk0OFhpLWdlR1I2YlQwc21jQWRFdnNBakh3SGhVZ2ZPZU1rNVZwNWxBMHpOcHZIRjBNalZNXzMya2xraFN6cDNCYlBKUVp0TDFockxGbThyMmhEWWZJNTdkcUxIb2ttQnZCZk1pNnVrUWgwWWMyLXpxYWlodFdnVUpqZWdaUVFESy1RY1lDLVZ5a2JjS1pKZk5tWEZ5U1BqWl9ydVNPOFRv?oc=5"
-      },
-      {
-        "title": "WTI Price Forecast: $81.97 Breakout Eyes 20-Day Average - FXEmpire",
-        "source": "FXEmpire",
-        "published": "Thu, 17 Dec 2026 22:49:04 GMT",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdmlfdjNxOTgtRmVlaHgtTFNpMnRabEcxWDVHZG1kQW9XNXloUW9Qbl9jQTdDa2xSOTFYaDBXc2ZKNTRjNnRIemxSLUtjSkxBdDVKZV9qd190REZ1LWQzcUNSWjVnYnhYd2dISnFDTGVHLWEzenYtRllGV21KTW5DeDdKeFFzYzBSOU9CcmYtMXprN3d3U3pmT2VHSHZJX0ZXZjZCOE1FOA?oc=5"
-      },
-      {
-        "title": "Oil rallies more than 3% as Middle East shipping risks escalate - Oil & Gas 360",
-        "source": "Oil & Gas 360",
-        "published": "Thu, 17 Dec 2026 22:33:21 GMT",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRmdLZGpoNVpsUGRET1NxT1phejFUeGdLOVk5eUV1YUtSWENPSTdZTHZqWC1kaFU4bGNVVFp2N3hHTmtuZ3hoRjRBSWNzWm5qSXhSaXM2eGFHX1lzdXQ5SWF5bkxfLVlTb3ZzTkNFaXVKblotVXM0Vkc3bjUtOFcxbHhTNGRLR1FzSE5qTHNHODFkdVBmdXA4?oc=5"
-      },
-      {
-        "title": "Oil Prices Extend Gains as Middle East Tanker Attacks Fan Supply Concerns - ASHARQ AL-AWSAT English",
-        "source": "ASHARQ AL-AWSAT English",
-        "published": "Thu, 17 Dec 2026 21:31:03 GMT",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcnBsUWFmaHhPVmdSVDJvS2ZYTlZVZEtNUnl0S05neGFoMFI4M2hSZDdMSTlYX1FESUUxV2NwNFdtZ0U5SHlxM2RicV9ER25oZGRnN3hkVDRTU3NSekpKMjAyWlNRbWxTNjNCczBRbEEtc2dHOGs1ZlR2VEh6U3VhQndsZ0Z2d1k3bi1CcGJJa0NTSXZPQ2FUa1ZrcGJDTzlaNGNUUGhnRmhBbXNQaXRERlNaQ18?oc=5"
-      }
-    ]
+    "nz": [],
+    "global": []
   }
 }
