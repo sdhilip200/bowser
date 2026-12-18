@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-12-18T20:27:59+00:00",
+  "generated_at": "2026-12-18T21:38:47+00:00",
   "fx": {
-    "nzd_per_usd": 1.879391,
-    "as_of": "Thu, 17 Dec 2026 00:02:32 +0000"
+    "nzd_per_usd": 1.872081,
+    "as_of": "Fri, 18 Dec 2026 00:02:31 +0000"
   },
   "crude": {
     "brent": {
-      "latest": 87.44,
-      "latest_date": "2026-12-17",
-      "delta_1d_pct": 1.46,
-      "delta_30d_pct": -7.59,
+      "latest": 88.12,
+      "latest_date": "2026-12-18",
+      "delta_1d_pct": -1.72,
+      "delta_30d_pct": -10.35,
       "series": [
-        {
-          "date": "2025-12-17",
-          "usd": 59.68
-        },
         {
           "date": "2025-12-18",
           "usd": 59.82
@@ -1017,20 +1013,20 @@
         },
         {
           "date": "2026-12-17",
-          "usd": 87.44
+          "usd": 89.66
+        },
+        {
+          "date": "2026-12-18",
+          "usd": 88.12
         }
       ]
     },
     "wti": {
-      "latest": 80.58,
-      "latest_date": "2026-12-17",
-      "delta_1d_pct": 2.86,
-      "delta_30d_pct": -8.56,
+      "latest": 80.94,
+      "latest_date": "2026-12-18",
+      "delta_1d_pct": -0.7,
+      "delta_30d_pct": -10.58,
       "series": [
-        {
-          "date": "2025-12-17",
-          "usd": 55.94
-        },
         {
           "date": "2025-12-18",
           "usd": 56.15
@@ -2033,46 +2029,50 @@
         },
         {
           "date": "2026-12-17",
-          "usd": 80.58
+          "usd": 81.51
+        },
+        {
+          "date": "2026-12-18",
+          "usd": 80.94
         }
       ]
     }
   },
   "nz_retail": {
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "regular_91": {
-      "avg": 2.871,
-      "min": 2.456,
-      "max": 3.109,
-      "count": 76
+      "avg": 2.923,
+      "min": 2.59,
+      "max": 3.159,
+      "count": 61
     },
     "premium_95": {
-      "avg": 3.05,
-      "min": 2.616,
-      "max": 3.289,
-      "count": 44
+      "avg": 3.119,
+      "min": 2.749,
+      "max": 3.359,
+      "count": 37
     },
     "premium_98": {
-      "avg": 3.179,
+      "avg": 3.212,
       "min": 2.956,
       "max": 3.379,
-      "count": 10
+      "count": 8
     },
     "diesel": {
-      "avg": 2.624,
-      "min": 2.206,
-      "max": 3.279,
-      "count": 80
+      "avg": 2.66,
+      "min": 2.386,
+      "max": 2.999,
+      "count": 68
     },
     "lpg": {
-      "avg": 2.949,
-      "min": 2.949,
-      "max": 2.949,
+      "avg": 5.2,
+      "min": 5.2,
+      "max": 5.2,
       "count": 1
     },
-    "observations_today": 163,
-    "observations_yesterday": 38,
-    "observations_older": 10
+    "observations_today": 112,
+    "observations_yesterday": 52,
+    "observations_older": 11
   },
   "mbie_waterfall": {
     "week_ending": "2026-05-01",
@@ -8632,16 +8632,28 @@
     ],
     "global": [
       {
+        "title": "Oil Prices Rebound More Than 5% This Week as Middle East Tanker Attacks Renew Supply Concerns – WTI Closes at $81.25, Brent at $90.01 - EnergyNow.com",
+        "source": "EnergyNow.com",
+        "published": "Fri, 18 Dec 2026 21:04:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZ1FuUzZ4VW1xMng4VXZpSDk3Z0NRdWNtVTdBLXB0R3lROGxsc0lEc2haTk5sTHZYUmVMckJqcm5fTE11dmlCd1FZVzZkNUxNRmE4OFJrQnV1U2lRNkVLR2djcjVaTS1CREF2RHpzZXVueHpUWkZvRVBETzZrN2l2b0dURDlRSEtjMXhrUk5nTkM4dWtLbFZmWk5JclBRRHBvdXNWOWJUXzVPbVlMVVo2ZllQYW03OFRvd0R1Vm9BbG5yaUk0UnpFaVFlbDhpUmhULUZOd3Y5Qks4LWxKVmtYUDZFUkhwOEI2RjZXVnlWWQ?oc=5"
+      },
+      {
+        "title": "State Department sanctions Iran’s oil and petrochemical products trade - JNS",
+        "source": "JNS",
+        "published": "Fri, 18 Dec 2026 20:16:48 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQnF0dmpfS2lISXlKNG5Ld2hCNnNDWGFnYlZuNWFSbWFlcTFRTFJpN2ZqX0JZNkt6XzJzb3lDUEZ2eEp1Sjh1MjVsS3hTcURBQmJ6WEYwQVYzbVhRUDJVQXNpVWpldy1lSXZ5LTlDUXJDOEVDdG5ZX2I2YkNhTUltSFBrVlpGR1VqUlFGa3pCa1NhUHN1R2dhODNZTkpfVTZZZENXUlhB?oc=5"
+      },
+      {
         "title": "Crude Prices Slip as Middle East Oil Flows Remain Resilient - Barchart.com",
         "source": "Barchart.com",
         "published": "Fri, 18 Dec 2026 20:15:38 GMT",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZDlla0VMVUp4OXNmOHRqNi1iT2lGSDJ1a08wYkVJZjVJcFBkVnFxZ0ZjbnNvem5VVHl3S3ZObHdjOEhUTm5mYXlBeTh5eWJQNnRJb1lGVDZxVXBJXzJQdDdwMU50c3RTV0xvRnNmN0VBcmNaX1lmMzdXOFpJNU9SZ2FxdDRpYWRoa0VsemM1N2ZjdXlVZlRTZUF3R1BuSE1TVlZ1c2FB?oc=5"
       },
       {
-        "title": "State Department sanctions Iran’s oil and petrochemical products trade - JNS",
-        "source": "JNS",
-        "published": "Fri, 18 Dec 2026 20:15:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQnF0dmpfS2lISXlKNG5Ld2hCNnNDWGFnYlZuNWFSbWFlcTFRTFJpN2ZqX0JZNkt6XzJzb3lDUEZ2eEp1Sjh1MjVsS3hTcURBQmJ6WEYwQVYzbVhRUDJVQXNpVWpldy1lSXZ5LTlDUXJDOEVDdG5ZX2I2YkNhTUltSFBrVlpGR1VqUlFGa3pCa1NhUHN1R2dhODNZTkpfVTZZZENXUlhB?oc=5"
+        "title": "CRUDE WRAP: WTI (G7) SETTLES USD 0.22 LOWER AT USD 80.69/BBL; BRENT (H7) SETTLES USD 0.09 AT USD 87.80/BBL - Newsquawk",
+        "source": "Newsquawk",
+        "published": "Fri, 18 Dec 2026 20:02:39 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeDlWTXpsMVZrS0F3MUM4bk1jRXQtTDZMLTRXdUUwc3pkS0JnTTFTREUtbXJZclFlaHRlQldTT0JkczdBVnViM0hpZWtyNTR4Q3loVVkzbUE0czVGOEkwWXZrcnRnVFdmeWFkQXROc3AtQi00NW9tZnBWYlIyOUM5V25aRGVMRkN1U2lfd1RqclRUU18y?oc=5"
       },
       {
         "title": "January WTI Crude Oil Contract Closes Down $0.26, or 0.3%; Settles at $81.25 per Barrel. February Brent Oil Was Last Seen Up $0.48, or 0.5%, to $90.14. - marketscreener.com",
@@ -8662,22 +8674,10 @@
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdWxPcmZnanZmUm5RTUh2bC1kbEFsbk1DSXI2cWtNeTRocWFkaWRNcDJVUTVJa2hLWDVOOHNmWVVqaWNwNHpUeE1Xei02VFpIXzh5N0ZYQUNXNVR5enFUdElMRjZVZndrcXh2R3RyWWozLUZ3WHJxdndlSUhxeWVGcnRoZW0taUJhd0NkV1JIamdGTHot?oc=5"
       },
       {
-        "title": "Iran's economy is under siege, but resisting collapse - Reuters",
-        "source": "Reuters",
-        "published": "Fri, 18 Dec 2026 18:22:31 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5"
-      },
-      {
         "title": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade - Reuters",
         "source": "Reuters",
         "published": "Fri, 18 Dec 2026 18:11:49 GMT",
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmJPTjIxWmU2dDI3VzJOV2JURGM1TzZmdWJJVnZPZ1NMWWwxaGYzZm9sb3dDbHNHdTZHTWhhbXpYZmpFVHRMN0lsMXZxTWNRYUQ5NTYwNjdnSlNlOVo0cHBFMjNrNkt5bnQxZDZIbl9JUzFwSjE5NU1lWkJaSWJ1VE9sdmZ1aGZYVUtJNUFHaElrenFITDE1Y0VaeWE3UlBWb0F4Uncta2FXSkQ3RlNDYjdSRTl2MV9ScEQ1WVg2eVJSQ1R3ZjMwUA?oc=5"
-      },
-      {
-        "title": "Middle East Supply Concerns Underpin Crude Oil Prices - Nasdaq",
-        "source": "Nasdaq",
-        "published": "Fri, 18 Dec 2026 18:11:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbXBpbUxmM2d0NkhWdnZQR3NxUFlibEhzbU50TjV5NGFFWE84Vm5SQ19ZQndNcjd0dEl6Uk5kM3haeTdwN2lRT1BRQkRmZ0J3QXlGSGRpMVBFaUEyVlN2TmRUeGtZT2hVVTNpdGE2U3RBRGJWLWcwU3N6ME14djF3SEczRWxaRGZGU2ZXaFZR?oc=5"
       }
     ]
   }
