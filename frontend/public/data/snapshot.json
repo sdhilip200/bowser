@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:26:30+00:00",
+  "generated_at": "2026-12-18T15:54:19+00:00",
   "fx": {
     "nzd_per_usd": 1.879391,
     "as_of": "Thu, 17 Dec 2026 00:02:32 +0000"
@@ -8580,7 +8580,105 @@
   },
   "fuel_stocks": null,
   "news": {
-    "nz": [],
-    "global": []
+    "nz": [
+      {
+        "title": "New Zealand fuel prices fall in November, food prices rise - United News of Bangladesh",
+        "source": "United News of Bangladesh",
+        "published": "Fri, 18 Dec 2026 01:25:23 GMT",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdXpIUUFEQVRuZmppbGw0VkR0bjNVUEE1MmI5ZURNZkY0N3Q2c0RvdnpsWjZvbi0waU1jOHdEOTV0LUhBb3V1UXhWSG1JRGhfQ2t5Y0NadmdQRFNFdzI5MWZaSEI5T2gwMTVtTFFZMEdtMmZUOHo5QmozV2gzbF95NWdObXhhZHRfNjExLWZQRGMwMDJzOXVlYVNVRlZScXM?oc=5"
+      },
+      {
+        "title": "New Zealand Drivers Got Relief At The Pump In November - Finimize",
+        "source": "Finimize",
+        "published": "Thu, 17 Dec 2026 23:41:52 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVmphZnJPajAzTHJmZ290SmhoTWVwd2lzcTFFTzA4bHVWR0RfU05QTXVXRGl2c01lU2NiVWF5dFhaSV9xUnkzTEhYZXBVT0Y1OWNsZzZSTC1IbEJGelJKQnBzYV9HTlVzdDMtQlUydllGeVFhQmt2cXlCMFowWFJDbER3dEx1SzlPcFVZ?oc=5"
+      },
+      {
+        "title": "Petrol and diesel prices fall in November as food prices rise 3.2% - NZ Herald",
+        "source": "NZ Herald",
+        "published": "Thu, 17 Dec 2026 23:33:56 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYU5hUGJ0SEF4ZGl4Rnl5SHZsa2dEcVNRM3VXR0ZvS0h1UGQ4cWh0MHYyaDVCWlluR0JYaF9WZWl6R2RobWhobGpkM3lIdHNTeG1jSldUMmJJLWhkcmM5aDNLZ1lMdTczcTRNRDhrMXdTRUlUbWY1UG1LbmotWE9oN21Gb3FwSVpsdWxLNGVGdUVoTU4wc3diNVppbTZDWjBYbGE0eGNsSEFzRlpFTEJZdEx5MGVYWWdKa2pTSUREczVPdWttVHk4TEVrTkw2U2RibEQwaXhZTGRzc2pWMmJn?oc=5"
+      },
+      {
+        "title": "- New Zealand Parliament - New Zealand Parliament",
+        "source": "New Zealand Parliament",
+        "published": "Thu, 17 Dec 2026 01:55:57 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRThSWVNub3R1SUM3NldWZlU3aklFMmFkUzdFT29abUFhTzZQNmdKWUt1MDdBREZZMHBSQ2pzVlFRaXdkNWJUZ1I3WVRTcGpNQWhfRlY3clpOdGpSY09FUUQ2cW5UemEtMnJlZThDZWZPdWxBV1duZm11bHRZd2FGUnlSRmJlREdrN3lpMmhCOTJpUTB6djRtTXBTN2JJU3RpcmxwWHc2YnZnaG5zV0hEMV9nMA?oc=5"
+      },
+      {
+        "title": "Caught between fuel hikes, inflation and soft demand, NZ businesses look to 2027 - The Post NZ",
+        "source": "The Post NZ",
+        "published": "Sun, 13 Dec 2026 15:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWm5XN29nUXJNbFoweGlOMmpjclJOLVhzZ1JwZGdLMldNNkxnOVUyN1VBdUJLb2xjSW1BSGRIcWhXRVgzekx6S0M5bXlTMUdCTklpMGF6cU13cXR0UHpTbFZ6ZFRKcjlSM1FvT1VXXzI5ek82RDhKZkJycTJ4VWhNeVpOQnByQ2xVTGI2ZTdrTUgwczhBQzhZQWxWakpNOGJ1eUZ4TlJpRmN4NTEyYlZZcFJvS0tsTnJFdDY3aA?oc=5"
+      },
+      {
+        "title": "High-powered backing for tradable petrol quotas at the pump - Newsroom",
+        "source": "Newsroom",
+        "published": "Thu, 03 Dec 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNemdTVy1KRHVUTTJRSEJ2TExMNFlCeDRsNURySlJVTUZ3dTZ6Mm5ibWlEZ0w3MUs3Y3ZXRFRPVE1xVFlTcE1iRUNhZDhZckZQbHJlc2ZUeklRYmhUWDM4UEFzYUl2UHRhT0d2dW1Tc29LMDRYX1BGYjJueHhOak91R19Zd05aT1lGd3AzTk9VcVZJNU5rem9QNU13?oc=5"
+      },
+      {
+        "title": "Will petrol prices soften further ahead of Christmas? - 1News",
+        "source": "1News",
+        "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSFAyRG9zTndZZEVtTUlIRTB5T0syT0tpWVVJTFZjYUdncXJMX1VlbjRHNVRqVWd1N1hnQ016TjUwZkRmek1XRzlxSy0xTXlVUV9LRTEyZ1Q0NG5fZXIwSnpxczhJdE92djdZb25GTFZHbnp0ZVZvUE9lZlBwYy1xUVVYdnZqRDZXZ3RkZmtIdjNKdw?oc=5"
+      },
+      {
+        "title": "Petrol and diesel prices continue to surge according to new numbers - 1News",
+        "source": "1News",
+        "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMG1BOVNzOWJQM2YxWmx5eEswQW5GQ1UyT2tZQ1JHOUJqZm9faUdvdUVaeGhjbXBuSDVUenpZbkNPaDhfNWc4eHRlakFMeVJrNXR0U0N2ZEZDeWxPVTVFWTlieUExeVVNNGhham9NeHVPeXd4SldWcU9pMktTS3k5NEtZVEVPYUFteVdtUFJpWC1DX1g2eHhRSkxSNkxYbVJsa0htQ2dn?oc=5"
+      }
+    ],
+    "global": [
+      {
+        "title": "Brent futures top $90 as Middle East tanker attacks lift energy markets - Anadolu Ajansı",
+        "source": "Anadolu Ajansı",
+        "published": "Fri, 18 Dec 2026 15:24:23 GMT",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQejNHWFlvUFNfSlI3OUpnRFRnQmZVcExTYWRoSTQ4NGx4cTM0RzV2OG96dFl3bmVDYkhsLXdOUmFnMTkyVDFSbkVMbG1DbVEyODJRNm1CR0hwTWJFc2JHQWdHNUYtOFV3Nkw3dUE4MzYtcXUxeDl4RHRYRnBEQ3hybkhnako3TWdkTnVlRmNSakxod253NmlYNGRpOHhMQU1sV2NJLXcxZHRuck1UWTR2Mw?oc=5"
+      },
+      {
+        "title": "Brent Crude Rebound Tested by Overhead Technical Barriers - TradingPedia",
+        "source": "TradingPedia",
+        "published": "Fri, 18 Dec 2026 14:06:59 GMT",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNTNtamxRTWsxOS11WUMtVU94eWQtdHE3a0dLLURkaVVDeXVVRjFiblFqWm1pc3FqTUFXMDJDUnZqYVJrTklBdjM1VFgxX2hlZm5oMi11eTFlaVRXS3J0QmdDSDJLemNHcW5ZN1V2WV95a1E0M0RfVHNTTHJ0QkstODBNRGNfSmhqeUxTNzNYVmJKLWhHdXVrVkFZdWt5b0U?oc=5"
+      },
+      {
+        "title": "Brent Is Suddenly Eyeing $90 Again: What Drove Crude Oil’s 5% Weekly Jump From Four-Month Low? - NDTV Profit",
+        "source": "NDTV Profit",
+        "published": "Fri, 18 Dec 2026 13:57:27 GMT",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYVRlcENyNnVJMV82WV8zbW9fTHFQZmVYRExla3ZETWh2aWZMNlktenlqY0cyWENtdlp0ZTlqS1V0NTdlOVd6a1BaYnZGamdVa1VZTi1Oa1dNWkszYTZ1bUF0Wk5GU1dTd2ZMQkFIYkRmZ25Lem40bTBEVUwzcmppdXZMMjJ4STBEMzNxck0zUHo1RWlXMm9DbzVYdWtRNkpqX2g3dm1tX1lfcFZ3TFpxdk04V2hrOFBnZjRvQU9HaDh0YW9FaU81OWhJVDZhNU3SAdcBQVVfeXFMTlNtS3BJVV94Z0pBMzRRNW1VRWJMZFlVTWc4MTVMdlRnMFIxcUp1RTNTemFXWWljUmZLcDBmLVB1OW56TENIeDRudHNCNlV5cVJzal9OT01zcmlLTURHaGdXTThnR2ppNXhuOWlvRGdLUzZjWUxhZGpaTGNvMWJjTzZ0cm9BWjEyOGVjZjJkRUtlNHB2WVh0LWhvTGJwM2QxQU11dkJPM3M4cDQ1UzZ5V091dGxJd0tJZkQ3dnliMUtBQWxlM052RFJsbGFPZ3Rrdkx3TEUwOHc?oc=5"
+      },
+      {
+        "title": "EU Lifts Sanctions On Georgian Oil Refinery After Progress On Ending Russian Oil Imports - Arise News",
+        "source": "Arise News",
+        "published": "Fri, 18 Dec 2026 13:41:15 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWHdPTDk4VWVJV1dReTVTSFpZb28yUUwzWTdRbkE0SXB2bGJEanpiV1Z0U0NDUUJLTi01Y1E4NHQ5eUtjUmRZMlYxSW9SVmRxSnNHTjRYUVhxSmxzNEJuM29tYWlqaUV6STlHUVVZRGNxM0doMTd6SWNiWWtrWkIyOHJmUlRUUk00TW5ob2VzZjIxSkZjYXc5Y0VxajFzWVk1eG9CUXVLZTBXN2llaHlR?oc=5"
+      },
+      {
+        "title": "Oil set for weekly gain of around 5% as Mideast supply risks mount - Anadolu Ajansı",
+        "source": "Anadolu Ajansı",
+        "published": "Fri, 18 Dec 2026 13:07:02 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVBNNnMyWFlCZVJFNGdwNnF0V0ZvaVV1ZEY4REk4MnB1N2Vxem5UZGpmREwxVDFLaW03UGRlZU1CWlhEV1NDY3gycjZxY3FuLUNuV0lyWWdrSlJONEVNbk1GbGZhTHQzMGhPcUFnZlkyOElNR0Nja1hqbzVlMkdVU0xyR1pUcmx0bVVlVm9IRW9VeTc4VUxSVUtueG55NVRydWhvX043cmh5Nk0?oc=5"
+      },
+      {
+        "title": "EU Adds 74 Vessels to Russian Shadow Fleet Sanctions List - Ship & Bunker",
+        "source": "Ship & Bunker",
+        "published": "Fri, 18 Dec 2026 12:52:22 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRUV2MWRpM2RSMFRiM1p1R1hCSVRHSkt2N2ZMbVQ4dzRORWZ0ZlcxUFFfb0hxbDVCbE0tbEEzWC1nQjRIYktiNkEtSXg3S3RhS1B3SFgwUklOaWdIc201b2JhQmV1eTdTNnlETlBJZTZicWM0RGRaWEx3YjJLbGNqSG1TaWdtZ3BpcF9WdG80RnczUm9MUTZlVzJXQXg4MWo2eEFN?oc=5"
+      },
+      {
+        "title": "Oil Prices Surge Above $80 as Iran Strikes Eight Tankers - Crude Oil Prices Today | OilPrice.com",
+        "source": "Crude Oil Prices Today | OilPrice.com",
+        "published": "Fri, 18 Dec 2026 12:30:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUHlMVW1jbW5sN3A0TGtOSWJrYnlKajlLQVoydGtQc3dPT3p0bEpRTUtlQ3hyWHpPeHNHUEQ5YndjTkVPZGxrSHhJZ2lkbGJnN0luSk9ydTJwNUNMUjU5dmdPLUFVXzdTQWQ4U29KeGJzd2VaUk85NUlDRUdleldtNUNFMkEtR3pPa2tTeDJ3VDZNQ05PdDVibVZKV3hIRi1pQzRtS2530gGrAUFVX3lxTE5pNktpZFp1dkp4SlNFSXVmc2xUZkxoN1o4MzVFYzkta25TY2VtUmMxTnNzc1lBRFBXbUI4MDdmVmM0Ym9RZlpiczRpV2Y4SzNXYy1NYmVRRmx0bndXcUZhYzhOTks3Rk1sYlh5YTBrVVdWaXhySEdwTXE5T1d1eWwyTXpndjFXVXJaa2JhUGplLVA1M1Bpcy1mSGVUQUp3TDlsUmhQUnoxMGN2WQ?oc=5"
+      },
+      {
+        "title": "Current price of oil as of December 18, 2026 - Fortune",
+        "source": "Fortune",
+        "published": "Fri, 18 Dec 2026 12:29:58 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43eGdqUDVkZmpfZmUwR1VTdlhVUEVKZmVoZzd4MFBvaDA2WFhuYU4yNHFzeGZ5MlRRNlZVdm5oNWtrcGw0MUd6RjdYakxNamllWFp2OUZmZDNsbTRjcVVFMVl3?oc=5"
+      }
+    ]
   }
 }
