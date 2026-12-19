@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-12-19T19:19:56+00:00",
+  "generated_at": "2026-12-19T20:55:05+00:00",
   "fx": {
-    "nzd_per_usd": 1.872081,
-    "as_of": "Fri, 18 Dec 2026 00:02:31 +0000"
+    "nzd_per_usd": 1.867264,
+    "as_of": "Sat, 19 Dec 2026 00:02:31 +0000"
   },
   "crude": {
     "brent": {
-      "latest": 88.12,
+      "latest": 90.02,
       "latest_date": "2026-12-18",
-      "delta_1d_pct": -1.72,
-      "delta_30d_pct": -10.35,
+      "delta_1d_pct": 0.4,
+      "delta_30d_pct": -8.41,
       "series": [
-        {
-          "date": "2025-12-18",
-          "usd": 59.82
-        },
         {
           "date": "2025-12-19",
           "usd": 60.47
@@ -1017,20 +1013,16 @@
         },
         {
           "date": "2026-12-18",
-          "usd": 88.12
+          "usd": 90.02
         }
       ]
     },
     "wti": {
-      "latest": 80.94,
+      "latest": 81.25,
       "latest_date": "2026-12-18",
-      "delta_1d_pct": -0.7,
-      "delta_30d_pct": -10.58,
+      "delta_1d_pct": -0.32,
+      "delta_30d_pct": -10.24,
       "series": [
-        {
-          "date": "2025-12-18",
-          "usd": 56.15
-        },
         {
           "date": "2025-12-19",
           "usd": 56.66
@@ -2033,36 +2025,36 @@
         },
         {
           "date": "2026-12-18",
-          "usd": 80.94
+          "usd": 81.25
         }
       ]
     }
   },
   "nz_retail": {
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-19",
     "regular_91": {
-      "avg": 2.923,
+      "avg": 2.927,
       "min": 2.59,
-      "max": 3.159,
+      "max": 3.209,
       "count": 61
     },
     "premium_95": {
-      "avg": 3.119,
+      "avg": 3.152,
       "min": 2.749,
-      "max": 3.359,
-      "count": 37
+      "max": 3.489,
+      "count": 42
     },
     "premium_98": {
-      "avg": 3.212,
+      "avg": 3.184,
       "min": 2.956,
-      "max": 3.379,
+      "max": 3.499,
       "count": 8
     },
     "diesel": {
-      "avg": 2.66,
+      "avg": 2.658,
       "min": 2.386,
-      "max": 2.999,
-      "count": 68
+      "max": 3.099,
+      "count": 66
     },
     "lpg": {
       "avg": 5.2,
@@ -2070,9 +2062,9 @@
       "max": 5.2,
       "count": 1
     },
-    "observations_today": 112,
-    "observations_yesterday": 52,
-    "observations_older": 11
+    "observations_today": 58,
+    "observations_yesterday": 82,
+    "observations_older": 38
   },
   "mbie_waterfall": {
     "week_ending": "2026-05-01",
@@ -8582,16 +8574,16 @@
   "news": {
     "nz": [
       {
-        "title": "New Zealand fuel prices fall in November, food prices rise - United News of Bangladesh",
-        "source": "United News of Bangladesh",
-        "published": "Fri, 18 Dec 2026 01:25:23 GMT",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdXpIUUFEQVRuZmppbGw0VkR0bjNVUEE1MmI5ZURNZkY0N3Q2c0RvdnpsWjZvbi0waU1jOHdEOTV0LUhBb3V1UXhWSG1JRGhfQ2t5Y0NadmdQRFNFdzI5MWZaSEI5T2gwMTVtTFFZMEdtMmZUOHo5QmozV2gzbF95NWdObXhhZHRfNjExLWZQRGMwMDJzOXVlYVNVRlZScXM?oc=5"
-      },
-      {
         "title": "- New Zealand Parliament - New Zealand Parliament",
         "source": "New Zealand Parliament",
         "published": "Thu, 17 Dec 2026 01:55:57 GMT",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRThSWVNub3R1SUM3NldWZlU3aklFMmFkUzdFT29abUFhTzZQNmdKWUt1MDdBREZZMHBSQ2pzVlFRaXdkNWJUZ1I3WVRTcGpNQWhfRlY3clpOdGpSY09FUUQ2cW5UemEtMnJlZThDZWZPdWxBV1duZm11bHRZd2FGUnlSRmJlREdrN3lpMmhCOTJpUTB6djRtTXBTN2JJU3RpcmxwWHc2YnZnaG5zV0hEMV9nMA?oc=5"
+      },
+      {
+        "title": "Trade food for fuel: How Waikato dairy can secure NZ’s supply lines - Waikato Times",
+        "source": "Waikato Times",
+        "published": "Wed, 16 Dec 2026 15:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYmxfZ01RLXZlZGVTcElFS09VdEFOUmo5NVJFcWNLR0Y0T3dXcHY3ZkgybTdNcVFURGdkdDItRHpTVmZJMUVyZ0QzbVI2YTgwRVhmNkt1dGp4RjVZV1djRG1mOFh3NzVieEFlVDRfS3luSXZRX2NjSkdkeS1hVkZjOG1tUXB3ejd4QjhFT2dDa0p3dndNSXNPMDNVbTd6TzVzd1JYWTJ1ZFRiQlhOd1hn?oc=5"
       },
       {
         "title": "Caught between fuel hikes, inflation and soft demand, NZ businesses look to 2027 - The Post NZ",
@@ -8606,28 +8598,28 @@
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNemdTVy1KRHVUTTJRSEJ2TExMNFlCeDRsNURySlJVTUZ3dTZ6Mm5ibWlEZ0w3MUs3Y3ZXRFRPVE1xVFlTcE1iRUNhZDhZckZQbHJlc2ZUeklRYmhUWDM4UEFzYUl2UHRhT0d2dW1Tc29LMDRYX1BGYjJueHhOak91R19Zd05aT1lGd3AzTk9VcVZJNU5rem9QNU13?oc=5"
       },
       {
-        "title": "Air NZ hopes to improve earnings amid continued high fuel costs - FlightGlobal",
-        "source": "FlightGlobal",
-        "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeVRuS3FWRVhFRTB1eUFaNEpMbk01QVFoYmdGRXdraUJxd2tsbW05akpKNzU1eWlndTAxRHFGMkZOakd2aENaYnk5M19PWnFqOE1ESjVDMmpjbmJUemhlUmt0SDhQc0lnWEk5a2VHb1hxZ1JUZ1JXV0RTd0NRWTJnQTNjWWxSWlZOdTNPSUtlazMzMnB4ajZjOW8tN2JralFRSk45RFVZaFpDY1BPV1NZ?oc=5"
-      },
-      {
-        "title": "Consumer confidence climbs back above 100 as fuel prices ease - RNZ",
-        "source": "RNZ",
-        "published": "Fri, 27 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSnBoRk5xSlRJR3ZhVXJqQWhqNjJLUVJOeloxNUU0bkl4bmtLZEs2akdEb1k5UGQxbVN0dGJyTmZGZU1VblI1djRXbHRYSWl3Skw4bFlvVGU2ZFhzNzkwQTA4ZzZfb1pvTXRVSFdlZnpBdGVSWXRpNF92UzAtOUxUYWMtVHJ3UnpPVFZ6QTdRU0kwcENfeEZyRVc1MEhBUHRNQzhyZ1Y0WnI?oc=5"
-      },
-      {
-        "title": "Pair turn fuel price frustration into AI-built carpooling app - The Press",
-        "source": "The Press",
-        "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPendCM3FkN0tFMUlKMnJCaHA2cFZKdnhpQ3BidjU0WDc5VXpranNHZmEwdDFJUU9IZ3dqemdBRTBUT0NDOG9RWjVocUZjRndGRW41Nmw2eEJHZTVfa2tDQUxZcVZRWklYbEk1blIwRm9WdFR1Q0laMmUyMEFRVUNjUWw3aFpucmhmcVNCanBUTEx2d1NFandjSmlPenYxU2U4ZEZn?oc=5"
-      },
-      {
         "title": "Will petrol prices soften further ahead of Christmas? - 1News",
         "source": "1News",
         "published": "Wed, 25 Nov 2026 08:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSFAyRG9zTndZZEVtTUlIRTB5T0syT0tpWVVJTFZjYUdncXJMX1VlbjRHNVRqVWd1N1hnQ016TjUwZkRmek1XRzlxSy0xTXlVUV9LRTEyZ1Q0NG5fZXIwSnpxczhJdE92djdZb25GTFZHbnp0ZVZvUE9lZlBwYy1xUVVYdnZqRDZXZ3RkZmtIdjNKdw?oc=5"
+      },
+      {
+        "title": "Petrol and diesel prices continue to surge according to new numbers - 1News",
+        "source": "1News",
+        "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMG1BOVNzOWJQM2YxWmx5eEswQW5GQ1UyT2tZQ1JHOUJqZm9faUdvdUVaeGhjbXBuSDVUenpZbkNPaDhfNWc4eHRlakFMeVJrNXR0U0N2ZEZDeWxPVTVFWTlieUExeVVNNGhham9NeHVPeXd4SldWcU9pMktTS3k5NEtZVEVPYUFteVdtUFJpWC1DX1g2eHhRSkxSNkxYbVJsa0htQ2dn?oc=5"
+      },
+      {
+        "title": "NZ facing fourth-largest increase in fuel costs - RNZ",
+        "source": "RNZ",
+        "published": "Fri, 30 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZzZlbjIyd29LQlRTX2tCdUYzUzJvWHA2U2NUX0xxelFZODA1ZW5FM0dqam9iUE0xeW1EUUp6WGJSc3BKLXFzZnFBRTZVMGVSbjZ0amJFSDNVaVVTRVFxbU1nUExaNFFGbS1aTFJGS2RLdW1XUmZCM0R5OWo0cngzLXZmUFNobEY2eFVURWRPTF94ZGx2SHc?oc=5"
+      },
+      {
+        "title": "Air New Zealand's '$6.8m-a-day' problem - NZ Herald",
+        "source": "NZ Herald",
+        "published": "Mon, 26 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRk12NDBBZ0cxRXRGQ191dHBFcGNMd2JzVWY5VktUc19Ka21JcDlubFZUNXczRHlqbFZaTmFqQU1sQXZZNWdPT0x5azJwLWpzUnJHbVNIRXkxWElaY216MDViMFZ1NDIwV2Y3Q1VaOHFsa0xoTTNWVFk5TF9jOVl4V3VPUTZfbGJnT1dUclZPbDhPTHNvTmtzeTVPYjVrZFVZenlCRzYydU02d2h2Z1ZzT3RZckFTVXM0X3BMUF9nT0VPNmNuak5ZVVE4cjNMYTFQcEF3NlVuNERFWHpkSjVlZk4tQ0VQMTgyRF9OR3NB?oc=5"
       }
     ],
     "global": [
