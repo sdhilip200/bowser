@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T00:44:53+00:00",
+  "generated_at": "2026-12-21T06:28:39+00:00",
   "fx": {
     "nzd_per_usd": 1.867582,
     "as_of": "Sun, 20 Dec 2026 00:02:31 +0000"
@@ -8566,6 +8566,12 @@
   "news": {
     "nz": [
       {
+        "title": "What Does Air New Zealand's (ASX:AIZ) FY26 Loss Mean for the Airline's Fuel and Engine Costs? - Kalkine",
+        "source": "Kalkine",
+        "published": "Mon, 21 Dec 2026 05:52:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNREdKbU1kMVJleU5sMGpzZnFXaG5jOWd2R2lfbmhYdnFaeUZIODFTRzlldHRZMGNCQS1VN2hQbFRFSzEtbV9yOWpta3hONzFkeEthcWhmOVNzS0YzNFEwU01yajROYnZGM1lCVTZQaTFMYkRfRDhYckhzMFkxTS1udTJEdXMtQ2RfVWhxRWt3SEkxOGppT2NxR0l3T05WaTBRUDgyd3BJdFg3TXJrQ3Q3clh3clN4Q0JCbnBZN0h3WQ?oc=5"
+      },
+      {
         "title": "Air New Zealand's 17-Hour Flights Between Auckland & New York Can Go From Profitable To Unprofitable Overnight - Simple Flying",
         "source": "Simple Flying",
         "published": "Sun, 20 Dec 2026 18:00:17 GMT",
@@ -8602,12 +8608,6 @@
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeVRuS3FWRVhFRTB1eUFaNEpMbk01QVFoYmdGRXdraUJxd2tsbW05akpKNzU1eWlndTAxRHFGMkZOakd2aENaYnk5M19PWnFqOE1ESjVDMmpjbmJUemhlUmt0SDhQc0lnWEk5a2VHb1hxZ1JUZ1JXV0RTd0NRWTJnQTNjWWxSWlZOdTNPSUtlazMzMnB4ajZjOW8tN2JralFRSk45RFVZaFpDY1BPV1NZ?oc=5"
       },
       {
-        "title": "Consumer confidence climbs back above 100 as fuel prices ease - RNZ",
-        "source": "RNZ",
-        "published": "Fri, 27 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSnBoRk5xSlRJR3ZhVXJqQWhqNjJLUVJOeloxNUU0bkl4bmtLZEs2akdEb1k5UGQxbVN0dGJyTmZGZU1VblI1djRXbHRYSWl3Skw4bFlvVGU2ZFhzNzkwQTA4ZzZfb1pvTXRVSFdlZnpBdGVSWXRpNF92UzAtOUxUYWMtVHJ3UnpPVFZ6QTdRU0kwcENfeEZyRVc1MEhBUHRNQzhyZ1Y0WnI?oc=5"
-      },
-      {
         "title": "Will petrol prices soften further ahead of Christmas? - 1News",
         "source": "1News",
         "published": "Wed, 25 Nov 2026 08:00:00 GMT",
@@ -8616,52 +8616,52 @@
     ],
     "global": [
       {
-        "title": "Oil Prices Today: Brent Hovers Near $90 As Iranian Tanker Attacks Keep Supply Fears Alive - NDTV Profit",
-        "source": "NDTV Profit",
-        "published": "Mon, 21 Dec 2026 00:26:10 GMT",
-        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPNjlYQlM5U1ZqQWo3dFRrVGx6U3kwTjdIanprby1VLVFTQWl4b2xjdER6VlZsOXNtbVZGUVBSeUo0YS1ubmwwcFpxS3pqN0tZcnJOaXpZQVZndHY5VkNLV2wyV1FWRF9nNTRXZHY1ejR2eWF4STY5TFJ6eEtvVkQ1ZDJNU0lnQTNmVEMyNGFwbkprWkRhTF9oRkYwZHRSLTM3NEdoSWRZaFFZUmNJLU8tb1V6akRDZUQwVU5PNGFNVlVJUkhES20xSktfRFRXQzMtdzQ3Ni15Ri1FalZ6eURTZGhyVjVEWkxMbWxJVE84THA1NWVsTjNvNkFnR2lBQnZpVXdhdXkzSE1RX1g3bjVZcW5jMNIBmwJBVV95cUxNYzQ0bWpZLWNLTDMySWwxYjBSUmVWUWpPcWFjUGtfNURFRTZDanI4ZU03djY5U2tNcW5OMlVpa2Rra2F6UW5FLWd6UTUtS2JOZC16NkhnM3lHcTkzLTBOc001TFhxZTh3bWNveUVocW90NkN4YWZjOU9TR0xmOURhaXJZN1NnMG50X3hlYzNpY3N2cHpFcmRUby1KdVF6M0hzS0RYU1Y4aDZSZFpGREFhY2d4SVRJd2lST1oyNWdyaVhSX0gzcldUNkthVEl1UnE5TGppcXROdzlCR0luOC1hc1U4aDUyUUZmOTFka1BaT1lJZEtnRHJvVXZYVGdfSFJLNFpLLWhkYk9KOWdXdzI4VXRJaUZyRHNlVW1F?oc=5"
+        "title": "Oil prices up as Middle East attacks stoke supply uncertainty - Zawya",
+        "source": "Zawya",
+        "published": "Mon, 21 Dec 2026 05:35:19 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWlXbHBGNHZPN2ozU0N5T0czMzdDRWtxallJbjZSWHFUNHFOOHZ1THJwYUV3NTA3SjR4cWk5SFRvbG5VUTFhczZZbnplc3hwVkRNM1YzUHFET3Jielg4NzZjcFg4aXJUOWZ3U05yenh4NHNmMkFrcmlmaUE4VDF3SUlBNWNnQWxJZ09wVlRnNHlhWVZZMEh0WGg1ZEtRb3RUQ1h3SVROclhWNVlrS2ZN?oc=5"
       },
       {
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost - Crude Oil Prices Today | OilPrice.com",
-        "source": "Crude Oil Prices Today | OilPrice.com",
-        "published": "Mon, 21 Dec 2026 00:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVlgxWkpOWUJzdldpMXBPZ05IUDRrUFpHYkhDbG9wTWI0SXoxSF9qOTYyZWFCUkFyb2RBY2hJeUk2QWIyMGJmUlJWWVJDUDUtWGZQRHFpNHhWWXdYb1BfNXB0a19jMUtxRUxhNkJDZXZPR0VTdzR1eEJLZlY5Vk1Vak9pNWhnXzh6bldZS0hUOW5HSHpKZVYydTdR0gGfAUFVX3lxTE9vRXA0WVlMYVk4Nk1QVm1NN2h0eXI5dGRPWnZ5WkJsb0NkZ1phdWNfVmhPbmU0eFMwQVVEdFQwUHFYckxGei1PRlRzWkZVZDd3ZTVScFhReGFmeUFJTThhNERJbm5PNEt4Ty1DdTgwak9wRlRzRUhiMGNGS2VwcF9aejFJN0l4dk95OFVUM3F3eUVEM2FVZUNscDEzYVozVQ?oc=5"
+        "title": "China’s oil imports from Gulf hit year high, with Saudi shipments up 59.5% - South China Morning Post",
+        "source": "South China Morning Post",
+        "published": "Mon, 21 Dec 2026 05:00:11 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeE11RHI1OUtHTlQ5eHVfaVd4bmllRVh3bnVReXRrSHVMYnNELW1JVVZBRG5uM2lSUHhNcVVOYTI5RktfNVRQMEJFZ29vdUxCbzBDdzFYUnpRSHo3Q2k0T242WFBDWjFRUXB1a0xoX01YVUpuTmlQcEhKM2FTMmtkdWZDa3NmV0hJOEJ4TWJ5OTZGbENaOXhLa3VGY3o3dERkYUxZZUx4SVgyNVk5dHNuTE03WkpfQjTSAbcBQVVfeXFMTU5HRTlicjZWNkxCUmZOdG5yMG1jbURqOWlQcTdaMEFNeERmYXl4a0R1M3ZldEpQQlJocHZSeDc1SnRULUxFWkJTbHJYT3V2aTYzMDRuSWVWYkY3bmx5SHRQR1B3bDVQd3FFQTFLbXh0UTR5Sk04RzhPMUY4aV9IclVxWEdEOXAtbElDNmN0Smx1a0J5Q3ZPd3pYaGVoNFFQdlc1OUt1UHBkRW1oYk9jVnlrT3luZXRJ?oc=5"
+      },
+      {
+        "title": "Oil prices up as Middle East attacks stoke supply uncertainty - Reuters",
+        "source": "Reuters",
+        "published": "Mon, 21 Dec 2026 04:49:18 GMT",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5"
+      },
+      {
+        "title": "[MARKET ANALYSIS] Oil prices remain afloat following last week's resurgence and with continued reports of vessels being hit in the Strait of Hormuz - Newsquawk",
+        "source": "Newsquawk",
+        "published": "Mon, 21 Dec 2026 02:19:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQSVJDU0ZXQlBweXJMRDlLT1lVY0NNT0VaamhlakYyaG0yaDQ0U0ZqMko5RlkwLWZpZkpQZDZzQkx6d2ZlUU5EdWJkWEViaUpxcDhnbmM4M0M0QmhaYjVEUFp4WEFkQ2VlNWNvcDhiQnhXbkFPVzhWTXh1dzQwang5RUlMRy1GTm1xdlBGWEtaRTdfQXR3dVVRcHNQeVhiUmp5MUtqLWlxS3pwcHA5eEF1MjFIS2s2TXpqVEg2MkZBU0x0TXRKNzBKNVZuTGpLWXh3RTlvV2JUd3pZbnRlOHRLeThFWFBBcmRjdjQtcGF3cVJYTWtqWTNjNi1hcWpnZTFuQzVVM0dLcjJtSGgt?oc=5"
+      },
+      {
+        "title": "Oil prices rise on supply worries stoked by Middle East attacks - The Economic Times",
+        "source": "The Economic Times",
+        "published": "Mon, 21 Dec 2026 02:05:39 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdGw0RkNJOEFpOVhXQmtVN09XNTJFYklyNWlKcTg2RFhqYUF0Y3dPcUkxZHNwVkZXeUtLaWRKaTNZbGRMUENic2M3NDFGN2dxZjgwTnpna1pOdDQxdjU5T0JBc0xwVGFTeUJqZmZqQ0FDZEZGakdVdFA0UllkZGFLT1MwV2VrX2xtQzRfLUphcEwxRjlQVVdfclZoQ1RBODR4UXhYNjlFb2laTExCdW9JVlU3cEFBSC1ZMFNBeU5LZkp0eTlMdTNWQ244REJDem5uQ3dqNDZuVjVhZ9IB3wFBVV95cUxOVGxObTZaNE94TkxsZHRyYjFlQUlBeHZldU9xU1RlNGY1ajlZQTZiazg0QmF2OUw4NzA3aWx5bkhETkFLX3JKdDljTDJLcEpXSEtBUWM0Y29OcllSZkhkM3R1VE5OMDAxajFCcUMxWFZNa0dDaWJpQXdCbHdNby0yMGE0Y0YzUnZpdm5vcW1NdUxzb05PVE41X1hSQWVJSFg0UUNhMk5hNmVoTlpkbnRvek9teFF4VXRwYm9mTXRFXzUyODJPRmxEekZ2YmRaeDdpV0k4WlBzTjc1bjVtdERj?oc=5"
       },
       {
         "title": "Oil News: WTI and Brent Diverge as Tanker Attacks Meet Steady Exports - FXEmpire",
         "source": "FXEmpire",
-        "published": "Sun, 20 Dec 2026 22:06:21 GMT",
+        "published": "Mon, 21 Dec 2026 02:01:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR2Z3eGlERm8xZVJfbDdzMWJ3OXpmd3ROdzYxRHFSdUpaVEl0a2ZEWDBRQVpndjZpbE83WmktTXZHeThXZEV0ZFBkakVCbmREQVZHenJtd0RTZkRsMmtIbW1JUlhVX2ZEeVc3ZzkySTlmektQNlUzRXdNOVg5YmF3MXVBWll0X2p6MUVUUkNIYk1TTnotalNUTHhldTN0ZWJWZ2k3bWF2SHVmcnd5bGF2OG42VDlTS1ZobWVJ?oc=5"
       },
       {
-        "title": "Who is Iran’s new oil minister, Hamid Bovard? - Al Jazeera",
-        "source": "Al Jazeera",
-        "published": "Sun, 20 Dec 2026 20:28:58 GMT",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV1hMU1ROWm5YVXc5eGU0SVJSQUJiYV9FbS1JQnRWSHJYdnEwbE5iZE4wRVlLNzVFVVV6bXkzM283N2hrOE4yOXBwRVpKYlVzYU5CRWlIMl9LZ0dfLWRxQlhCUHh2TzBsUlZ0algxN3NxbWRlTF9jal9ROExNdzRySmMwNHhsRVpLN29OYtIBkgFBVV95cUxOX1FRWVlBcUEtbVlSSkNnVTF1QzNxMmpfcGlTYW1xcHhGRldMSThYRDJtRE05VW45dFhHU3ZDd3RUVHZwS3NHeEhJakpVbnl3dk5XZ1VKbjc1TDZlZElfSWZ6eGJ4aWZ0OWM3V1ZIenJ4Z3ZIdTVGNGJNcWF5UXF4VlBxeFpPQ1ZNZ2J6V3RmNldNUQ?oc=5"
+        "title": "EU Extends Russia Sanctions Through 2029, Targets Moscow’s Starlink Rival - International Business Times",
+        "source": "International Business Times",
+        "published": "Mon, 21 Dec 2026 01:27:14 GMT",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnVmMtQldZOE9UbkF0LW5weldVNDJvbGthOGlPeE5qRDJrY1daaE5NWl85Z3dUbUNtVUlsVFBIcnl4WHctemFDYjdKeHliYnFUX0NtQVZ1VlY5LWdHTk1vbW84d0hodFBuX0VWMw?oc=5"
       },
       {
-        "title": "Can Asian oil buyers win better terms amid the Hormuz disruptions? - Middle East Monitor",
-        "source": "Middle East Monitor",
-        "published": "Sun, 20 Dec 2026 16:47:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc0ZlSmQtemcxODBwN1drUExVdXF1QlBYNnhaUVJXY0Q5UFJvUVlNOWRYN0x6Wl9HSWNzR05fWDYxVlpuNVV1ejhRWUtwY2pDNjFmdWFvQnBtSXMtb2prcGFNOWdnUGlFdF9VX05ZODdIQkpETXFNcGxGZEM1WXN0VzZSbkRtQjlVS1ZJZmd1TGxsZjE3WWJYX0JvdkJnMHJjUTg3bUtHenZsQkcwREHSAbMBQVVfeXFMUGQwU25nYnV5WkZpSVZZSGY0QTBKUU9FT0QtUE5QaHJFV1haQ0xfeUNoUUFVMnZ4R3FoYmlPb3BDbEQtMWJEM01USWJETmRsRDlHcVc5cVQxb1VhTUs2ZXhSMWh2bmRvcTZrLVVWcDQwbmd1dHIybGpaZEdrRm9tZEhNbkRGS2VnMWFrUnZJSm1sVTdHUUhMVmRrSXQ5Ym8yeHJWS0w2TTA3Z2dnNG9VSVY2TXM?oc=5"
-      },
-      {
-        "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027 - CNBC",
-        "source": "CNBC",
-        "published": "Sun, 20 Dec 2026 12:33:47 GMT",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmxUN3JOSnhVekFjWWdYUXJyYnNSaE1vQlFHaW92TFgwSVVZbFhqRktiZEZ3dnJTNEg2M1o2azREcjFYVHpFZlhuckR2SG1USVA4SkN0RE9ZM3NGT0JYZUhPaGpJbTR5RTU0eHNZNDhSRGc5ZUtvbXZXSDFBZHNmUDdkU25zRHFVeERWNTYyYTV4Q3N5NVlIWU5ZUERpTDVIMS1JVE1R?oc=5"
-      },
-      {
-        "title": "Iran’s new oil minister wins parliamentary confidence, vows to restore lost production capacity - Anadolu Ajansı",
-        "source": "Anadolu Ajansı",
-        "published": "Sun, 20 Dec 2026 12:28:23 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMDVoRndaQVVKUXNtZDV2QkxVZjNtR0ExM0F1TWFxMDZsaDJ6WVl5T0djazR1eGNqd3psUVlpMzFRSXZrT3dTMW5BRUJ6LTBmRmpGc3FaNm5RMDBGNDVnYUxUd0tUbmFkNWp5NTVOSmgzMjJleXIzRDd3eW96OTFsOW1UTWR2MjIwYWd4OC1VcWxfb1AwSjI1VEtndkNoVjZsSU9aakhGR3h6U3FBaEhYNjBqOVV4bFRKSFdoSF9laFpDWWJwTVJTT05Zc1pSalFVY3EwM0JB?oc=5"
-      },
-      {
-        "title": "Brent And WTI Crude Oil Price Forecast: $7 Oil Price Gap In 2027 - Goldman - Exchange Rates UK",
-        "source": "Exchange Rates UK",
-        "published": "Sun, 20 Dec 2026 10:15:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRG9sQkw5LVR6N3dnX1VvbFl6VzM1RVUycHp2VEtyS3JhM21xTWRKUHRzUTZoa2lfbnNsWDE0MF9UeWVnOU00d0N5Y0JLNlROMUFhc090NG1zWjJjalR4Zko5OWRic28ybnA1b1dvb25ITExZNGhuZFZwck9aX1U1VnZMcW1iZi1wNnlVMlZoekFpOEtacFE3NlZINmFmQTd4RXV5bmtvYmtnQ2I1bGIxN0VMY2VzQk02ODdVemxsMHBjcHo1X3hiVnhR?oc=5"
+        "title": "Oil Rises Amid Concerns Over Supply Disruptions in Middle East - WSJ",
+        "source": "WSJ",
+        "published": "Mon, 21 Dec 2026 01:19:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX09vUVlyZTJIV1NrMVdRSmNXWE0xeF9TTEMzR2FSc0p6ZVg2c0xhZ2h6VkhqeWVYaXh0czRTR0ZiaDl2bjltQnBabUJqTDNxM1Mya0NORy1oUHo0R04yRnpSYWZUanV2LWtJVmN6Ump1SmZGUTJkalZKcHJBbVVVdkJSMFJTZ0Zldm1GRWF3ZHVHcExUb3NvMDRwZjh1Q256RG1nczRtVmMwaXZzaEpfb0oxU1ZwYkdQRExF?oc=5"
       }
     ]
   }
