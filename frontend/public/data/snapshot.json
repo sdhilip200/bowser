@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-22T18:07:06+00:00",
+  "generated_at": "2026-12-22T22:46:33+00:00",
   "fx": {
     "nzd_per_usd": 1.862517,
     "as_of": "Tue, 22 Dec 2026 00:02:31 +0000"
   },
   "crude": {
     "brent": {
-      "latest": 88.71,
-      "latest_date": "2026-12-21",
-      "delta_1d_pct": -1.46,
-      "delta_30d_pct": -9.77,
+      "latest": 91.52,
+      "latest_date": "2026-12-22",
+      "delta_1d_pct": 1.0,
+      "delta_30d_pct": -1.13,
       "series": [
         {
           "date": "2025-12-22",
@@ -1013,15 +1013,19 @@
         },
         {
           "date": "2026-12-21",
-          "usd": 88.71
+          "usd": 90.61
+        },
+        {
+          "date": "2026-12-22",
+          "usd": 91.52
         }
       ]
     },
     "wti": {
-      "latest": 81.82,
-      "latest_date": "2026-12-21",
-      "delta_1d_pct": 0.7,
-      "delta_30d_pct": -9.92,
+      "latest": 84.52,
+      "latest_date": "2026-12-22",
+      "delta_1d_pct": 3.15,
+      "delta_30d_pct": -2.68,
       "series": [
         {
           "date": "2025-12-22",
@@ -2025,7 +2029,11 @@
         },
         {
           "date": "2026-12-21",
-          "usd": 81.82
+          "usd": 81.94
+        },
+        {
+          "date": "2026-12-22",
+          "usd": 84.52
         }
       ]
     }
@@ -2033,37 +2041,37 @@
   "nz_retail": {
     "as_of": "2026-12-22",
     "regular_91": {
-      "avg": 2.922,
+      "avg": 2.926,
       "min": 2.59,
-      "max": 3.199,
-      "count": 80
+      "max": 3.339,
+      "count": 79
     },
     "premium_95": {
-      "avg": 3.111,
-      "min": 2.786,
-      "max": 3.349,
-      "count": 53
+      "avg": 3.137,
+      "min": 2.886,
+      "max": 3.369,
+      "count": 45
     },
     "premium_98": {
-      "avg": 3.238,
-      "min": 3.099,
+      "avg": 3.237,
+      "min": 3.119,
       "max": 3.379,
-      "count": 12
+      "count": 13
     },
     "diesel": {
-      "avg": 2.651,
+      "avg": 2.635,
       "min": 2.356,
-      "max": 2.949,
-      "count": 93
+      "max": 3.109,
+      "count": 86
     },
     "lpg": {
-      "avg": 3.425,
-      "min": 3.149,
-      "max": 3.7,
-      "count": 2
+      "avg": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "count": 0
     },
-    "observations_today": 201,
-    "observations_yesterday": 29,
+    "observations_today": 186,
+    "observations_yesterday": 27,
     "observations_older": 10
   },
   "mbie_waterfall": {
@@ -8580,12 +8588,6 @@
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81ZjdpbWpFeEdJVG5wQTd6WWZseHpGUHpocXFHeUQ1eHYzSFduV2gwRzVuYzM0LUNpVGRsTURaTWlyb05feXhVd3U5aDdsSlNwb05WbUU4Smw3dGFtVEM1R085Q1Nhc05vX3JmMWQ2Y2piNE0?oc=5"
       },
       {
-        "title": "What Does Air New Zealand's (ASX:AIZ) FY26 Loss Mean for the Airline's Fuel and Engine Costs? - Kalkine",
-        "source": "Kalkine",
-        "published": "Mon, 21 Dec 2026 05:52:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNREdKbU1kMVJleU5sMGpzZnFXaG5jOWd2R2lfbmhYdnFaeUZIODFTRzlldHRZMGNCQS1VN2hQbFRFSzEtbV9yOWpta3hONzFkeEthcWhmOVNzS0YzNFEwU01yajROYnZGM1lCVTZQaTFMYkRfRDhYckhzMFkxTS1udTJEdXMtQ2RfVWhxRWt3SEkxOGppT2NxR0l3T05WaTBRUDgyd3BJdFg3TXJrQ3Q3clh3clN4Q0JCbnBZN0h3WQ?oc=5"
-      },
-      {
         "title": "Air New Zealand's 17-Hour Flights Between Auckland & New York Can Go From Profitable To Unprofitable Overnight - Simple Flying",
         "source": "Simple Flying",
         "published": "Sun, 20 Dec 2026 18:00:17 GMT",
@@ -8598,78 +8600,84 @@
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRThSWVNub3R1SUM3NldWZlU3aklFMmFkUzdFT29abUFhTzZQNmdKWUt1MDdBREZZMHBSQ2pzVlFRaXdkNWJUZ1I3WVRTcGpNQWhfRlY3clpOdGpSY09FUUQ2cW5UemEtMnJlZThDZWZPdWxBV1duZm11bHRZd2FGUnlSRmJlREdrN3lpMmhCOTJpUTB6djRtTXBTN2JJU3RpcmxwWHc2YnZnaG5zV0hEMV9nMA?oc=5"
       },
       {
-        "title": "Caught between fuel hikes, inflation and soft demand, NZ businesses look to 2027 - The Post NZ",
-        "source": "The Post NZ",
-        "published": "Sun, 13 Dec 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWm5XN29nUXJNbFoweGlOMmpjclJOLVhzZ1JwZGdLMldNNkxnOVUyN1VBdUJLb2xjSW1BSGRIcWhXRVgzekx6S0M5bXlTMUdCTklpMGF6cU13cXR0UHpTbFZ6ZFRKcjlSM1FvT1VXXzI5ek82RDhKZkJycTJ4VWhNeVpOQnByQ2xVTGI2ZTdrTUgwczhBQzhZQWxWakpNOGJ1eUZ4TlJpRmN4NTEyYlZZcFJvS0tsTnJFdDY3aA?oc=5"
-      },
-      {
         "title": "High-powered backing for tradable petrol quotas at the pump - Newsroom",
         "source": "Newsroom",
         "published": "Thu, 03 Dec 2026 08:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNemdTVy1KRHVUTTJRSEJ2TExMNFlCeDRsNURySlJVTUZ3dTZ6Mm5ibWlEZ0w3MUs3Y3ZXRFRPVE1xVFlTcE1iRUNhZDhZckZQbHJlc2ZUeklRYmhUWDM4UEFzYUl2UHRhT0d2dW1Tc29LMDRYX1BGYjJueHhOak91R19Zd05aT1lGd3AzTk9VcVZJNU5rem9QNU13?oc=5"
       },
       {
-        "title": "Air NZ hopes to improve earnings amid continued high fuel costs - FlightGlobal",
-        "source": "FlightGlobal",
-        "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeVRuS3FWRVhFRTB1eUFaNEpMbk01QVFoYmdGRXdraUJxd2tsbW05akpKNzU1eWlndTAxRHFGMkZOakd2aENaYnk5M19PWnFqOE1ESjVDMmpjbmJUemhlUmt0SDhQc0lnWEk5a2VHb1hxZ1JUZ1JXV0RTd0NRWTJnQTNjWWxSWlZOdTNPSUtlazMzMnB4ajZjOW8tN2JralFRSk45RFVZaFpDY1BPV1NZ?oc=5"
-      },
-      {
         "title": "Will petrol prices soften further ahead of Christmas? - 1News",
         "source": "1News",
         "published": "Wed, 25 Nov 2026 08:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSFAyRG9zTndZZEVtTUlIRTB5T0syT0tpWVVJTFZjYUdncXJMX1VlbjRHNVRqVWd1N1hnQ016TjUwZkRmek1XRzlxSy0xTXlVUV9LRTEyZ1Q0NG5fZXIwSnpxczhJdE92djdZb25GTFZHbnp0ZVZvUE9lZlBwYy1xUVVYdnZqRDZXZ3RkZmtIdjNKdw?oc=5"
+      },
+      {
+        "title": "Petrol and diesel prices continue to surge according to new numbers - 1News",
+        "source": "1News",
+        "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMG1BOVNzOWJQM2YxWmx5eEswQW5GQ1UyT2tZQ1JHOUJqZm9faUdvdUVaeGhjbXBuSDVUenpZbkNPaDhfNWc4eHRlakFMeVJrNXR0U0N2ZEZDeWxPVTVFWTlieUExeVVNNGhham9NeHVPeXd4SldWcU9pMktTS3k5NEtZVEVPYUFteVdtUFJpWC1DX1g2eHhRSkxSNkxYbVJsa0htQ2dn?oc=5"
+      },
+      {
+        "title": "Diesel up 71.2%: what Stats NZ's fuel data means for business - B2B News",
+        "source": "B2B News",
+        "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZjNzX0s3WklxUUZ6bGZpTExzejdhdnNzWW5HZk9PU3I0aElZaUhjMzNkLVlJOS1JNTFUV2lPdWhVX1RaX0Zsa1JFZ25xZ3FTUkE1b3J0WU5meHhhOWo4aWRFRnV3NnZVUzBHZHdoay1FOTJPRWREVGI5dk9zLWRpRHRjaHctUG9kaFhoYWgwQ2FtejlGU3lYOEwxYnJaM09MMUE?oc=5"
+      },
+      {
+        "title": "NZ facing fourth-largest increase in fuel costs - RNZ",
+        "source": "RNZ",
+        "published": "Fri, 30 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZzZlbjIyd29LQlRTX2tCdUYzUzJvWHA2U2NUX0xxelFZODA1ZW5FM0dqam9iUE0xeW1EUUp6WGJSc3BKLXFzZnFBRTZVMGVSbjZ0amJFSDNVaVVTRVFxbU1nUExaNFFGbS1aTFJGS2RLdW1XUmZCM0R5OWo0cngzLXZmUFNobEY2eFVURWRPTF94ZGx2SHc?oc=5"
       }
     ],
     "global": [
       {
-        "title": "Shell Ditches More Renewable Energy Assets - Crude Oil Prices Today | OilPrice.com",
+        "title": "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy",
+        "source": "CEO Economy",
+        "published": "Tue, 22 Dec 2026 22:22:08 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BajNjSGozcXA5SzBqc3A4RXp1bkVGMWVBSklZRWZYZjRGMm5MMFBJMmxzcFVaejhsODJtTFZMU05fbVR4cDlrM2syRHBjTW5sajl3a2k4M09sNXlwbXF6YkdXMkM?oc=5"
+      },
+      {
+        "title": "WTI Price Forecast: Bullish Breakout Targets Major Resistance - FXEmpire",
+        "source": "FXEmpire",
+        "published": "Tue, 22 Dec 2026 22:06:44 GMT",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObFZPYjZGaDNlN2lPMlpaMjE4c3VualE4R09sT1V6YTJtYk1QSC1mdTUyV1ExaUpKUlRlNkZYR1Y2bVNiZ3hoNThQMk1PRVprd1JnRDBJZGMyTHF5ZXJOSTYwU1RhU1pJdnFEM1c2QWRGbmJ2b2wxSllqaTRyaWtVUWFhcWdSd3lhLUdXS0hMWXFfR1VJN3V4S3BhQnBoZHo1cEYydWlrdTdQYTgwcndXSg?oc=5"
+      },
+      {
+        "title": "CME : WTI Crude Oil futures posted 4th gain in 5 sessions. - www.marketscreener.com",
+        "source": "www.marketscreener.com",
+        "published": "Tue, 22 Dec 2026 21:08:14 GMT",
+        "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPZXdWZTB5WEtESnJRWEdJc1RscEN3VTVfTHAwWGU3anFBbFJITlVtUU5VTWE0NXpha3dWWEZybElYY1Ffenhrai1uc05OYkViSVRDcDZzTEpoaVo3UnhSU0djck1aNnBoUm1QMXVNdzgxVEVyZWVTTVJJaWtKdmxwUHFQSHpkWEoxbG83dWNLMHlTZ3FVSmxQZ04zZmRmMFczLVU0VnJ3WHVxbDVuRWVLeFNQaUE1WFVnTUVYWXdwSUhnU3hmVk5rbkNMaEVPSzFKYjVLN1J1Y2xxMC16Yk5FN3JBRFBmZFp5Wk5OLWJBQXdNNjJ4ZVYyekhrZDNjY05EZnVBeDdNWVJnb0x0UEZGWFl1NHV6LUZEaTJPZGZB?oc=5"
+      },
+      {
+        "title": "OPEC Loses Its Grip on Oil Markets After Iran War - Crude Oil Prices Today | OilPrice.com",
         "source": "Crude Oil Prices Today | OilPrice.com",
-        "published": "Tue, 22 Dec 2026 17:30:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQkQtZjVpRXNBQnY3YXY4MU9tcm1NanJoTm5hSV85N01vbTlFQUU2andrS3pydE5sV0FJWDNpT2lCclM4ZENoc2pSVVBrd2dnWmVkUUthbzktSHFkOVhGYzB1VElGSzJwU09kVHBOdDU0Vzl5RllYMjJUSk5oSGVGamVYUkJGakVpTlJnZEtXOHVuWUNqZTJQUE9fbF9za2vSAaQBQVVfeXFMUHBZR3JxRUhPTFBCQVVRMndEcEpSZDJ2aGRyRWpIMk9jcGtPWUxNRGxtOERHZUNYOFFsVnA5dXlOVEhoY3IydFV1OE9Dd1NWaDU1Nk9TdmRzOTVVQ1ZNSUhBVHlKYVJ4al9JTEFEWHdqRkNUaTN1a0QyZ3RIR2JqNjZGeUJ4QmJMdkFZRXEyWmFuamc0WTNMWDA5VGFvMWhjOFI4eUk?oc=5"
+        "published": "Tue, 22 Dec 2026 21:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmViWC1XejhHOUlNWEMxQl92MW5rcmd1aEp5b3VBZFlmcFVnM1locjBhb3QzQjVYNTFzb2Y5SERwbGcxZTJTcW4zcy1RbzNMeWFtNHdCQTg1VEdvYThSaE5lV3lKY0NzbVdhQmxEUVdjNWpJTU9yLXFVYnJ2cTFETFZSZU5IY19RaUlmdUdkdXVTQWhYVTdJ0gGcAUFVX3lxTFBuUHF0ZkhEUEtQTHdPblZKblRXV0NIMzQ3eE41QWNyT2d5Z1dYWE83M3FmRkRBVkZBdmR6cDY0cTR5TjN2cnJfRUxncHlicjZDMDJKUTc5eVR4emNTX0FUS1JUeUZQbFJfN1JaYll1QnVxNDNTcE45bWFWOURMMnM2cVhFaVhFdy03OFBBVmpRX0Q1cmlpcVRONXRuOQ?oc=5"
       },
       {
-        "title": "UK Will Not Renew Licenses For Imports Of Fuel Refined From Russian Oil - Mena FN",
-        "source": "Mena FN",
-        "published": "Tue, 22 Dec 2026 17:19:58 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdTVJTGk3bll0OWdWYzVBcEhmT2tva2J3OHJyTUxPWlJka3JVMlljR295SlpQcVd4dEF6NnQwR29rQXdod0dyRWRTdDZKWDZiMjJXem13aV83LW1MSThjTE0zVENOOFpxUWV2cWVuWjZFNVg0VldYcjJ3dm54Tlkya1B3VVA3YWREdEdNMGh6VDc0dklnNE1WYUlPdHlZOXAxUGZj?oc=5"
+        "title": "Brent Crude Price: $93.90 Close as Tanker Attacks Spread - globaloilshock.com",
+        "source": "globaloilshock.com",
+        "published": "Tue, 22 Dec 2026 20:30:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ0t5TDV5V2lucDVhV2J6ckdQRV9vVFFzYWk1SVBqQldUWmVtUzJCMHZZMUJ3OXlVZWFJeTc1R25DMk1uZnJoZWRMVlVSNXRRdlM3Ty1CZm5XQWZnYm9CR3dLMzFLcE5CbjNIdFROeWtWM0ZLZFVNNEpOWF9uNDJrckpPZE5xNzVkOGEwbm1wZTh5ZFMtcUE?oc=5"
       },
       {
-        "title": "Oil prices jump 3% on escalating Middle East attacks - Yahoo Finance",
-        "source": "Yahoo Finance",
-        "published": "Tue, 22 Dec 2026 17:19:35 GMT",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JMnR5NUJEWVU0Z2pBWlpkY3F6dUhySTNSVW9aV0pGY1A1LVZvWnJBZ1NLd2JkZFB0cEZQb2l5LWNiMFpEZ2IxS19kQW41cEc0d0dQUzdvUkplN0JlWGk5dUdaT3NWaG1SWXZoYXVvc0VWVzA2NHE2ZjZBOTBUSlE?oc=5"
-      },
-      {
-        "title": "Middle East Supply Fears Lift Oil — What's Driving USO Tuesday? - Benzinga",
-        "source": "Benzinga",
-        "published": "Tue, 22 Dec 2026 17:00:30 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU1Y0RGgxTjZacjZpNHJqNzBaM01VN2puQzZkRVhjQm1FQTVURUpNZTBjbFBWbWwyc243anFTR2ZWd1loWTZpQnFpVjVNTXJ2azBteXRiVDYwS1B6UUw1RlFSYmdZZlVXTUFPcWZoc3kwUDdTZk01Y0NfQWc4SE5OLU40WjJYQ0RfOUdWX1ZPdnh6dnRHSFd5azlwMmItR0hla19sMWZGbklMSmtmWkl1RV9BZVE0RkhwT0t6WA?oc=5"
-      },
-      {
-        "title": "Brent Surges to $94 in Pre-Christmas Rally - Crude Oil Prices Today | OilPrice.com",
-        "source": "Crude Oil Prices Today | OilPrice.com",
-        "published": "Tue, 22 Dec 2026 16:39:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTzlUbXhTZndzM3h4QnVOOUYtam9GRldmWFlobllYZWl3R2ZRR3p5LWp5eFdSYmRDX3RZWDF3SVlkVURxaXJoMzZIN1ZLMUVhMnJ3N1FGajZ1VUhpWkRObHlCOXQ5RVFVdW9WVmJybnQwVXE4MUlHTUxkNlBXQXp1VzROZEdINmhySHJ1dNIBkgFBVV95cUxPR0RxbzZ2cTdRVnZfcGh0bmtZWDRZeTNqQjliaFBLVVl3b001UEhxaTQ2dzBrT2EtdmdmWDR6WFA4V1QxWGxsUzdYb1BRWkR4ektwUVJzZlF5MzY4a1cyWFB6Tkp2QWJWVXM3R0M1UFFtSnZYNjdpQ3hwM3dMa2ZoQk5aM3FLbnVqaEYxcjN0NnZSUQ?oc=5"
-      },
-      {
-        "title": "Oil Prices Rise as Escalating Middle East Shipping Risks Threaten Flows - WSJ",
+        "title": "Oil Prices Rise as Middle East Shipping Risks Escalate - WSJ",
         "source": "WSJ",
-        "published": "Tue, 22 Dec 2026 16:35:00 GMT",
+        "published": "Tue, 22 Dec 2026 20:10:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOE95TlZNZHJDdm1xUEZ5YW1NeXJyQ05Da2NDNmtOTkRGWm91aHpYdGxnRkh0bGlIS3pGaEFDcVloUUE2RDlUVnFDTW44T1ZleC1jT2FDYldjZl9WaFJqNEx2VlAyYTdJQ0doWTZxekJHRVFUVnR5b3JYMHBOZlJ5Nnp5d2dBR01xVTlYR1hjNFZMaEZpRnV4NmtWQjNlZjVEblFLYjluTm9yNzhkaXJ4NzR1aGwwZmIxMlpQNA?oc=5"
       },
       {
-        "title": "France Urges Fuel Retailers to Maintain Discounts until End of February - Crude Oil Prices Today | OilPrice.com",
-        "source": "Crude Oil Prices Today | OilPrice.com",
-        "published": "Tue, 22 Dec 2026 16:30:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY3RuOGkzc1FYd3lOdl8zRHFpam1KTTNBZE9KWGlxa0JvYzRuMEdFaHR1SUlwRUdNbjg1OXE1QXhCbU8xbmg0aktNTlJVeE4wZmtfNDkwcUJSQWVPQWxVM0tWNWxLWFI3LUNkWXpNZGFicUJsVjNzTlhFdjZxMnFCSFFHSlVXcl9pZVdGWjRGd3pvZkFFSVZYYk5KUTl0b1lGTjdqcG5Ia0syNURWcGZhX3pNd2NVZWZwUWlOUzI5RmloY2VkcWfSAcsBQVVfeXFMTUFJQ0FjRi1FLXNNR1prY2Rjd1dMalFjbHc0YzV2QkoxWEZkajRoQlNYRl9WRHQtU2FKb0NxaGlxTEJDTkNmcmFnSDRXYjdLQnBPLWNDQTFyWnlmZkJpcXlBYkV6UlluRnItTkFGRVFwYTZVU2J2UWcwdVNKMXZPQ2JfTHdLMmlqemRDaXpHREwzTUs3UzNsMWlENTJjVEYwRjE2dDZEelBMRmd4bDczLUNLME1pX0pPbkk0d2diWmlMckRzbG9jWU9IYzA?oc=5"
+        "title": "CRUDE WRAP: WTI (G7) SETTLES USD 2.67 HIGHER AT 84.34/BBL; BRENT (H7) SETTLES USD 2.75 HIGHER AT 91.34/BBL - Newsquawk",
+        "source": "Newsquawk",
+        "published": "Tue, 22 Dec 2026 20:04:58 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbjdvNC1fbHlzVUt3dUp2bjBYTGNUNFpBQjlnWnpYOTM5RW8xSmhKLWR3TDBTczh5Z3d6elk3cFFrQUNzWWItbklHdmJucUI4WG9RTUhqbFJRZVFYTGtYeWVPR0xBZWJpMWJSYVQ2NTFlSk5tdUR2OXlfODU2RWR2QWxZems3U0ZNcTN0VjV6VV8?oc=5"
       },
       {
-        "title": "Oil futures: Brent extends rally as shipping attacks continue - Quantum Commodity Intelligence",
-        "source": "Quantum Commodity Intelligence",
-        "published": "Tue, 22 Dec 2026 16:17:05 GMT",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbVpRVEVvdmlpemtmUjBSOXYzS3oybkljc2I4eXhTaHRzbXJXbG9aN25SV3l0VGw5V1N2d1o5WUhqZzRLdlM4SjRrZFlwdTNacXZRcDFfOUNWd0tTWE5FeXE3bGdqaUFhLTVoQ0loRHR5Vmd4eTJDeWVfYi1QWTlYSmNOc1MtLVJSLUdIdkwxUUxnRW1EYTA2MnhlTFFzeTVjdEpISXNB?oc=5"
+        "title": "Oil Executives Predict Future WTI Oil Prices - Rigzone",
+        "source": "Rigzone",
+        "published": "Tue, 22 Dec 2026 20:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdTRTN2Z4V2RlbjdTb3l5cVN1SjFsYXBMS1JjbW5mVVVNak10a2tiZWVLaUt3T3NIZjhicVdzZmpnZ2NwUzlRVWl5Z0hlU2l5RkRLLV9OcDJXQ19VLVlOSzRKTHNOR000SkRKNWdHUy01Ty14WlZiSGhIYVJ3eFB6T2M2ZUp6S1NnNE43NENSc0NuakVZVVZMX3g5VWxXbDgtSnVR?oc=5"
       }
     ]
   }
