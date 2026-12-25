@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-25T21:55:05+00:00",
+  "generated_at": "2026-12-25T22:30:27+00:00",
   "fx": {
-    "nzd_per_usd": 1.860891,
-    "as_of": "Thu, 24 Dec 2026 00:02:31 +0000"
+    "nzd_per_usd": 1.854901,
+    "as_of": "Fri, 25 Dec 2026 00:02:31 +0000"
   },
   "crude": {
     "brent": {
-      "latest": 88.22,
+      "latest": 90.8,
       "latest_date": "2026-12-24",
-      "delta_1d_pct": -2.68,
-      "delta_30d_pct": -4.89,
+      "delta_1d_pct": 0.17,
+      "delta_30d_pct": -2.11,
       "series": [
         {
           "date": "2025-12-26",
@@ -1013,7 +1013,7 @@
         },
         {
           "date": "2026-12-24",
-          "usd": 88.22
+          "usd": 90.8
         }
       ]
     },
@@ -2031,40 +2031,40 @@
     }
   },
   "nz_retail": {
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-25",
     "regular_91": {
-      "avg": 2.892,
+      "avg": 2.897,
       "min": 2.476,
       "max": 3.899,
-      "count": 69
+      "count": 66
     },
     "premium_95": {
-      "avg": 3.056,
+      "avg": 3.052,
       "min": 2.636,
       "max": 3.459,
-      "count": 43
+      "count": 42
     },
     "premium_98": {
-      "avg": 3.215,
+      "avg": 3.222,
       "min": 2.956,
-      "max": 3.439,
+      "max": 3.379,
       "count": 9
     },
     "diesel": {
-      "avg": 2.589,
+      "avg": 2.6,
       "min": 2.156,
       "max": 2.999,
-      "count": 79
+      "count": 78
     },
     "lpg": {
-      "avg": 4.1,
-      "min": 3.7,
+      "avg": 3.397,
+      "min": 1.99,
       "max": 4.5,
-      "count": 2
+      "count": 3
     },
-    "observations_today": 61,
-    "observations_yesterday": 128,
-    "observations_older": 13
+    "observations_today": 91,
+    "observations_yesterday": 0,
+    "observations_older": 107
   },
   "mbie_waterfall": {
     "week_ending": "2026-05-01",
@@ -8624,6 +8624,18 @@
     ],
     "global": [
       {
+        "title": "World's Largest Wind Farm Begins Operations in North Sea - Crude Oil Prices Today | OilPrice.com",
+        "source": "Crude Oil Prices Today | OilPrice.com",
+        "published": "Fri, 25 Dec 2026 22:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcnRKSHlXTmdsM1A2NzNQRU5yYkQwN2d1RGE4cVNSRWxhSWh1cDBfMjdqUUV2YXZvclR5c2I0Rnp6VEhNQnkwZHVfSXBzaWtqaWtNZFZFM0xONHlHdVhjenlqdWhEbnhDempiWDNLaTdXOHBhcDJ3NVV4VkZFWWI1QUNOek8zVEZWUnBBOGo3UDhBWjZNbjJUU0xoc2ItSXFId29fVkF1TC1nVXRJY25Ob9IBtgFBVV95cUxOR3lHeEpCa2thWHVTS1k2MXl3ZW8zSUtLQ1ZqLTRBbHNScHU3VWFYb3ZGNnpvQUxTbFFKenFUZ2NtaWNTaW0tb2QwSnQ2UWRnam9jcnc2RGQ2anp6VDZmMXFuRXh3YnJkaVZMRkF3NFBkM0swdkkzcnljYTNJQjNhamtDVXpINjM1X19RZ1J6cUtHQVJDOGV2OFJueFh3TlNQZnc4cGxSbF9Sa3ZZUW1vLTltd0lwZw?oc=5"
+      },
+      {
+        "title": "Crude Oil Faces a Bearish 2027 as Supply Outpaces Demand - FXEmpire",
+        "source": "FXEmpire",
+        "published": "Fri, 25 Dec 2026 21:56:36 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0JQSk80NDBaOXlkTnNiMUNhUVhrRHNzN3lFUU5ya2g3bHEwM2NPZHRQZ2UwMFZ2VFFqekxoRDcxbzVfSGhuZFEzVnpTTjhCdjgzT0Q3T1pVX29ZSWFoa0hiMHF0ajdoLWpzbmZqTFkxUHlvWjBrODdpTFlsOVJrMy03aEhPT2R0aWlpWlRLZFFiejhDa0tQbTRlMmpPOXVmTTlTOUpESVFTbm8?oc=5"
+      },
+      {
         "title": "The Iran War Is Reshaping the Global Sulphur Market - Crude Oil Prices Today | OilPrice.com",
         "source": "Crude Oil Prices Today | OilPrice.com",
         "published": "Fri, 25 Dec 2026 16:00:00 GMT",
@@ -8634,6 +8646,12 @@
         "source": "Coinpaper",
         "published": "Fri, 25 Dec 2026 15:23:35 GMT",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdURwWV9GNURQOVN1alVKZ3gyVG8yRmM2VnpfNThMTWo3aUlTQmhwMlZEZ1pxS1R3SFhCUzk1NXRQYWFobmFqdVl3TnhzYlFYekZ1dGxBRDVyeS1ocEcxdUwxYWE1T1hkQ2x2aWJQMWI0NlZDczd4S3dIM3EzakFmeHRTbGptb0M0UjV1TmJYUmtQTzEyMGpPLVNwNzBacG9weFE?oc=5"
+      },
+      {
+        "title": "Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field - EnergyNow.com",
+        "source": "EnergyNow.com",
+        "published": "Fri, 25 Dec 2026 08:53:45 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1BJTnRPVzRvWThVQmxiYVA5SDRZc1lJVXhCeENHMGVpaThRRTVJN0hvbGtXaWsxZmc2VEctOE1SRjhhR0lRcUVWeVdtdGJZbzVIWUpNelVha0M2aFctTEZzYUxKOHpiVkpvMlp6LVotLXF1MVlrWTNFemRsVjlmcE1Rd2hoT2FTUElLLUVCUEN1ZUhXTjRjdDNoZw?oc=5"
       },
       {
         "title": "YEAR-ENDER - Global oil markets brace for 2027 surplus after turbulent year - Anadolu Ajansı",
@@ -8648,28 +8666,10 @@
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQekJ5V0hKT3ZLSFo4Q1hKbmtPLVQ3cTB1a213ZWRiXzVZX2VaakxYejhaS3JPbm83U3hwMWpEeTFaVDBZUER6WmhpOWt2a1ZMR3pCUGcyWFh5c1o3R2kwNHd1VWcyeU85ZV9YUTlBbnpJbmtXYWU4NHAyX0wxZTFlQnBxSmxvUFl1MWhEQTdicGVPVHNjalHSAZ4BQVVfeXFMTW9JQVZvVjJad2UxY2o4T2VPcThwaEd0bDJHUHJEd2hnajlXQVJjR1BKeDF0Vm16dWx6Uk5rLUNhY2hURmE2cGpwV1JBN0Y5ZUZwdUFfVEZBekpfSFlWb1VQSWs1Q3VTTHVteUxlWFpvWVNXaHoyZWlwMlYyYnUtWEwtTUlpRUhnSVlydGJCZVN4T21Td0prR0FXR2hUQ3c?oc=5"
       },
       {
-        "title": "WTI Price Forecast: Failed Breakout Raises Downside Risk - FXEmpire",
-        "source": "FXEmpire",
-        "published": "Fri, 25 Dec 2026 05:57:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOemwxZ2d6VFNkMTJyYWhtbkdBbS1iV0ZrUDRuLXZTOTBtaGEzZDdyRlRWTzFHOVdLZ3lSd0N5OTAzRzhtRHpPUnpqTkt5Y29WLVMzQVIwcENCbldodndzMzVYMy1mWTQzcnFEMGZzMTNmZjlERENUMTRjREdfeEN2N1MwdzlfbHBFZjdoalJOSVY3LUFONU8weC1wSFdKeEJJeTgtWUFETmd1QQ?oc=5"
-      },
-      {
         "title": "Brent Crude Oil Price Today: $90.80 (25 Dec 2026) | GOS - globaloilshock.com",
         "source": "globaloilshock.com",
         "published": "Fri, 25 Dec 2026 04:50:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tNXBMTlAyY01OeTJ2X0JBb091eWZyclc3dVdSYTFtWUtTc2g3SERfMlZTMS1Wbk4yakFNeHdUc3dxQVBkVi00a3NlVmFWRG45eUVrT1BCcFQ?oc=5"
-      },
-      {
-        "title": "Trump: 'We control Iran oil, Hormuz'; war nears ‘tremendous victory’ — How Iran uses Iraq’s name to secretly sell oil - Gulf News",
-        "source": "Gulf News",
-        "published": "Fri, 25 Dec 2026 00:56:18 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTVBwUndOYmxvRk1ZRE5QR2dtVDNYTGpiTTBOVk52MG5Zd2hlenJfYXVUbUwxd2VDNUZRMFhkOXp6bDZJckF3ZmZRejdCQXg3Nlkza3hWVjZCVDBHME93bXlhNmdmR3QxT1pQa1JVbFM1QVF6SXZ2dEdQQ2FJQ3hoM1BHRGp5NE5wTjJFbE0zUFFYRXV0cl9IZFFyNFd3bEhpUVp5UFVLMlhUM0lMYXNJQlNLWTRmWDN0VG1oQVlTbV9qZTNwNlR3RFNqaEp0VEMxYTVpZENBUzRlRW5iemJ5YmE0bEh0Z9IB-AFBVV95cUxNYjlEVEFzTTFJeGRxaGpIMnNyeTNkQ29sSXg0VlF6emp1bU15Mk4yeHN1Vjh5bHhHc01iQXJ0TWVENGUzVGIxZzlWWWFkZlgyTEtwcWNZNS03SE55b0wzM3psaGVCYWRyQTdKOXhYN0dKNWg1OUJyVW1qMWxrb19BbTRXanVBOUZvcnRmdXNNODM1R0tnX3U5ZTZaVDJQNXJGWGRWNEswdkoySllCWV9HTUZkRlgwa3A2U2JjaEUxV1JJQjBaUnE0VWZaSEpYVTVCVGI5bFVaYXkySGhPenJicnpoTGJMcTBvRHg0RE91aTRLcHNhcDVnUA?oc=5"
-      },
-      {
-        "title": "Brent crude drops 2.68% as copper jumps 1.89% in Thursday's cross-asset trading - CEO Economy",
-        "source": "CEO Economy",
-        "published": "Thu, 24 Dec 2026 22:45:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oZ19MN044VjhaRE9SZDYyczNjQkJHRHJ1NFdRNFhNZDNIVnJhYms0R1htOXIwZTA5b2szMjVuMTB4cTZCWTQwX0tJcGd6WlNMWFpZaUZERHFzVFItTy1lYXB0a3U?oc=5"
       }
     ]
   }
