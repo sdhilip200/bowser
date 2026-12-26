@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T19:44:00+00:00",
+  "generated_at": "2026-12-26T21:26:35+00:00",
   "fx": {
-    "nzd_per_usd": 1.854901,
-    "as_of": "Fri, 25 Dec 2026 00:02:31 +0000"
+    "nzd_per_usd": 1.855426,
+    "as_of": "Sat, 26 Dec 2026 00:02:31 +0000"
   },
   "crude": {
     "brent": {
@@ -2031,40 +2031,40 @@
     }
   },
   "nz_retail": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "regular_91": {
-      "avg": 2.897,
+      "avg": 2.868,
       "min": 2.476,
-      "max": 3.899,
-      "count": 66
+      "max": 3.299,
+      "count": 61
     },
     "premium_95": {
-      "avg": 3.052,
+      "avg": 3.021,
       "min": 2.636,
-      "max": 3.459,
-      "count": 42
+      "max": 3.29,
+      "count": 36
     },
     "premium_98": {
-      "avg": 3.222,
+      "avg": 3.189,
       "min": 2.956,
-      "max": 3.379,
-      "count": 9
+      "max": 3.299,
+      "count": 8
     },
     "diesel": {
-      "avg": 2.6,
+      "avg": 2.591,
       "min": 2.156,
-      "max": 2.999,
-      "count": 78
+      "max": 3.099,
+      "count": 68
     },
     "lpg": {
-      "avg": 3.397,
-      "min": 1.99,
+      "avg": 4.5,
+      "min": 4.5,
       "max": 4.5,
-      "count": 3
+      "count": 1
     },
-    "observations_today": 91,
-    "observations_yesterday": 0,
-    "observations_older": 107
+    "observations_today": 88,
+    "observations_yesterday": 34,
+    "observations_older": 52
   },
   "mbie_waterfall": {
     "week_ending": "2026-05-01",
