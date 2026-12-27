@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-12-27T21:03:52+00:00",
+  "generated_at": "2026-12-27T21:54:56+00:00",
   "fx": {
-    "nzd_per_usd": 1.855426,
-    "as_of": "Sat, 26 Dec 2026 00:02:31 +0000"
+    "nzd_per_usd": 1.854927,
+    "as_of": "Sun, 27 Dec 2026 00:02:31 +0000"
   },
   "crude": {
     "brent": {
-      "latest": 90.8,
+      "latest": 87.94,
       "latest_date": "2026-12-24",
-      "delta_1d_pct": 0.17,
-      "delta_30d_pct": -2.11,
+      "delta_1d_pct": -2.99,
+      "delta_30d_pct": -5.2,
       "series": [
-        {
-          "date": "2025-12-26",
-          "usd": 60.64
-        },
         {
           "date": "2025-12-29",
           "usd": 61.94
@@ -1013,20 +1009,16 @@
         },
         {
           "date": "2026-12-24",
-          "usd": 90.8
+          "usd": 87.94
         }
       ]
     },
     "wti": {
-      "latest": 80.93,
+      "latest": 80.63,
       "latest_date": "2026-12-24",
-      "delta_1d_pct": -0.44,
-      "delta_30d_pct": -6.47,
+      "delta_1d_pct": -0.81,
+      "delta_30d_pct": -6.82,
       "series": [
-        {
-          "date": "2025-12-26",
-          "usd": 56.74
-        },
         {
           "date": "2025-12-29",
           "usd": 58.08
@@ -2025,45 +2017,45 @@
         },
         {
           "date": "2026-12-24",
-          "usd": 80.93
+          "usd": 80.63
         }
       ]
     }
   },
   "nz_retail": {
-    "as_of": "2026-12-26",
+    "as_of": "2026-12-27",
     "regular_91": {
-      "avg": 2.868,
+      "avg": 2.879,
       "min": 2.476,
-      "max": 3.299,
-      "count": 61
+      "max": 3.199,
+      "count": 65
     },
     "premium_95": {
-      "avg": 3.021,
+      "avg": 3.094,
       "min": 2.636,
-      "max": 3.29,
-      "count": 36
+      "max": 3.499,
+      "count": 48
     },
     "premium_98": {
-      "avg": 3.189,
+      "avg": 3.213,
       "min": 2.956,
-      "max": 3.299,
-      "count": 8
+      "max": 3.379,
+      "count": 7
     },
     "diesel": {
-      "avg": 2.591,
+      "avg": 2.587,
       "min": 2.156,
-      "max": 3.099,
-      "count": 68
+      "max": 2.999,
+      "count": 74
     },
     "lpg": {
-      "avg": 4.5,
-      "min": 4.5,
+      "avg": 3.245,
+      "min": 1.99,
       "max": 4.5,
-      "count": 1
+      "count": 2
     },
-    "observations_today": 88,
-    "observations_yesterday": 34,
+    "observations_today": 102,
+    "observations_yesterday": 42,
     "observations_older": 52
   },
   "mbie_waterfall": {
@@ -8624,22 +8616,16 @@
     ],
     "global": [
       {
+        "title": "Why America Can't Build Its Way out of the Global Refining Squeeze - Crude Oil Prices Today | OilPrice.com",
+        "source": "Crude Oil Prices Today | OilPrice.com",
+        "published": "Sun, 27 Dec 2026 20:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEs4X3N2VW1rdFFPbEUyRTJvZXBpQzV0V0QzTE1ZeE9SYWZQQ1VVOXVZdk04NnlaNkk5RHNUS0tselR4T1NpbVVmbVB6ZUx4SnAwZmhnTmlSWHBud2VRR1pEWTFhOENVazBNa0pXNHFKVWdlTmE5TkV1OGFYSm9fR0N0RGhCdklVUVFGSUtXVTJrZVFPSEM0Q3JEQVV0bFRwQjlseVdfUlpxblFJTlHSAbMBQVVfeXFMTUFDR29HNmFHTzY0LVpvSFhTOExqem1qY3RjLW5nOGdJTU52Q1FxeXdxMlc4Z3ZfWkJYTlFncFU0aHhFUlBBcmNhQTljdzBxaTlfOWhmOTVFRzNmWmtYZFo3Qkd4OUdrQ3NhYWs3S0Fna3AzMzkySi0xZ3g4R1lNaXJCSUwtNVl3RGNhM2N2LVdyN0ZCS3J5ZWJxbDVCZ2tGeFhBNDdBZkhtUzFQVHp0WVVsU2s?oc=5"
+      },
+      {
         "title": "Why a Copper Crunch Could Hit Harder Than the 1970s Oil Shocks - Crude Oil Prices Today | OilPrice.com",
         "source": "Crude Oil Prices Today | OilPrice.com",
         "published": "Sun, 27 Dec 2026 18:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRWJ0YVlQTmVpLW1zVWRraDdOSjd0MUN1QlJoYXFrNTdRbGJNeE9nMmpMUTNYZUtyQzRfaFNab2M1Mm9teVZVcXNGZ1dZLTlHeDRIVmRPRGJUYXhrZUo4cGlCZ25HRFdVV1AxdG0yNEpsakxiMVRUOWFiM1FmR1RPbWkxQ3g4TWx2OU1WZVdPVkZWMzlEd1o0QmQ2dTI4Uld0dEpIYWo4bVNhMUHSAbABQVVfeXFMTzV2TjhRNkhsZnVLRVpZT0plb3FtWDQ2VWJTWnFqcEJyUHFvTGZoZXktUVZhZGkxZ1ZwalNQblZvaUFDaklvbmpLSEpmWDkzWjlBUHc5c3RiSm1YaVBqSElEaEFpbm96aGZfVkhaWHhsamc2Z0FOQkxYcXhhbFdSYWhkNlVYMHFZN1h5WkVxbmduUGVrbmxpaVpwQWlwbEltcG5ZZ2JtalVoeGlDSktQM0M?oc=5"
-      },
-      {
-        "title": "Inside The U.S. Oil Play Unlocking Iraq's 12 Million Bpd Megafield Reset - Crude Oil Prices Today | OilPrice.com",
-        "source": "Crude Oil Prices Today | OilPrice.com",
-        "published": "Sun, 27 Dec 2026 00:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNzBKdzZlbmNsOHAzUFUwa0VWYWJxM01CU0JrU1dKeVUxZzdmT3NqS1JRR3VoUjlkRXZCUGk2VjRwSlpDVTBIM0pqSUZQeHlYQ3hVNXdmRkRzNzRXWVh3VjhmbE1sQkR0Wkx3a05VRjdiZzBhWVNXWERCV3V5NjhkUVNpdEI5YWRhU0pWQVJ4SVp1V2p1X3JRcnFiVzJjUXBodTlFVEtteURweDBGa1djN05n0gG3AUFVX3lxTFAzWmp6QUZvVHlwTzJoa1duOURubmFuanltZzBqRWs2dFc3OTRXTVZ3dlhIYTAxTjB0Z05kaXJ2UXRnUlFmRUJfcnQ5Ml9rejlmZTNCaDZJb1YtbUZBTVptcnJ5R21pd0pkem85YWdMaEhlYThTNVgySWtISUpBQzVmT0d0VjM5X3Q5X3dBZy1TQVNKNzl5MlhSbm95RzRBbVBDa3YyZmR0SDl0dFBUS0xvb3BIMzNDZw?oc=5"
-      },
-      {
-        "title": "Middle East LNG shipping recovers to 50% of precrisis level - Nikkei Asia",
-        "source": "Nikkei Asia",
-        "published": "Sat, 26 Dec 2026 21:26:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeEJnZDJ5cW5uWHA5LU5mSktydzJVMzFXQ0VLWVpRRGpMeEZHSmdWZ3hjQzhJaXJUbDJBOWtuRGc2Z2pqbmhnZnBocXpiaGZCc3RyU2hWbm16RTJXMGVuUUxKa3pwZjlXemR6b0pMR1hwZTM4R19HeUpmUURlVDgzSHhuX3BMVlJ0Y0VESllEZmN4Q2tzUHNwSldWekZ0VEE?oc=5"
       },
       {
         "title": "Brent crude expected to average $82 per barrel in 2027 - Anadolu Ajansı",
@@ -8670,6 +8656,12 @@
         "source": "globaloilshock.com",
         "published": "Fri, 25 Dec 2026 20:12:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOclhUNXUxRThobnJ0MUEzY0dpbnNyNTktYm4zazk1U1BBYWZ2bEQtNUh0MjlVVEhjLWM1NTBmMXhYRlBlUXRpRGk1RUNtbUloNGpZc1EwZEtaQ040UWZYSlNKSmhhNXpsaUk2RnJQcWZwNGJtcmthN2VkTTlTLXBTd3N1SFFfT09zbVNFVzEyZXFjUGZ2WTc5ZGRFM00?oc=5"
+      },
+      {
+        "title": "Global Oil Inventories Depleted, Next Price Spike Could Roil Economies, Markets - EnergyNow.com",
+        "source": "EnergyNow.com",
+        "published": "Fri, 25 Dec 2026 14:47:10 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTzJ2Rmxmd19zVGUwVzJ3bzdEeHp4NTczY0tCM0MxYzlnNUU5UTRIZk45cndabTA0TnNoblRoc1FsWE12bTYtWGVHSWhkdEpBcnNYeDExZC1XWFN5SWhjS20ySEh4M1pHeFJ0RTFaSW9DT0JXYlMzNzdHS1dsWFUxWVZISjNMT045RkZoZmZDOFRHT3pFNHVDTVc0TlJEZVo5cVdMajNZSERCSmJH?oc=5"
       }
     ]
   }
