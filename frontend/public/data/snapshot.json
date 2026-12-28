@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:58:27+00:00",
+  "generated_at": "2026-12-28T07:58:20+00:00",
   "fx": {
     "nzd_per_usd": 1.854927,
     "as_of": "Sun, 27 Dec 2026 00:02:31 +0000"
@@ -8578,12 +8578,6 @@
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81ZjdpbWpFeEdJVG5wQTd6WWZseHpGUHpocXFHeUQ1eHYzSFduV2gwRzVuYzM0LUNpVGRsTURaTWlyb05feXhVd3U5aDdsSlNwb05WbUU4Smw3dGFtVEM1R085Q1Nhc05vX3JmMWQ2Y2piNE0?oc=5"
       },
       {
-        "title": "Caught between fuel hikes, inflation and soft demand, NZ businesses look to 2027 - The Post NZ",
-        "source": "The Post NZ",
-        "published": "Sun, 13 Dec 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWm5XN29nUXJNbFoweGlOMmpjclJOLVhzZ1JwZGdLMldNNkxnOVUyN1VBdUJLb2xjSW1BSGRIcWhXRVgzekx6S0M5bXlTMUdCTklpMGF6cU13cXR0UHpTbFZ6ZFRKcjlSM1FvT1VXXzI5ek82RDhKZkJycTJ4VWhNeVpOQnByQ2xVTGI2ZTdrTUgwczhBQzhZQWxWakpNOGJ1eUZ4TlJpRmN4NTEyYlZZcFJvS0tsTnJFdDY3aA?oc=5"
-      },
-      {
         "title": "About-turn on oil tankers – this time we had too much diesel - Newsroom",
         "source": "Newsroom",
         "published": "Fri, 11 Dec 2026 08:00:00 GMT",
@@ -8612,56 +8606,62 @@
         "source": "NZ Herald",
         "published": "Mon, 26 Oct 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRk12NDBBZ0cxRXRGQ191dHBFcGNMd2JzVWY5VktUc19Ka21JcDlubFZUNXczRHlqbFZaTmFqQU1sQXZZNWdPT0x5azJwLWpzUnJHbVNIRXkxWElaY216MDViMFZ1NDIwV2Y3Q1VaOHFsa0xoTTNWVFk5TF9jOVl4V3VPUTZfbGJnT1dUclZPbDhPTHNvTmtzeTVPYjVrZFVZenlCRzYydU02d2h2Z1ZzT3RZckFTVXM0X3BMUF9nT0VPNmNuak5ZVVE4cjNMYTFQcEF3NlVuNERFWHpkSjVlZk4tQ0VQMTgyRF9OR3NB?oc=5"
+      },
+      {
+        "title": "Petrol, diesel demand to rise as cost of living slows electrification - Marsden Pt owner - The Post NZ",
+        "source": "The Post NZ",
+        "published": "Mon, 26 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTURQQlo5RElJNHpOa09LOWFXZXhpNVBLRFA0bk43VVpwNEJrLXkzSnRhWUZzTnJmTl91c2s4M051VUlwb2RDQUV6b3daMWtRb0E4bE9xYW5ydUY1czJsM1NGa0dKRHNfOTNSZ2lOSlk0S2ZIaU5pYTVTQ1JwQkNkaU50a1JvbFNoWDUxdE02STR0ZExPOXBGWURjenI0NmRTRnZPNWMwbFkwQ0ZfaFJyWjlrdEFEZ1FUWXRiU19R?oc=5"
       }
     ],
     "global": [
       {
-        "title": "Oil Prices Today: Brent Crude Falls Below $90, But Tanker Attacks Keep Middle East Supply Fears Alive - NDTV Profit",
-        "source": "NDTV Profit",
-        "published": "Mon, 28 Dec 2026 00:28:21 GMT",
-        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPTnd0NEFEdkJfZVcwUVBBejRmUUpDQ0xuQkFqcWI1Tjd2QjJJRTJkencwTG9xQm5Wb3dBVjJqZWkwUWhReDI1b1ZDRFYwaHhFbVZEWFZGSXZ5b2hyX3BoaGt0aEVDZEczbmJtNjBjd1dUNlZRdzZEdmdhMXgtS25KMmFSd0tnNlo2cnVwRGVLYkFjXzQyaEdZYWVPVFNsSU9MT0lTUHQybHRCYkNfd2Ezc1BPVGlGSkdzVEZTLXVudlZmN1lOSHpaR0kwSkROTVJLWkRrQVQ4UmlmZDlqbHhVajdWVGFSV1ZjNl84Ukx5OXNhM2pEbXpDTmRxU1BfeUlQT01GQTJybU1iZ2hnc2RaXzVyd9IBmwJBVV95cUxPNl9GX3hfbU5nRlZCcVQ1cDFDcHJWTEtFUTJzd05Kck5VQkYzTnp4ZU5DSkk4eHJCT2k2S3laZk9fNTBMbTZXN3pEZXpIWExzbXFHb0hPWUhDNzIwQTN3aFI2aDdzN2hJcFBoX0NpeE9QNmw4UGN0WG5acmhqMFB3NmZWTUFfRlp1aUoySW1ZWkgxYXYtYURTaEdnYjVUWXZ1LXpxa2JtVFVKZnNfTVZLakt2TjZuS0J0NkRxbFh0aTMwWnYwUHNybUVFd2lja2oxYVVwaGR0d1phbHl3Tm5BMXBIZlF0dV96UHpRMDhPSzcxeTlacmFpaXNtVkVXbk5qT3MxRm1UeGhnaU1nT3NzT1hwVkJKOWNsS1ZR?oc=5"
+        "title": "Crude Oil Futures Rise on Positive Global Trends - Rediff MoneyWiz",
+        "source": "Rediff MoneyWiz",
+        "published": "Mon, 28 Dec 2026 07:42:11 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLWRmb3hYUmNLVzItM3lNVjl2ekhYVW96UUttdjJCMkdvYmwxWGhtWWdYMUg0U1hMU2RPbUVYb3lENkVXdE5maDZFbTdGMkdRUUdoT2ZLckJ2V1NpMGdqR3FqZXh4V084cm5rTkVPa2NhQUVjN3dQdFZnMlA2RzJhQnpSLWViRndCaVpjYWhNTmVqSmtnSlJnd3ZCeXktSDV2UFHSAacBQVVfeXFMTTJ0REhDMHJ5Qnl6dzNIbE9Tbk1LY1ZTaFJGTVUyWS10QnV6ZVYzNEtQNDJYWmF2d003dGo1OE9GTVRSSkxBeE0xRmpjN0F0SUl3ZTl1c3g2d21Yc2gwN2xYekw1VG1uaTZ1X0VHY2JOQXBLZ1hTZ0JVNVgzSnE5UGlXY05adFBIMGhkeEktejRMWV90QjAxVnR2czd3MVFUN0hJTUNKd00?oc=5"
       },
       {
-        "title": "Easing Supply Concerns Knock Crude Oil Prices Lower - Nasdaq",
-        "source": "Nasdaq",
-        "published": "Sun, 27 Dec 2026 21:43:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ0d0cGJOZnVLMFBJbTFRT2ZuZmlJbmp2NWFMbHFtb0Rac3FEMEV1cUFCV05KOXVfNWd1bEREZ05PMlB4Zl9BRzhvdWc2b1I3ZWl2dVZzX0JmdVBsQktYU242My1WRlFtX09yanVNMWJkRm54OTF1YmFxN2Z0amU0QXd4UVc1dTY0Szlj?oc=5"
-      },
-      {
-        "title": "Brent Crude Price: $90.80 Last Close; New Gulf Tanker Hit - globaloilshock.com",
-        "source": "globaloilshock.com",
-        "published": "Sun, 27 Dec 2026 20:10:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ1U4V2FaMTE3MzlMX01ZNlpKRHNYRWstT3h1dmk1amhPelR1R0VlSGRoYXFWejJoYV9HWjl5ejNwd01panM4SUE2LVhmcWJUNzJSTm9XTkRzQTVsaG5fRUhtTkRSWmxyYmQ3V1NodTFySVZLNWJ6RUJWdEtfc0tYWnR5QmxjT0tkVTZmMUdzUmw4UlVNMGhaVTNzVkw2YjBDTjBOYUhLUQ?oc=5"
-      },
-      {
-        "title": "Why America Can't Build Its Way out of the Global Refining Squeeze - Crude Oil Prices Today | OilPrice.com",
+        "title": "India's LPG Imports Could Surge 30% by 2030 - Crude Oil Prices Today | OilPrice.com",
         "source": "Crude Oil Prices Today | OilPrice.com",
-        "published": "Sun, 27 Dec 2026 20:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEs4X3N2VW1rdFFPbEUyRTJvZXBpQzV0V0QzTE1ZeE9SYWZQQ1VVOXVZdk04NnlaNkk5RHNUS0tselR4T1NpbVVmbVB6ZUx4SnAwZmhnTmlSWHBud2VRR1pEWTFhOENVazBNa0pXNHFKVWdlTmE5TkV1OGFYSm9fR0N0RGhCdklVUVFGSUtXVTJrZVFPSEM0Q3JEQVV0bFRwQjlseVdfUlpxblFJTlHSAbMBQVVfeXFMTUFDR29HNmFHTzY0LVpvSFhTOExqem1qY3RjLW5nOGdJTU52Q1FxeXdxMlc4Z3ZfWkJYTlFncFU0aHhFUlBBcmNhQTljdzBxaTlfOWhmOTVFRzNmWmtYZFo3Qkd4OUdrQ3NhYWs3S0Fna3AzMzkySi0xZ3g4R1lNaXJCSUwtNVl3RGNhM2N2LVdyN0ZCS3J5ZWJxbDVCZ2tGeFhBNDdBZkhtUzFQVHp0WVVsU2s?oc=5"
+        "published": "Mon, 28 Dec 2026 07:30:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTXBQQ245VU1nQmtfall4VldKeEFKRkxtcnZOcllKdnZXcWQ0b3h2RzduWU9FYUVRYktiSlVmMDZPNUJ0cmR5SGNMaV9kLUZBaHhjX1R5YWlQX3VLRnhRcDhyZ2J5S0NxMGloNjZhM00wSVRydXVlc1liTVVYNGdWUmk5U3MyQ2phN21Zc1p5WEprZzFCSlpIcEZDa3Rmd9IBowFBVV95cUxQR3J3RW9CTVpxbUU3Y3ZrWjBWWTAxb1dIeHdLR0RaYndMOF9YR3pCTWFOSTVGRlc1RnFiVVhjZE1DQzhkSnAydUxWNHFEQWpJMTIxOWxEWVFxUHY0QXFpT19LV3pRelRBUll5akE2YmZxN1pGaHhtWElYVXNtRzJ0TXdoeEUzeGZhd3hsZlhZeDAxM1dpdkkxMW01T0ttc0dZeFlJ?oc=5"
       },
       {
-        "title": "Why a Copper Crunch Could Hit Harder Than the 1970s Oil Shocks - Crude Oil Prices Today | OilPrice.com",
+        "title": "Oil prices steady as US-Iran talks prospects offset Middle East supply concerns - İlke Haber Ajansı",
+        "source": "İlke Haber Ajansı",
+        "published": "Mon, 28 Dec 2026 07:13:31 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM2k4eE9lSFVUVmw4RThnV285THpMd0tMQnhpaXc2ejUwQ1hKV1dfbVVkeHdGMWprOFd5clRCQkMwcWZScjE4YXdPOVJlRDg3S0dLWjVTMDFzNXdmR3RXUmxiODg3SVRzUnZPbDFVcXdjOFI4RkVpQ0lNcDNRUHlfNHd4djVlbGdaRzVCN1BWcmlRNnlZbldQaXBNaEhXc2NBdFhnTGJBS0REZWZWWVgtZ0o5NDZwNk9iT3hpbw?oc=5"
+      },
+      {
+        "title": "Oil prices hold near $91 for Brent and over $81 for WTI as year closes - UkrMedia News",
+        "source": "UkrMedia News",
+        "published": "Mon, 28 Dec 2026 06:53:09 GMT",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUDNLWEN3R2RpSng2OHNNMU1EeHBKQ0tlUXVBWmhKRUNFWmxMODAya0hXUWhfTnRSQmZZdmVNNVROWUdZYTU4Smp3WnRWRXpLVUJJYjZXdGI0OUYwZFB0MGQzNWltV3hJM20zTVZqM2R1T3V0bEkxaTdXZDFtM1U4ZnNSaXJ3dw?oc=5"
+      },
+      {
+        "title": "Oil prices fall as U.S. push for Iran talks eases supply fears - سانا",
+        "source": "سانا",
+        "published": "Mon, 28 Dec 2026 06:17:10 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE92MGtvZ2Vicl9tMGZuLWp3WmNFT3RoTk9TRXpfMFNzNTNubFBZZU01Z1oza09fNVZNN0hUc1FGdGs3d3JOd1VUNDNBMnE?oc=5"
+      },
+      {
+        "title": "Natural Gas and Oil Forecast: Brent Holds $87.51 on Kpler Blockade Call, Gas Breaks $3.35 - FXEmpire",
+        "source": "FXEmpire",
+        "published": "Mon, 28 Dec 2026 05:55:35 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObDE0YUdJQ0J3MU5BN1g0cWhuYjd2a3pRZlNEazFVaG9aT0U1UmJTQmRoNW45cFN2Q0pKeEF6QXAwNWl0Ynktdk8xMnNLTk43Q2ZPQm01NVFsSEZPVHE3R2hYbEZob3hlenlSMlo2NmlQNU5lX2VRamxMTVZEeFVWQW1ZOHNIRkFrSEtqcm4wSTU5bUJ6STN4TmN3bVZNSE95YnRqbkhIWHkxdS1tV2thYTc3OGN4aGt0cXpfekFOaXB1YU1QYWoxTjF4LVdXSEZ4RkE?oc=5"
+      },
+      {
+        "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran - Crude Oil Prices Today | OilPrice.com",
         "source": "Crude Oil Prices Today | OilPrice.com",
-        "published": "Sun, 27 Dec 2026 18:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRWJ0YVlQTmVpLW1zVWRraDdOSjd0MUN1QlJoYXFrNTdRbGJNeE9nMmpMUTNYZUtyQzRfaFNab2M1Mm9teVZVcXNGZ1dZLTlHeDRIVmRPRGJUYXhrZUo4cGlCZ25HRFdVV1AxdG0yNEpsakxiMVRUOWFiM1FmR1RPbWkxQ3g4TWx2OU1WZVdPVkZWMzlEd1o0QmQ2dTI4Uld0dEpIYWo4bVNhMUHSAbABQVVfeXFMTzV2TjhRNkhsZnVLRVpZT0plb3FtWDQ2VWJTWnFqcEJyUHFvTGZoZXktUVZhZGkxZ1ZwalNQblZvaUFDaklvbmpLSEpmWDkzWjlBUHc5c3RiSm1YaVBqSElEaEFpbm96aGZfVkhaWHhsamc2Z0FOQkxYcXhhbFdSYWhkNlVYMHFZN1h5WkVxbmduUGVrbmxpaVpwQWlwbEltcG5ZZ2JtalVoeGlDSktQM0M?oc=5"
+        "published": "Mon, 28 Dec 2026 05:55:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSXd1aEU5QzN3d3pOTWtJbHRwejlXdVNzak9iMC14SHNkVnhoV3NDWjJfV2RnT1V1TkdLYmxHSG9oRlVqOVZHcXg4ejdSTC04OUhQRU5FelZfX3dmUjVJOXZuTVhDUlBPdC14UXg0Z0RWM18xcXVHVmpHRVlXaHZPcW0xOU1DRFNxMlVVV0laQkxELXd4cGpnUElYZUtCUmpPUnN0cWhGd2JyOVk5WjBsT1JEM0hmcFZLZnfSAb8BQVVfeXFMUG9XVkItU1FId3FwZDhDZVRPZWV0NnZWNGFOR0RGa096TVZMVXVVQnp3b3BmenZKQjVaWUJ2cnJXZEdhY2czaGNRVy1IeURrUDhESmhMWmJIbjE3VTdHZ3hjR3ZGRTdzdjNKUUdFdmpmSEFmUnVWV0U2eU4wangzWHVsTlNxTVN6VmNocG9WYWNOWlB5bTFBQTNUMGsyMzhvandjZmtaV0ZpX01xRDFBRk9pUldHY3luNGFjNjMyalE?oc=5"
       },
       {
-        "title": "Brent Crude Price: $90.80 Last Close; Iran Claims Mine Hits - globaloilshock.com",
-        "source": "globaloilshock.com",
-        "published": "Sat, 26 Dec 2026 20:05:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb1NoMGY1NTZMVjlCY1JYTjZnRngxVmxrdWtqZWtKT2Yxam9mdGFWdE1LSzFlZUk5TkUxdmNvUTRfU19lMmFDMWRmc1FOLWVxam9yeFdLUzdENGYzcnFLeUFPNWx1ZXRGUE9fNkJoeFE0REp2ZmVZbTFyQkRSQUFxbXBZVncwWHdrcGFtLVZ0cmVaY3VZdUhhRVFWbkYyOXM?oc=5"
-      },
-      {
-        "title": "Brent crude expected to average $82 per barrel in 2027 - Anadolu Ajansı",
-        "source": "Anadolu Ajansı",
-        "published": "Sat, 26 Dec 2026 10:56:48 GMT",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY0dKM0hxUE4tcU1ja3MxRkdIcG5ab2U1MURZcS1lNEN4Z2FyUEVHTXEyajNsTE1tSTI2RzZOcG4xQThwRTVYWlFZeTZyOXBYSXRIMnFuMGZrWDhCdkUtU0d3RGxCeTJDZlNiM1M2VHozaWNLVkNJbkczYjQ0ZDYya2VxRG56azRkaWVGSU5Ya2dVWFRqMVJGNENMQdIBowFBVV95cUxPTEFfTk1qcktXeFdpaWx1ODNheDVOd3lsR1pONnR5eW5teEJ6Q2tFMHh4X2MyWTh2NUJlQzlDRVJCWUhCOGwxZW1NbEl3R2JKTjBLbUNqd1hVSGVmZnFFWkJROG93TDlaY0wzcHhjSHp5bjd1UFkwelRoRnp0Y1hiNk1OdXg4SDhJMVY3WW1RYUdIbGVkbDB1cnVEMkttbzdGMFhn?oc=5"
-      },
-      {
-        "title": "Brent crude oil price on Dec 28, 2026 at 5:00 PM EST - Robinhood",
-        "source": "Robinhood",
-        "published": "Sat, 26 Dec 2026 09:04:47 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYWFhRWRWQ2dZQjRGTUdpaUljWHNyQnFoNVZSbTliQURwVl9xZXRRTDVpM1VHWnVzMnQ0ZjBuaXZuRUlKVWhxQnIwWUtKZ2FvQ24zQU5TdFFJWTZNRGtUZnk4R015dlk2d3R5c1hRa2pmWGh3cDFxZC1BNnBlbFVxLVo1TVZ1eXFLUy1EVVN1ZjlTUS1XN3FickhyOU9RV3dQOVhvTV82dkdfQUlpenUxOXNMNkMxanhYckp5VGdNMEx3cFo5QlFkWkhn?oc=5"
+        "title": "Brent falls to $90.25 as traders weigh prospect of US–Iran talks - Goa Chronicle",
+        "source": "Goa Chronicle",
+        "published": "Mon, 28 Dec 2026 05:38:10 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWmFLRXZNWXM2VVlMMTA4V2FfY0o4bUtVYWlhQkRKcm1MZ0EtMkhYM0p1T0xpTkY4ZGRIdUx0UG83c0hGVnRwREZOdGNQbVBoS2RYZjhWSmZnZXdqSG96S2NiYVEwTGY2b0JQUERkbXlyU1RIbnFBVmZRRThiMkdRZjBlQmE1d01UNnVMMktaRmY4RFk?oc=5"
       }
     ]
   }
