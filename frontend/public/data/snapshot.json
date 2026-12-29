@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-29T17:53:56+00:00",
+  "generated_at": "2026-12-29T23:09:00+00:00",
   "fx": {
     "nzd_per_usd": 1.859702,
     "as_of": "Tue, 29 Dec 2026 00:02:31 +0000"
   },
   "crude": {
     "brent": {
-      "latest": 88.91,
+      "latest": 86.92,
       "latest_date": "2026-12-29",
-      "delta_1d_pct": -2.08,
-      "delta_30d_pct": -7.21,
+      "delta_1d_pct": -3.58,
+      "delta_30d_pct": -9.31,
       "series": [
         {
           "date": "2025-12-29",
@@ -1012,16 +1012,20 @@
           "usd": 90.8
         },
         {
+          "date": "2026-12-28",
+          "usd": 90.15
+        },
+        {
           "date": "2026-12-29",
-          "usd": 88.91
+          "usd": 86.92
         }
       ]
     },
     "wti": {
-      "latest": 80.9,
+      "latest": 78.75,
       "latest_date": "2026-12-29",
-      "delta_1d_pct": -0.04,
-      "delta_30d_pct": -8.83,
+      "delta_1d_pct": -1.43,
+      "delta_30d_pct": -11.08,
       "series": [
         {
           "date": "2025-12-29",
@@ -2024,8 +2028,12 @@
           "usd": 80.93
         },
         {
+          "date": "2026-12-28",
+          "usd": 79.89
+        },
+        {
           "date": "2026-12-29",
-          "usd": 80.9
+          "usd": 78.75
         }
       ]
     }
@@ -2033,27 +2041,27 @@
   "nz_retail": {
     "as_of": "2026-12-29",
     "regular_91": {
-      "avg": 2.889,
-      "min": 2.476,
-      "max": 3.17,
-      "count": 81
+      "avg": 2.931,
+      "min": 2.537,
+      "max": 3.209,
+      "count": 75
     },
     "premium_95": {
-      "avg": 3.078,
-      "min": 2.636,
-      "max": 3.479,
-      "count": 55
+      "avg": 3.113,
+      "min": 2.749,
+      "max": 3.418,
+      "count": 40
     },
     "premium_98": {
-      "avg": 3.25,
+      "avg": 3.24,
       "min": 2.956,
-      "max": 3.379,
-      "count": 12
+      "max": 3.579,
+      "count": 9
     },
     "diesel": {
-      "avg": 2.585,
-      "min": 2.156,
-      "max": 3.109,
+      "avg": 2.624,
+      "min": 2.31,
+      "max": 2.999,
       "count": 85
     },
     "lpg": {
@@ -2062,9 +2070,9 @@
       "max": 4.5,
       "count": 1
     },
-    "observations_today": 182,
-    "observations_yesterday": 7,
-    "observations_older": 45
+    "observations_today": 163,
+    "observations_yesterday": 32,
+    "observations_older": 15
   },
   "mbie_waterfall": {
     "week_ending": "2026-05-01",
@@ -8624,52 +8632,52 @@
     ],
     "global": [
       {
-        "title": "Years of U.S. Sanctions Didn’t Stop This Man From Helping Iran - WSJ",
-        "source": "WSJ",
-        "published": "Tue, 29 Dec 2026 17:31:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOamdfNlAwZXFhXzEyRHdHMm5iakg4TEMxWTB3M2JEbHFXN0xLczV6bnQ4dzhTeEpHX21hR3NOeVhoSU82RzNyODhOYlR6ZURlN0lRXy0xVldyZW41Q3JsOVI3eHF5UnZKS0h2c3R6SW9sdDRjakxYNDdzV3NSS251dDczVVI?oc=5"
-      },
-      {
-        "title": "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records - Crude Oil Prices Today | OilPrice.com",
-        "source": "Crude Oil Prices Today | OilPrice.com",
-        "published": "Tue, 29 Dec 2026 17:30:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSXkwNk0ybHM1NGE3OFJwNnprSVdodFhNOF9JaEtSVmdmNGRoakN1X0xkb3FPelZ1bFJkdlAwRzRtbG9WVGFvT1NJNWJSRG9RT2ZMTk5XMnRmSVpZVEk2dTRZdW9YaURfZGFMd2xaeUhKY3VuQUo0VW5lSHczOXBEZXpRdENWUWpBY3RlcEZleTlDdkFyQ291UTNGQU1jV0NSYjZ0dVdsNlFaVHdJaTNkLVZRSE0wQdIBuwFBVV95cUxQNTNyaDFjM0RnZHJYOGktNU9oX2hMRzY1Um5HLS14eXlwWnk0bXBRUTJtY0R0SmR3bEFyZW1BTEdSaWU3emllYnRyMTEwLTZKQW1OU2g0SUZSTklxcFBCUFVObVlUWDdUTGlJMjA5MElfRHZBb1BZSUc0UzloX0dkZWxIeDhxanFKZ2ppdkRLOVF6M3BPS2NvRm40d09oOVRlZ2NFSGNxLXk1bmtEMEc5TG53R09tM2xkdmpr?oc=5"
-      },
-      {
-        "title": "Dollar Strength and Robust Middle East Crude Supplies Weigh on Oil Prices - Barchart.com",
-        "source": "Barchart.com",
-        "published": "Tue, 29 Dec 2026 16:30:19 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdnM3SDJWaHVPZ3JxcnoyZTNITEFQTk1qWm8yVWt2ODkxNmtLUEQ5Vk9lM1FXN0V1R2VBYXhDVV93M1BhbUtEcHRZZkR5U3piT2ZkZC16ZlFUX1BXdGNYclFZbzh6aV9YQzdkRVpMNmR5WkEtWGxnWUdkREpQZVNEREp3blFWR2xNUFhWQ0F1QjBaam9GT2lpd1VCa0trX1BxaGhpOVR3czZEN2lQcTIzbUNnMEItOU82?oc=5"
-      },
-      {
-        "title": "Hormuz Tensions Keep Brent Above $90 Into Year-End - Crude Oil Prices Today | OilPrice.com",
-        "source": "Crude Oil Prices Today | OilPrice.com",
-        "published": "Tue, 29 Dec 2026 16:15:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcjA0Y1lid0Z4TVlBOHA2eVlwTWh5NGU2RERIaU5LbFZfOUx4U1Q5VjJaOGJyVTB2TUpzVXV0cGFweURBdHlHN05PdUJOZVhlS0E2R0tFQTg5cHF3ckotdlpmcUZBU0VsM0h3X2ZZb2ZYeEtCaGZSc1BzZENMS1lDRkV0aFNjRlFpY0pvdDY4UERpRWp4SDV30gGcAUFVX3lxTE1lbzZTUEFTN0hweHZaVjlqWEgxWjZ1ZTZWR0VrSFVUNTBoTWI2Z2ZZV3poMnlnS09sRkp0U2U2eGQwM1V5Y0JqR2wwXzI1WDZibF9CbmpXN0VNc3N5MEY4eU03a0o2UmJfOGcyVkEwcTdUbXdIT2dxQ0xVakxfaDBZaU9wc1A0blpZdHp0OHpNSkhqUWlBVWZJWkV2Qg?oc=5"
-      },
-      {
-        "title": "Iran war drives more than $16B in extra fuel costs for UK drivers, businesses in 2026: Study - Middle East Monitor",
-        "source": "Middle East Monitor",
-        "published": "Tue, 29 Dec 2026 15:50:33 GMT",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMGZOMkdiTXQ0VkdNaldxNGkyUkJCTWF2eVhWOFBtdGVDUTlISk1wYjdfVktiT0ZNOVp3VkN3RGo5Y3pOd0JmT2pEQXNaSWdvT3FVU2xQUGhObUxFaEx4Tjlac05WM2RQd04zMmNwa2IxdHByMEJDRkQ0NC1YdXdxNEllWElHbDB2RTBHMWs1NHozMDF3OGJBa3pyeEQyQUVsclhqQTZ5SVVOX2ZyWXBOVF84SFNuVlZJYkRNSXR6MkIwSUpoZEJpNHhEZWtKQdIB0wFBVV95cUxPZENOcWRPSGVjYWpaXzkza0VpMjJDOUthcjBheWZKMXFMOG1VNHdoamhRYnlqeVk2SHI0WHpDU1BCM2VJclNVQkd4TTYxdmczNkpLLTA1SzN1SHZjOWE4QUZ2dGpwVjdFM1FUM3NkS183S0ZEczM3ZnBWLXdfVHIweHNPY3FOaUE4cHVRY1hFV2U3dzctRms1d2VZWV95SnhLcTNEd19RcWxzNjBhaWE4UDY5RmF1cV9PQmVCQ190UlVfR2dyVkJydDBkUkJyUmFzWVdB?oc=5"
-      },
-      {
-        "title": "Current price of oil as of December 29, 2026 - Fortune",
-        "source": "Fortune",
-        "published": "Tue, 29 Dec 2026 14:50:22 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0aE40R3VPV0NucUZpR2tpNmRybmlteXRTYkFIdzFkZU9hOUFzWjl2bUZRVGlSQ0g3UU83V0o0LW1IcnBic2ZUbHo2cE5aZXA2NWlVUkNEem45NmtueU9OSlZR?oc=5"
-      },
-      {
-        "title": "Russian oil prices fall below $50 per barrel for first time in six months – media - Ukrinform",
-        "source": "Ukrinform",
-        "published": "Tue, 29 Dec 2026 14:10:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM2JIeEsza1ptZm5tRnAzUGdCaVpnYzJpY1NnRU9EU2pMTC1pRktpbVNUYmg2V0JrMkxKMzBld0NyMGZETWN4d0dGZHVVV2d6V0V5OFlxYkx0WmgyYXVzMndsV3FCaUNaOUlWbG9QSWlLbnV6eDlRaVFkcnhYUWxtQURFZ2h0bzRnbERacUFFQ0xXQW5VSkNnVHZjX1BsS0xQUkpEY2hPaW1QbnFLbC1FN2stLUN4WkFIakN3dGFwMlZYUWFFZHU4c1pDa3nSAdIBQVVfeXFMTU1pMGJsMTl3a1VhTWpnZkV2VGpzMENLNDJnMjFRRVdiRW11VV9ZODBVbmtCYmUwS2h5S2ZwcjFMbHNQaTdrMkM5elNaUHhDYVJaQi10LVFVcGFkdEVKU2JTbGhnbEhBamUyUmxmT2dfSkstZVdvS3FDcVZpZVhoTEt6cHVGUGp6V1BtdWpkLTNFREI0TVhKeHV4dFM5U09Kc2VhdzFoaHhkRVoteWtJMlF2TUdVSVpoRDJfdHljZlJMWS1rck1sVlEwVTZMdTVsMG1n?oc=5"
-      },
-      {
-        "title": "Oil prices steady, though Hormuz tanker attacks revive supply concerns - Reuters",
+        "title": "Oil prices dip despite Gulf tanker attacks - Reuters",
         "source": "Reuters",
-        "published": "Tue, 29 Dec 2026 13:54:37 GMT",
+        "published": "Tue, 29 Dec 2026 22:33:19 GMT",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5"
+      },
+      {
+        "title": "WTI Crude Falls for Fourth Straight Session, Settles in the $78 Range; Middle East Uncertainty Provides Support - BigGo Finance",
+        "source": "BigGo Finance",
+        "published": "Tue, 29 Dec 2026 22:25:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nbFNnWmotNWI1NHhmb2NtN1FEampLQU1DWVF2SGR1WEZRMlREdkhlOVJoRFNTaFVVbnZTSUNPcVh6SnBBNzhqMmdmQmdZajFQTjM1TGlLaE5EX1pRLXhiU2xxSUVnd0hfa0djNnRsWkZDbDQ3b3c?oc=5"
+      },
+      {
+        "title": "API Sees US Crude Inventories Surging - Crude Oil Prices Today | OilPrice.com",
+        "source": "Crude Oil Prices Today | OilPrice.com",
+        "published": "Tue, 29 Dec 2026 22:19:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVFU3bXE0SzVBV2ZFbzNwUU9zOHBYLXN5MktRcVhraDBTYVlCTzVqVmVYVWtrLVFNTmlqZ2FhdUVQOERleUJfQllqdmxGbVI1S1NvZ1Y5OUttVl9UcmU1eTJqMTQweTF1S1lKY3l6ZktSRGJ4anhRTXY1eXo2Z3libnpqLXAzNi0tZl9FRzJsdUtjb1dpdFV30gGcAUFVX3lxTE1HTzN3STlqTnFGbTV1TVZ2b0QzXzJWcnhrRUVuOUs2ejZEM0RobWhSVEpEX2NKWmREb0JxekxuMHIxYUtfVHBsYkdSWUVwcFBZTkJxTkttYWFMelVWN0pMLWNwZ05KRlhGbHpFU0ktblNEaDJITVdtcHEtTWQ5MXhjZi1fb3l4Y3hnM1FINVNITk5xWHlOeE8zc1VJSw?oc=5"
+      },
+      {
+        "title": "WTI Price Forecast: Trendline Failure Puts Bulls on Defense - FXEmpire",
+        "source": "FXEmpire",
+        "published": "Tue, 29 Dec 2026 22:10:51 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZW9tdGZTLUNpNGVLcmJtUDNpMmgtSm5tV1VGZlB5eHhDSUJXNFc4cEFBX1poSldCTzllR010UlVfa0UxcVJkdU1IZXpFOEwxYlpjUWd0Z1oyc0ZjaGt3MlJobERsVm96ZExxcTY0VTI2NEw1bzJrMlVZUDF3ZjFpUmRVYlNtbnFRLTl2OEFNZFUxWUUtR0h0T282cGIzVmV1V3ZRejF0SjJyeGtoQ2c?oc=5"
+      },
+      {
+        "title": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports - Crude Oil Prices Today | OilPrice.com",
+        "source": "Crude Oil Prices Today | OilPrice.com",
+        "published": "Tue, 29 Dec 2026 22:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ2lhSjBoVUcyS3p2alFGS3U5YWJCR0RUelZNLUtIRlVRSzByMTBVckFENFViSUlieUtfck1lcVpDUUdqODdtUzFfVUhDQ0trakV4UXlHOUQtM0lTUWNpSHg4Z0MtMWNXekhnNWNpRnpzN3k4YWJjdm9CZUZOb3ZjemNrZnBHZ0QwcHR6Zy0zRDVsVXVWNlBUWDktZWFwVWxP0gGmAUFVX3lxTE5EMEotdVZXdkhPRzUyeTBnbHhoY3ZWQWVVbEZJWUVBblZKZDZrdTZIcEdHNDBqaXA5elk3TTJyZWs4U09SbFFrZmdra3VjVEhSLU1ZMVdKR1BaUUVYMzNUVzJ6QTZ3dUxhN19uLWFyVnlMMGZHaDN1S2JjcDNXQjllellrZTVxMGRJQ0V4dFJaWFZpdy1vUG56WjZGdDc0Yjk4TjBxZ1E?oc=5"
+      },
+      {
+        "title": "Wars Cost Energy Importers $680 Billion in Extra Fuel Costs - Crude Oil Prices Today | OilPrice.com",
+        "source": "Crude Oil Prices Today | OilPrice.com",
+        "published": "Tue, 29 Dec 2026 21:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONURPMWE1dnpYdlV4MEtabHM0UnM0ZDJiOTlGZHJLR09BZEswRWZqbzlEb2szQkllNzRxWmlHRkZILW92YkQ1NThzYnJJODlQbzdnQzJGUTNLY2dMajloRERkelhvYVA2UTNhMVBRR19HS0NhUVlBTnQwMDV3Um9uX0pjUHlBVUpocUs0cjV3LTRMdWg2SkFpZjQ2MFpUdElYLUJZSUdORDdVQdIBrwFBVV95cUxQLXZyU2dfdDIyU2ZqRThiY2V6dEt2Q2Y5Y2ZYcEFNRi14dXB3Q1ZPV0VGcURBSS13a19fdU5ad2NTV01Fc1dxSUFqSnFHRGNDNW00d1ROaHpIU3h2djIzdmV6SDNDemYxZC1uMG4zRnVqV1Npc0U1NUxjeTNyb3VjWEdtY3RQWUNDRU5wUndPQ0dQd3RBTVZIbEItWXBnQnJxY1dNdG5UZmhoYV8yZTZJ?oc=5"
+      },
+      {
+        "title": "CME : WTI Crude Oil futures fall 4 sessions despite Hormuz unrest. - www.marketscreener.com",
+        "source": "www.marketscreener.com",
+        "published": "Tue, 29 Dec 2026 20:33:08 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPem9sWUFPTUVyT2pmZVZ6YjJTZ0RnM0phXzd0UG1PaFpIQ3ZYME1ZRWhHRzRtbEpCLWs2eXN5QlRmSUdQVXZ6NHhPZzJEZmpfalBYQnNfUTVyRmllU2tNbkhEWXpCMHVrWWp5c1dCZGtqQ0Ixa28tVVhmSEZHQmFZczVtY3VrQktHZm1GRTBqNllVQ1BNRkRpd3JFMDhaUVVyMV9HRXJMX1NueVlZYmJudEhSaWNLQ0llWmw2LXpOZTdubWI1ZFdhTEJTa3hEekVtT0ktdndFZXk2NzlNOUtpVUgzN1puN3cyYXIzck40U1ZCY0YyX3VFZXBEWjhkZlFBOWJUSmtJN1VGS01LVjBRamZ2Z2xwOUJJVTIwdHJHc3lyTGVYTUZWSA?oc=5"
+      },
+      {
+        "title": "US sanctions failed to stop Singapore businessman from aiding Iran’s oil trade - WSJ - Iran International",
+        "source": "Iran International",
+        "published": "Tue, 29 Dec 2026 19:10:35 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93OGlXVmpPSGhPVXVtTUZJT0ZsRUVuVklBb0Jtck1uR0IxczhhdTgyTm9qNDF3TTdYZWU4Z0M4bGZMeGljWlU0TXBoaGxCaERaMFE?oc=5"
       }
     ]
   }
